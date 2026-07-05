@@ -1,0 +1,800 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X3 模组完全指南（中文）｜X-Tended / XRM / Litcube's Universe / Mayhem 图鉴</title>
+<meta name="description" content="X3：地球人冲突 / 阿尔比恩序曲 / 法纳姆遗产 全部大型模组的中文图鉴：XTC、XRM、Litcube's Universe、SWLU、Mayhem 2/3、Renegades 等 27 个条目的功能、前置链、兼容性与现状（2026 年 7 月核实），附 Steam 成就与 Modified 标记须知。">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://fabricsoul.github.io/x3-mods-guide/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="X3 模组完全指南">
+<meta property="og:title" content="X3 模组完全指南（中文）｜X-Tended / XRM / Litcube's Universe / Mayhem 图鉴">
+<meta property="og:description" content="X3TC/AP/FL 全部大型模组的中文图鉴：功能、前置链、兼容性与 2026 年现状，附 Steam 成就与 Modified 标记须知。">
+<meta property="og:url" content="https://fabricsoul.github.io/x3-mods-guide/"><meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"X3 模组完全指南","alternateName":"X3 Mods Guide (Chinese)","url":"https://fabricsoul.github.io/x3-mods-guide/","inLanguage":"zh-CN","description":"X3：地球人冲突 / 阿尔比恩序曲 / 法纳姆遗产 全部大型模组的中文图鉴，基于 XenonA7 的 X3 Modding Guide 2021,信息核实至 2026 年。"}</script>
+<style>
+:root{
+  --bg:#0b0f1a; --bg2:#0f1524; --card:#131b2e; --card2:#182238;
+  --line:#26314d; --line2:#31406a;
+  --fg:#dbe4f5; --dim:#8b98b8; --faint:#5d6a8a;
+  --acc:#5ec8ff; --acc2:#8fd7ff; --green:#3fd68f; --amber:#ffb454; --red:#ff7a6e;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.75 system-ui,-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  background-image:radial-gradient(1200px 600px at 80% -10%,#14203c 0%,transparent 60%),
+                   radial-gradient(900px 500px at -10% 30%,#101a30 0%,transparent 55%);}
+a{color:var(--acc);text-decoration:none}
+a:hover{color:var(--acc2);text-decoration:underline}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(11,15,26,.88);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:14px;padding:10px 20px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--fg);white-space:nowrap}
+.brand:hover{text-decoration:none;color:var(--acc2)}
+nav.toc{display:flex;gap:2px 14px;flex-wrap:wrap;font-size:13.5px;margin-left:auto}
+nav.toc a{color:var(--dim)} nav.toc a:hover{color:var(--acc2)}
+.hero{padding:52px 0 8px}
+.hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.25;margin:0 0 14px}
+.hero .lead{color:var(--dim);max-width:46em;margin:0}
+.hero .lead b{color:var(--fg)}
+.src{font-size:13.5px;color:var(--faint);margin-top:14px}
+section{padding:34px 0 6px}
+h2{font-size:24px;margin:0 0 6px;padding-top:8px}
+h2 .en{font-size:14px;color:var(--faint);font-weight:400;margin-left:10px}
+.sub{color:var(--dim);margin:0 0 18px;max-width:46em}
+.sub b{color:var(--fg)}
+.callout{border:1px solid var(--line2);border-left:4px solid var(--amber);background:var(--bg2);
+  border-radius:10px;padding:14px 18px;margin:18px 0}
+.callout.red{border-left-color:var(--red)}
+.callout h3{margin:0 0 6px;font-size:16px}
+.callout p,.callout ul{margin:6px 0;color:var(--dim)}
+.callout ul{padding-left:1.3em}
+.callout li{margin:6px 0}
+.callout b{color:var(--fg)}
+.mini-links{font-size:13px;color:var(--faint);display:flex;gap:6px 16px;flex-wrap:wrap;margin:10px 0 0}
+.mini-links a{color:var(--dim)}
+/* 族谱树 */
+.tree-wrap{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:18px 14px;overflow-x:auto}
+ul.tree,ul.tree ul{list-style:none;margin:0;padding-left:1.1rem}
+ul.tree ul{padding-left:1.5rem}
+ul.tree li{position:relative;padding:.22rem 0 .05rem .95rem;min-width:0}
+ul.tree li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--line2)}
+ul.tree li::after{content:"";position:absolute;left:0;top:1.05em;width:.8rem;border-top:2px solid var(--line2)}
+ul.tree li:last-child::before{height:1.05em;bottom:auto}
+ul.tree.root>li{padding-left:0}
+ul.tree.root>li::before,ul.tree.root>li::after{display:none}
+.node{display:inline-flex;align-items:center;gap:6px;padding:3px 12px;border-radius:8px;
+  border:1px solid var(--line2);background:var(--card);font-size:14.5px;white-space:nowrap}
+.node a{color:var(--fg)} .node a:hover{color:var(--acc2);text-decoration:none}
+.node.game{background:linear-gradient(135deg,#173052,#122340);border-color:#2f5580;font-weight:700}
+.node.game a{color:var(--acc2)}
+.node.hub{background:linear-gradient(135deg,#14343156,#12233f);border-color:#2f6a5e;font-weight:700}
+.node.hub a{color:#6fe8c0}
+.gnote{font-size:12px;color:var(--green);cursor:help;border-bottom:1px dotted var(--green)}
+.gnote:hover{text-decoration:none}
+.newtag{font-size:10.5px;color:var(--green);border:1px solid #2c6b4f;border-radius:4px;padding:0 4px;line-height:1.5}
+.gnotes{font-size:14.5px;color:var(--dim);margin:14px 0 0;padding-left:0;list-style:none}
+.gnotes li{margin:6px 0;padding-left:2em;text-indent:-2em}
+.gnotes .n{color:var(--green);font-weight:700;margin-right:6px}
+.gnotes b{color:var(--fg)}
+figure.chart{margin:22px 0 0}
+figure.chart img{max-width:100%;border-radius:10px;border:1px solid var(--line)}
+figure.chart figcaption{font-size:13px;color:var(--faint);margin-top:8px}
+/* 模组卡片 */
+.mod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:18px 0;
+  scroll-margin-top:70px}
+.mod:target{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.mod-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:4px}
+.mod-head h3{margin:0;font-size:19.5px}
+.mod-head h3 .zh{font-size:14px;color:var(--dim);font-weight:400;margin-left:8px}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.badge{font-size:12px;padding:2px 9px;border-radius:99px;border:1px solid var(--line2);color:var(--dim);white-space:nowrap}
+.badge.base{color:var(--acc);border-color:#2f5580}
+.badge.type{color:#c9a2ff;border-color:#4d3a78}
+.badge.alive{color:var(--green);border-color:#2c6b4f}
+.badge.dead{color:var(--faint)}
+.badge.lost{color:var(--amber);border-color:#7a5a2c}
+.badge.ver{font-family:var(--mono)}
+.mod p.summary{margin:8px 0;color:var(--fg)}
+.mod ul.features{margin:8px 0;padding-left:1.3em;color:var(--dim)}
+.mod ul.features li{margin:3px 0}
+.mod .fit{margin:10px 0 4px;color:var(--dim);font-size:14.5px;border-left:3px solid var(--acc);
+  padding:2px 0 2px 12px;background:linear-gradient(90deg,#16233d80,transparent)}
+.mod .fit b{color:var(--fg)}
+.mod .warn{margin:10px 0 4px;color:var(--dim);font-size:14.5px;border-left:3px solid var(--amber);padding:2px 0 2px 12px}
+.mod .warn b{color:var(--fg)}
+.mod .compat{margin:10px 0 4px;color:var(--dim);font-size:14.5px;border-left:3px solid var(--green);padding:2px 0 2px 12px}
+.mod .compat b{color:var(--fg)}
+.mod .links{margin:12px 0 0;font-size:14px;display:flex;gap:8px 18px;flex-wrap:wrap}
+.mod .links a::before{content:"↗ ";color:var(--faint)}
+/* 怎么选 */
+.pick-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin:18px 0}
+.pick-grid .p{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.pick-grid .q{font-weight:700;margin:0 0 8px}
+.pick-grid .a{color:var(--dim);font-size:14.5px;margin:0}
+.pick-grid .a b{color:var(--fg)}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--faint);font-size:13.5px}
+footer a{color:var(--dim)}
+@media (max-width:640px){ .badges{margin-left:0} nav.toc{display:none} }
+</style>
+</head><body>
+
+<header class="site"><div class="wrap">
+<a class="brand" href="#top">X3 模组完全指南</a>
+<nav class="toc">
+<a href="#notice">成就须知</a><a href="#tree">族谱</a><a href="#tc">TC 系</a><a href="#ap">AP 系</a>
+<a href="#lu-family">LU 生态</a><a href="#mayhem">Mayhem</a><a href="#fl-family">法纳姆遗产</a><a href="#pick">怎么选</a>
+</nav>
+</div></header>
+
+<div class="wrap" id="top">
+
+<section class="hero">
+<h1>X3 模组完全指南<span style="color:var(--faint);font-weight:400"> · 中文图鉴</span></h1>
+<p class="lead">X3 系列（<b>地球人冲突 X3TC</b> / <b>阿尔比恩序曲 X3AP</b> / <b>法纳姆遗产 X3FL</b>）积累了十几年的模组生态：
+从整张星图重画的 <b>XTC</b>、硬核重平衡的 <b>XRM</b>，到引擎级改造的 <b>Litcube's Universe</b>、
+彻底 4X 化的 <b>Mayhem</b>，再到星球大战全面转换 <b>SWLU</b>。
+本页把这棵树上的 <b>27 个条目</b>逐个讲清楚：它是什么、要装在什么之上、和什么不兼容、2026 年还活着吗、下载还找不找得到。</p>
+<p class="src">信息框架来自 XenonA7 的视频 <a href="https://www.youtube.com/watch?v=olkP3DPv2WM" target="_blank" rel="noopener">X3 Modding Guide – 2021</a> 及其<a href="assets/x3-modding-guide-2021.jpg" target="_blank">流程图</a>；本站所有版本号、链接与项目现状均已核实至 <b style="color:var(--dim)">2026 年 7 月</b>。</p>
+</section>
+
+<section id="notice">
+<h2>开始之前：Modified 标记与 Steam 成就<span class="en">Read this first</span></h2>
+<div class="callout red">
+<h3>⚠️ 装 mod 之前想清楚：成就基本保不住</h3>
+<ul>
+<li>三部曲都有 Steam 成就：<b>X3TC 33 个、X3AP 33 个、X3FL 65 个</b>（均已在 Steam 成就页核实）。</li>
+<li>存档一旦被打上 <b>**Modified**</b> 标记，该档<b>永远不再解锁任何成就</b>，统计也不进排行榜。标记<b>不可逆</b>——删光 mod 也去不掉，只能读标记前的旧档或开新档（论坛版主原话："once the modified tag has appeared its there for good"）。</li>
+<li>会触发 Modified 的操作：激活脚本编辑器（Thereshallbewings 改名）、安装任何未签名脚本（.spk）、经启动器 "Select Mod Package" 或 Plugin Manager 激活 mod 包、Custom 自定义开局。<b>本页介绍的 mod 实际都保不住成就</b>——绝大多数直接触发标记；个别纯贴图类按社区经验"通常"不直接触发，但其前置或内容同样会让该档失去成就。</li>
+<li>X3FL 甚至有个隐藏成就就叫 <b>***Modified***</b>（星号是成就名本身的写法；全球 6.8% 玩家解锁）——社区资料称它在你启用脚本编辑器、档被标记的那一刻解锁，也是那个档的最后一个成就。</li>
+<li>唯一确定安全的加装内容：官方签名的 <b>Bonus Pack</b>（CAG/CLS 等，唯一一批签名脚本）。伪补丁（改编号 .cat/.dat）按社区经验"通常"不触发，但没有官方担保——若改到 TShips 等会被校验的文件并开新档，仍会中招。</li>
+<li>结论：<b>想保成就，就别给正在玩的那份游戏装 mod</b>；想玩 mod，复制一份游戏目录、单独开档，两不耽误。</li>
+</ul>
+</div>
+<div class="callout">
+<h3>安装方式速查（X3TC/AP；FL 的数据目录为 addon2）</h3>
+<ul>
+<li><b>启动器 mod 包</b>：.cat/.dat 放进 mods 文件夹（AP 为 addon\mods），启动器里 "Select Mod Package" 选中——一次只能挂一个 mod 包。</li>
+<li><b>伪补丁（fake patch）</b>：.cat/.dat 改名为游戏目录（AP 为 addon）下现有编号的下一个数字（如 04.cat/04.dat），游戏当官方补丁自动加载，编号越大优先级越高，可多个共存。</li>
+<li><b>脚本包（.spk）与船只包（.xsp）</b>：用 Cycrow 的 X Plugin Manager 安装；启动游戏前务必先关闭管理器（它在关闭时才写入文件）。支持含 FL 在内的全部 X3 作品。</li>
+<li><b>官方 Bonus Pack</b>：独立安装程序，唯一不触发 Modified 的一批脚本。</li>
+</ul>
+<p class="mini-links">依据：
+<a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1306917001" target="_blank" rel="noopener">Steam 指南 · 安全 mod X3 的边界</a>
+<a href="https://forum.egosoft.com/viewtopic.php?p=3639237" target="_blank" rel="noopener">Egosoft 论坛 · Why does the Modified tag matter?</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=362828" target="_blank" rel="noopener">Egosoft 论坛 · Thereshallbewings 机制详解</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=231884" target="_blank" rel="noopener">Egosoft 论坛 · How to unmodify a game?</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=265915" target="_blank" rel="noopener">Cycrow · X Plugin Manager</a>
+</p>
+</div>
+</section>
+
+<section id="tree">
+<h2>模组族谱<span class="en">Mod Family Tree</span></h2>
+<p class="sub">连线表示<b>血统与前置</b>：装下层的东西，一般要先有它上面那一层——但 LxXRM、SWLU（1.3.0 起）、Renegades 这类整合包已把上层组件打包在内，直接装整合包即可，切勿再手动叠装上层。绿色标号是特殊情况，见图下注释；带 <span class="newtag">2026</span> 的是 2021 原图未收录、由本站补充的内容。点击任意节点跳到对应介绍。</p>
+<div class="tree-wrap">
+<ul class="tree root">
+  <li><div class="node game"><a href="#tc">X3：地球人冲突（X3TC）</a></div>
+    <ul>
+      <li><div class="node"><a href="#jupiter">The Jupiter Incident</a></div></li>
+      <li><div class="node"><a href="#nhtc">New Horizons（NHTC）</a></div></li>
+      <li><div class="node"><a href="#tott">Time of the Truth（ToTT）</a> <a class="gnote" href="#gnotes">②</a></div></li>
+      <li><div class="node"><a href="#xtc">XTC（X-Tended）</a> <a class="gnote" href="#gnotes">①</a></div></li>
+      <li><div class="node game"><a href="#ap">X3：阿尔比恩序曲（X3AP）</a></div>
+        <ul>
+          <li><div class="node"><a href="#ap-scripts">脚本与小 mod 索引（X3TC/AP）</a></div></li>
+          <li><div class="node"><a href="#loomanckstrat">LooManckstrat's Overhaul</a></div></li>
+          <li><div class="node"><a href="#shield-fx">Enhanced Shield Effects</a></div></li>
+          <li><div class="node"><a href="#xrm">XRM</a></div>
+            <ul><li><div class="node"><a href="#lxxrm">LxXRM 整合包</a> <span class="newtag">2026</span></div></li></ul></li>
+          <li><div class="node"><a href="#emc4ap">EMC4AP 合集</a> <a class="gnote" href="#gnotes">②</a></div></li>
+          <li><div class="node game"><a href="#fl">X3：法纳姆遗产（X3FL）</a></div>
+            <ul>
+              <li><div class="node"><a href="#fl-patch">Unofficial Patch</a> <span class="newtag">2026</span></div>
+                <ul><li><div class="node"><a href="#guilds">Guilds 公会</a> <span class="newtag">2026</span></div></li></ul></li>
+              <li><div class="node"><a href="#flxrm">FLXRM</a> <span class="newtag">2026</span></div></li>
+            </ul></li>
+          <li><div class="node hub"><a href="#lu">Litcube's Universe（LU）</a> <a class="gnote" href="#gnotes">③</a></div>
+            <ul>
+              <li><div class="node"><a href="#lu-scripts">脚本与小 mod 索引（X3LU）</a></div></li>
+              <li><div class="node"><a href="#swlu">SWLU（星球大战 LU）</a> <a class="gnote" href="#gnotes">⑤</a></div>
+                <ul><li><div class="node"><a href="#gic">Galaxy in Chaos</a></div></li></ul></li>
+              <li><div class="node"><a href="#stlu">STLU（星际迷航 LU）</a></div></li>
+              <li><div class="node hub"><a href="#mayhem2">Mayhem 2</a> <a class="gnote" href="#gnotes">④</a></div>
+                <ul><li><div class="node"><a href="#sw-m2">Star Wars Mayhem 2</a></div></li></ul></li>
+              <li><div class="node hub"><a href="#mayhem3">Mayhem 3</a> <a class="gnote" href="#gnotes">⑥</a></div>
+                <ul>
+                  <li><div class="node"><a href="#m3-backgrounds">Backgrounds Pack</a></div></li>
+                  <li><div class="node"><a href="#mss">MSS Ship Pack</a></div></li>
+                  <li><div class="node"><a href="#m3r">M3R：Stronger Factions</a></div></li>
+                  <li><div class="node"><a href="#zero-hour">Zero Hour</a> <span class="newtag">2026</span></div>
+                    <ul><li><div class="node"><a href="#renegades">Renegades</a> <span class="newtag">2026</span></div></li></ul></li>
+                </ul></li>
+            </ul></li>
+        </ul></li>
+    </ul></li>
+</ul>
+</div>
+<ul class="gnotes" id="gnotes">
+<li><span class="n">①</span>XTC 原生是 X3TC 的 mod，另有<b>实验性的 X3AP 移植版</b>（未经团队实测，炮塔脚本 bug 有社区修法）。</li>
+<li><span class="n">②</span>ToTT 1.3 的内容已被打包进 X3AP 上的 <b>EMC4AP</b> 合集。</li>
+<li><span class="n">③</span><b>绝大多数 X3AP 脚本 / 小 mod 不能用在 LU 上</b>——LU 官方安装指南原话：凡不是作者注明专为 LU 设计的一律视为不兼容；极少数例外（如 MRT：Marine Repairs and Training，自 v2.12 起专门适配）。</li>
+<li><span class="n">④</span>少量 X3LU 脚本可以在 Mayhem 2 里启用；Joubarbe 自己的脚本大多已内置。</li>
+<li><span class="n">⑤</span>约 99% 的 X3LU 兼容脚本可以直接用于 SWLU；IR2（Improved Races 2）有 SWLU 专版（经 Discord 发布）——注意 IR2 原版是 vanilla AP 脚本，<b>不兼容</b>纯 LU（Joubarbe 原话："Will not work. Not compatible."）。</li>
+<li><span class="n">⑥</span><b>99% 的 X3AP / X3LU 脚本都不兼容 Mayhem 3</b>——任何修改 Mayhem 3 的内容必须专门为它制作。</li>
+</ul>
+<figure class="chart">
+<a href="assets/x3-modding-guide-2021.jpg" target="_blank"><img src="assets/x3-modding-guide-2021.jpg" alt="XenonA7 制作的 X3 Modding Guide 2021 模组关系图" loading="lazy"></a>
+<figcaption>XenonA7 原版流程图（2021）。白色箭头 = 硬性前置，绿色箭头 = 特殊情况。点击查看大图。</figcaption>
+</figure>
+</section>
+
+<section id="tc">
+<h2>X3TC 系模组<span class="en">for Terran Conflict</span></h2>
+<p class="sub">这一节最"考古"：TC 时代的大 mod 全部诞生于 2009–2013，如今悉数停更，下载链接大面积腐烂——想玩的话，找档往往比装档更费劲。</p>
+
+<article class="mod" id="xtc">
+<div class="mod-head"><h3>XTC<span class="zh">X-Tended – Terran Conflict</span></h3>
+<div class="badges"><span class="badge base">X3TC 3.2+</span><span class="badge type">大型总体改造</span><span class="badge ver">2.2 + 2.2a</span><span class="badge dead">2013 停更</span><span class="badge lost">下载状况堪忧</span></div></div>
+<p class="summary">X-Tended 团队（X3R 时代传奇 mod XTM 的原班人马）的正统续作：把原版宇宙<b>整个换成一张 199 个新星区的全新地图</b>，加入 64 艘新船（39 艘承自 XTM）、57 种玩家可用新武器、动态 BBS 新闻系统和游戏内难度选择。要求全新纯净的 X3TC（连官方 Bonus Pack 都不能装）、必须开新档，且原版剧情任务不可用。</p>
+<ul class="features">
+<li>199 个新星区的自制宇宙，星区尺寸比原版更大</li>
+<li>64 艘新船、57 种玩家可用新武器，分种族武器体系，全套重新平衡</li>
+<li>全新 BBS 系统：数百篇专属文章 + 反映宇宙实时事件的动态新闻</li>
+<li>游戏内难度设置、统计中心（资产/盈亏/工厂表现）、种族关系菜单</li>
+<li>XXL 工厂、可产护盾/武器/弹药的玩家迷你工厂联合体、装备码头直购装备</li>
+<li>新星区音乐与战斗音乐，数百项性能调优</li>
+</ul>
+<p class="compat">多数第三方 mod 不兼容，脚本兼容性由社区专帖逐个验证（Commercial Logistics、Auto Aim 可用；Advanced Jumpdrive、Extended Mod Pack 2.7 等不可用）。AP 玩家需用单独的实验性移植版（2.2 + 2.2a）；2019 年有玩家把 AP 整合包传上了 Nexus Mods。</p>
+<p class="warn"><b>2026 下载现状：</b>主帖 MediaFire 镜像文件夹已被清空（本站 2026-07 验证为 0 文件），旧官网 thexuniverse.com 整站报错；首楼还列有 Mega/OneDrive/Dropbox 镜像，下载前自行确认；Nexus Mods 上有 AP 整合包（X3TC 分区 mod 106）。</p>
+<p class="fit">👤 适合已通关原版、想在一张完全陌生的新宇宙里从零探索的老玩家；经济、工厂、装备码头体系都保留并有增强，但整体重做了平衡、剧情不可用，上手门槛较高。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=293490" target="_blank" rel="noopener">Egosoft 主帖（V2.2 + 镜像 + AP 实验版）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=331351" target="_blank" rel="noopener">脚本兼容性列表</a>
+<a href="https://www.nexusmods.com/x3terranconflict/mods/106" target="_blank" rel="noopener">Nexus Mods · XTC for AP 整合包</a>
+</p>
+</article>
+
+<article class="mod" id="nhtc">
+<div class="mod-head"><h3>New Horizons<span class="zh">NHTC · 新地平线</span></h3>
+<div class="badges"><span class="badge base">X3TC</span><span class="badge type">大型总体改造</span><span class="badge ver">v3.0 法语 / v2.2 英语</span><span class="badge dead">2020 停更</span><span class="badge lost">官方下载已死</span></div></div>
+<p class="summary">法语社区 Xchange Guild 的作品：在原版宇宙基础上扩展新星区、新船、新装备，7 个自定义开局，外加一条官方号称<b>时长约等于原版全部剧情线总和（Hub 剧情除外）</b>的原创长篇主线。英文官方版停在 2014 年的 v2.2；真正的最终版是 2020 年的法语版 v3.0 "Le Renouveau Paranid"——新增 Paranid 复兴剧情、一个有独立经济的新派系、75 艘新船，并大幅强化建造与经济玩法。</p>
+<ul class="features">
+<li>十余个带全新背景与音乐的新星区（v3.0 再加 6 个，其中 1 个藏在隐藏谜题后）</li>
+<li>大量新舰种：M0 超级航母、维修舰等；v3.0 追加 75 艘</li>
+<li>一条覆盖全宇宙的长篇原创剧情 + 7 个难度跨度很大的开局</li>
+<li>v3.0：78 种原 AI 专属空间站开放购买、新增工业生产链，目标是玩家经济完全自给</li>
+<li>可选 "Cockpits" 版本：每艘船配功能驾驶舱</li>
+<li>整合 Complex Cleaner、Anarkis Defense System 等脚本</li>
+</ul>
+<p class="compat">与所有其他大型 mod 互不兼容，只能叠加不改原版文件的纯脚本（官方点名兼容 MARS、MRT、NPC Bailing 等）；必须开新档，但 NHTC 自身旧档可跨版本沿用。</p>
+<p class="warn"><b>语言与下载：</b>v3.0 官方仅法语（社区俄译完整、英译未完成）；官方站 3enfamille.net 域名已无法解析，下载靠 v3.0 帖后几页 alexalsp 整理的 Google Drive 镜像（俄/英/法混合修复包）。</p>
+<p class="fit">👤 v3.0 对建造/经济流玩家其实相当友好（可购空间站 + 工业链 + 自给经济），但主线含大规模舰队战，且语言门槛真实存在。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=375709" target="_blank" rel="noopener">v2.2 英文主帖（2014）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=429332" target="_blank" rel="noopener">v3.0 法语主帖（最终版 + 社区镜像）</a>
+</p>
+</article>
+
+<article class="mod" id="jupiter">
+<div class="mod-head"><h3>The Jupiter Incident<span class="zh">X³ – 木星事件</span></h3>
+<div class="badges"><span class="badge base">X3TC 3.2</span><span class="badge type">舰船主题改造</span><span class="badge ver">2.2</span><span class="badge dead">2013 停更</span></div></div>
+<p class="summary">Einheit 101 以即时战术游戏 <b>Nexus: The Jupiter Incident</b> 为主题制作的 mod：获原模型作者授权后，把 Nexus 的 37 艘舰船、15 种高度复刻的武器和 14 个新星区（含 4 个新船厂）搬进 X 宇宙，配新音效、电脑语音、新主菜单。<b>没有新剧情</b>（发布帖明言剧情被搁置），核心玩点就是收集和驾驭 Nexus 战舰。难得的是作者 2025 年初还在修文件。</p>
+<ul class="features">
+<li>37 艘 Nexus 舰船（Angelwing、Walhalla、Wotan 等）</li>
+<li>14 个新星区；Vardrag 母星有会移动的动画轨道城市飞船</li>
+<li>15 种精确复刻 Nexus 的武器，配全新音效</li>
+<li>可选 282MB 语音包：电脑读出几乎所有新舰船/武器名称</li>
+<li>以 fake patch 方式安装</li>
+</ul>
+<p class="compat">仅限 X3TC 3.2；作者明确表示不兼容、也不会移植到 X3AP。</p>
+<p class="fit">👤 Nexus 情怀玩家和喜欢收集新战舰、打舰队战的战斗向玩家；无新剧情，对纯经济/贸易流新增内容很少。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=325895" target="_blank" rel="noopener">Egosoft 德语发布帖（帖内 Dropbox 直链）</a>
+</p>
+</article>
+
+<article class="mod" id="tott">
+<div class="mod-head"><h3>Time of the Truth<span class="zh">ToTT · 真相时刻</span></h3>
+<div class="badges"><span class="badge base">X3TC 3.4</span><span class="badge type">大型总体改造</span><span class="badge ver">1.5.3</span><span class="badge dead">2019 停更</span></div></div>
+<p class="summary">俄罗斯团队 <b>DES-Studio</b> 的大型总体改造：以 Julian Brennan 为主角的全新主线 + 大量支线，加入 The Ancient 与 The Fallen 两个新种族、多个各有产业特长的 Yaki 氏族、80+ 新星区、53 艘新船、81 种新空间站，还能<b>以 Xenon 身份开局</b>蹂躏 X 宇宙。2012 年 Egosoft 论坛一线的开发终止后，俄方社区在自家论坛重制出 1.5 系列（2017–2019）。其 1.3 版内容被移植进 X3AP 的 EMC4AP 合集。</p>
+<ul class="features">
+<li>全新主线 "Time of the Truth" + CPU 系列、Pirates' Vengeance 等多条支线；1.5.x 再加新剧情与打造/合成系统</li>
+<li>两个新种族 + Yaki 氏族体系，Xenon/Yaki/Ancient 均有独立经济</li>
+<li>80+ 新星区并重制大部分原版星区，重新设计太阳系</li>
+<li>6 种新开局（State's Enemy、New-built Xenon、Xenon-invader 等）</li>
+<li>40+ 首原创配乐；难度等级影响声望增速、任务数量与巡逻密度</li>
+</ul>
+<p class="compat">需干净 X3TC 独立安装并开新档；主线只在 State's Enemy 开局激活（飞满 4 小时 + 三族声望 +3）。剧情语音为俄语（英文版 = 英文文本 + 俄语配音）。</p>
+<p class="warn"><b>下载：</b>官方主阵地 des-studio.su 现 301 跳转到 des-studio.ru，1.5/1.5.3 均从该论坛下载；完整安装链 = X3TC 3.4 + ToTT 1.5 + 补丁 1.5.2 + 1.5.3。</p>
+<p class="fit">👤 想在 TC 框架下体验一条全新大型剧情战役和被彻底重塑的宇宙的玩家；剧情+战斗为主，纯经济流并非目标受众。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=296104" target="_blank" rel="noopener">英文发布帖 V1.2（2011）</a>
+<a href="https://www.des-studio.ru/" target="_blank" rel="noopener">DES-Studio 官方社区</a>
+<a href="https://www.des-studio.ru/viewtopic.php?f=2&amp;t=217" target="_blank" rel="noopener">1.5 重制发布帖（2017）</a>
+<a href="https://www.des-studio.ru/viewtopic.php?f=2&amp;t=295" target="_blank" rel="noopener">1.5.3 最终补丁（2019）</a>
+</p>
+</article>
+</section>
+
+<section id="ap">
+<h2>X3AP 系模组<span class="en">for Albion Prelude</span></h2>
+<p class="sub">AP 是 mod 生态的主干：既有几百个小脚本组成的海洋，也有 XRM、EMC4AP 这样的整体改造。想轻度改善体验，从脚本索引挑几个装就够了。</p>
+
+<article class="mod" id="ap-scripts">
+<div class="mod-head"><h3>社区脚本与 Mod 下载索引<span class="zh">Community Script &amp; Mod Library</span></h3>
+<div class="badges"><span class="badge base">X3TC / X3AP</span><span class="badge type">资源索引</span><span class="badge dead">2013 后不再更新</span></div></div>
+<p class="summary">版主 Cycrow 2008 年建立的官方论坛置顶索引，分类收录<b>数以百计</b>的社区脚本与小 mod——作弊、AI 生态、战斗、舰队管理、贸易、空间站管理、炮塔脚本、实用工具……想按需组装轻量方案，从这里找，别急着上整包改造。绝大多数 TC 脚本可直接用于 AP。</p>
+<ul class="features">
+<li>按功能分十几大类，条目直链原发布帖（多为 2008–2013 年）</li>
+<li>贸易、空间站建设/管理、实用工具分类下有大量非战斗自动化脚本</li>
+<li>AP 兼容性可交叉参考 ptb_ptb 的 "AP Compatibility Check" 帖</li>
+<li>注意：所有未签名脚本装上就是 Modified，成就报废</li>
+</ul>
+<p class="fit">👤 对经济/贸易向、不爱战斗的玩家特别有用——不想改变游戏，只想少点重复劳动的话，答案基本都在这里。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=216690" target="_blank" rel="noopener">索引置顶帖</a>
+<a href="https://forum.egosoft.com/viewforum.php?f=94" target="_blank" rel="noopener">Scripts and Modding 子论坛</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=329847" target="_blank" rel="noopener">AP 兼容性核查帖</a>
+</p>
+</article>
+
+<article class="mod" id="loomanckstrat">
+<div class="mod-head"><h3>LooManckstrat's Overhaul Mod</h3>
+<div class="badges"><span class="badge base">X3AP</span><span class="badge type">玩法重制（战斗向）</span><span class="badge ver">0.35 alpha</span><span class="badge dead">2018 停更</span><span class="badge lost">下载已失效</span></div></div>
+<p class="summary">Flippi 的 X3AP 玩法重制，作者自述是"<b>更专注战斗、减少繁琐要素的 X3AP</b>"（不是画面 mod）：全面重调舰船/武器/导弹/护盾，舰船出厂自带全套装备，取消引擎/货舱/舵机调校，让你把时间花在打架而不是刷装备上。另有新星区群和大修过的玩家总部。始终停在 alpha 阶段。</p>
+<ul class="features">
+<li>全数值重平衡；所有舰船（含敌舰）永远满速满盾</li>
+<li>出厂即满配装备，免去采购跑腿</li>
+<li>HQ 大修：造船更快、资源需求更少；另有可建几乎所有空间站的特殊 HQ</li>
+<li>新增玩家专属星区群与新 Terran 工厂</li>
+</ul>
+<p class="warn"><b>2026 现状：</b>官方下载（file-upload.net）文件已被删除，且无 ModDB/Nexus 镜像——除非社区有人重传，实际上已无法入手。</p>
+<p class="fit">👤 战斗流玩家的快乐包；它刻意让玩家"不再被迫参与经济"，对经济/贸易流吸引力很低。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=398891" target="_blank" rel="noopener">英文主帖</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=398944" target="_blank" rel="noopener">德文帖</a>
+</p>
+</article>
+
+<article class="mod" id="shield-fx">
+<div class="mod-head"><h3>Enhanced Shield Effects<span class="zh">强化护盾特效</span></h3>
+<div class="badges"><span class="badge base">X3TC / X3AP</span><span class="badge type">画面增强</span><span class="badge ver">1.103</span><span class="badge dead">2014 停更</span><span class="badge lost">下载已失效</span></div></div>
+<p class="summary">德语社区玩家 daye 基于 Einheit 101 素材制作的纯视觉 mod：护盾被击中时，舰船和空间站周围显示护盾"气泡"受击特效，战斗反馈直观得多。提供纯白和按种族配色两个版本，游戏内 AL（人工生命）菜单随时开关，覆盖约 95% 的原版舰船与空间站（M3 及以上舰级）。</p>
+<ul class="features">
+<li>护盾受击气泡特效，white / color 两版</li>
+<li>AL 插件实现，游戏内可随时开关</li>
+<li>可选的玩家座舰护盾受击音效</li>
+<li>另有 ToTT 专用兼容测试版；配套资源帖供 modder 给自定义舰船挂气泡</li>
+</ul>
+<p class="warn"><b>2026 现状：</b>主帖 Dropbox 直链 404、MediaFire 备用文件夹为空——下载已全部失效。</p>
+<p class="fit">👤 纯视觉、不碰数值，任何流派装了都无副作用——问题是现在装不上了。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=343816" target="_blank" rel="noopener">Egosoft 主帖（德语）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=340315" target="_blank" rel="noopener">护盾气泡资源/教程帖</a>
+</p>
+</article>
+
+<article class="mod" id="xrm">
+<div class="mod-head"><h3>XRM<span class="zh">X3 Rebalance Mod</span></h3>
+<div class="badges"><span class="badge base">X3TC 3.2c / X3AP 3.1</span><span class="badge type">大型总体改造</span><span class="badge ver">1.30d</span><span class="badge dead">2013 停更</span><span class="badge lost">官方下载失效</span></div></div>
+<p class="summary">2010 年代 X3 社区最主流的大型 mod：作者 Paul Wheeler 的目标是"<b>没有无脑最强船</b>"——全部原版舰船重新调校、同级跨种族对等，再加 200 余艘新船、10 种新武器和 50 多个有完整描述与语音播报的新星区。种族军事情报网络实时通报入侵与海盗动向，赏金系统和商人议价系统让经济玩法也有实质改动。它打磨原版核心玩法而非彻底改变玩法，TC/AP 双版本。</p>
+<ul class="features">
+<li>全舰船重平衡 + 200 余艘新船（Goner Crusader M3、Paladin M2 等）</li>
+<li>10 种新武器带全新特效音效，武器配置种族特化</li>
+<li>50+ 个具名新星区，全部有描述和语音播报</li>
+<li>军事情报网络、赏金系统、商人议价系统</li>
+<li>可购买轨道武器平台（OWP）与多种玩家总部</li>
+<li>顺带修复大量原版 TC 的模型/视角 bug</li>
+</ul>
+<p class="compat">与 XTC、Combat Mod III/IV、LU 等总体改造互斥；MARS 需装 XRM 专用数据文件；TC 版官方称 Gazz 的 Missile Defence Mk2 "必备"。</p>
+<p class="warn"><b>2026 下载现状：</b>官方 OneDrive 分卷 2026 年 1 月起 Access denied，目前要在官方帖内向社区求档；AP 玩家更省事的路线是直接装 LxXRM 整合包（见下）。</p>
+<p class="fit">👤 想保留原版玩法框架、但宇宙更大更平衡的老玩家；议价与赏金让贸易流也有实质收益，<b>不强迫打仗</b>——经济向玩家在大型 mod 里的稳妥之选。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=304158" target="_blank" rel="noopener">Egosoft 官方主帖 [TC/AP]</a>
+<a href="https://www.gog.com/forum/x_series/howto_install_the_x3_rebalance_mod_xrm_all_operating_systems" target="_blank" rel="noopener">GOG 全平台安装教程</a>
+</p>
+</article>
+
+<article class="mod" id="lxxrm">
+<div class="mod-head"><h3>LxXRM<span class="zh">Lucike XRM Resurrection 整合包</span></h3>
+<div class="badges"><span class="badge base">X3AP（仅限）</span><span class="badge type">整合包</span><span class="badge ver">3.1 + 2025 社区重打包</span><span class="badge alive">社区仍活跃</span></div></div>
+<p class="summary">michtoen 的一键整合安装包：把 <b>XRM + 全套 Lucike 脚本 + Resurrection 等 40 多个 mod/脚本</b>按正确顺序自动装进 X3AP，解决了手动整合极易冲突的老大难。可选 TCAP（在 AP 里玩 TC 剧情）和 Lost Colony 剧情，附带 CPP 性能补丁。作者 2019 年停更后社区接力：2025 年 10 月有集成各修复的重打包版，官方直链 2026-07 实测仍可下载。</p>
+<ul class="features">
+<li>一个安装器搞定 40+ 个 mod/脚本的顺序与修复补丁，XRM 本体内含</li>
+<li>全套 Lucike 脚本：以贸易、物流、舰队自动化闻名</li>
+<li>可选 TCAP、Lost Colony 剧情；CPP + X3 Customizer 性能调优</li>
+<li>建站增强：Complex Cleaner、Enhanced Equipment Docks、Saturn Complex Hubs</li>
+<li>势力威胁脚本：Pirate Guild、Yaki Armada、Phanon XRM 等（战斗压力来源）</li>
+</ul>
+<p class="compat">仅限 X3AP（官方帖大写强调）；须先装 Cycrow's Plugin Manager V1.531；不要与手动装的 XRM 叠加。</p>
+<p class="fit">👤 <b>贸易/物流玩家很对口</b>——Lucike 脚本正是干这个的——同时省去整合几十个 mod 的麻烦；但包内含海盗公会、Yaki 入侵等战斗压力型脚本，完全厌恶战斗者选装时注意。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=399184" target="_blank" rel="noopener">Egosoft 官方主帖（LxXRM 3.1）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=417082" target="_blank" rel="noopener">Enigma Expansion（仅兼容 LxXRM 2.0）</a>
+</p>
+</article>
+
+<article class="mod" id="emc4ap">
+<div class="mod-head"><h3>EMC4AP<span class="zh">Enhanced Mod Collection for AP</span></h3>
+<div class="badges"><span class="badge base">Steam 版 X3TC/AP 3.3</span><span class="badge type">合集包（ToTT 内核）</span><span class="badge ver">2.4.4</span><span class="badge dead">2021 停更</span><span class="badge lost">官方无下载</span></div></div>
+<p class="summary">德语社区作者 Aldebaran_Prime 的一体化合集，以 <b>ToTT 1.3 为内核</b>（两个新种族 + 可扮演 Xenon），把 X3TC、X3AP 与 ToTT 的主线整合进同一个宇宙，再加 10 条新主线。设计目标原话是"不求不同或更难，只求更好、更漂亮、更大"。AP 的 Argon-Terran 战争改为可选且被限制在 2 个星区内。内置 MARS、CODEA、Lucike 合集、Bounce 等大量知名脚本。</p>
+<ul class="features">
+<li>TC + AP + ToTT 三线剧情同宇宙 + 10 条新主线</li>
+<li>80+ 新星区、40 首配乐；几乎所有舰船与空间站带能量护盾</li>
+<li>X2 式小行星隧道采矿、行星登陆等特色玩法</li>
+<li>内置 MARS（Gazz 改版）、CODEA、Lucike 合集、Anarkis Defense、Bounce 1.7、MK3 优化等——切勿重复安装</li>
+<li>按玩家自选难度调整敌人强度的改进版 OBS</li>
+</ul>
+<p class="compat">大量改写 TShips/Jobs 等原版文件，与 XRM、LU 等天然互斥；官方称与多数 TC/AP 脚本兼容，第三楼有实测清单。官方帖、文档与社区支持均为德语。</p>
+<p class="warn"><b>下载：</b>首楼至今挂着"当前无官方下载"；实际靠帖内 2024 年 3 月起社区成员发布的 Google Drive 镜像（版主多次转贴指路），长期可用性无保证。</p>
+<p class="fit">👤 想一次吃下 TC+AP+ToTT 全部剧情、追求内容量而非难度的剧情向玩家；战争可选，非战斗玩家也能玩，但要过德语文档这一关。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=369926" target="_blank" rel="noopener">Egosoft 官方帖（介绍/兼容清单/镜像讨论）</a>
+</p>
+</article>
+</section>
+
+<section id="lu-family">
+<h2>Litcube's Universe 生态<span class="en">the LU family</span></h2>
+<p class="sub">LU 是 X3AP 改造的分水岭：它大改游戏底层，换来了性能、自动化和真正的终局——代价是<b>和普通 AP 脚本世界彻底分家</b>。后来的 SWLU、Mayhem 都长在它上面。</p>
+
+<article class="mod" id="lu">
+<div class="mod-head"><h3>Litcube's Universe<span class="zh">LU</span></h3>
+<div class="badges"><span class="badge base">X3AP（干净安装）</span><span class="badge type">引擎级总体改造</span><span class="badge ver">1.7.2</span><span class="badge dead">2016 停更</span></div></div>
+<p class="summary">X3AP 最著名的总体改造，Litcube 开发约 7 年：主打大规模舰队战、深度自动化、全面性能优化，并给沙盒加入真正的"终局"——与玩家对等经营扩张的 AI 企业 <b>Phanon Corporation</b>，和盘踞星图远东、不断攻占星区的 <b>OCV</b>。配套 MLCC 舰队指挥、Saturn Complex Hub 紧凑建站、Station/Dock Agent 自动化、从零重写的股票交易所。2016 年定格在 1.7.2，至今仍是标杆。</p>
+<ul class="features">
+<li>Phanon Corporation：会交易、思考、作战、建造的 AI 对手企业</li>
+<li>OCV 终局威胁：从星图远东逐步入侵，压力不可回避</li>
+<li>MLCC 舰队指挥中枢：编队、预设交战、自动补给、拦截威胁</li>
+<li>Saturn Complex Hub：把大型联合体压进单个紧凑枢纽，性能更好</li>
+<li>Station/Dock Agent 自动贸易后勤 + Hangar 按模板自动补舰队战损</li>
+<li>重写的股票交易所；FLC 战利品系统（按战斗军衔决定装备掉落概率）</li>
+<li>全局性能优化与大量原版烦人设定修正</li>
+</ul>
+<p class="compat"><b>官方立场：凡不是作者注明"专为 LU 设计"的 mod/脚本，一律视为不兼容</b>；Bonus Pack 与 Cycrow Plugin Manager 也不能装。确证例外：MRT（Marine Repairs and Training）。加装脚本只从 LU 专用索引帖里挑。另作澄清：网上流传的"LU 重写了 OOS 战斗"说法与官方 FAQ 相悖——FAQ 原文明确 OOS 战斗与官方最新补丁一致，真正升级的是玩家在场（IS）的战斗规模。</p>
+<p class="warn"><b>2026 现状：</b>官方 wiki（litcube.xtimelines.net）已下线，社区在 GitHub 上有完整镜像；镜像页里的安装包链接也全部失效，目前可用下载是第三方站 GamePressure 的 1.7.2 完整包（901.8MB，本站实测可下）。安装顺序：干净 X3AP → 1.7.1 基础包 → 1.7.2 补丁 → 原声 → GUI；注意基础包安装器会清空 addon\scripts 等目录，务必按官方 Installation 页步骤来。</p>
+<p class="fit">👤 想要大舰队战、帝国自动化和明确终局挑战的老玩家。它的贸易自动化非常出色，但 OCV 与 Phanon 的军事压力不可回避——完全不想打仗的纯经济玩家会被劝退。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=365706" target="_blank" rel="noopener">Egosoft 官方主帖（717 页）</a>
+<a href="https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Main_Page.html" target="_blank" rel="noopener">官方 wiki 镜像</a>
+<a href="https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Features.html" target="_blank" rel="noopener">Features 特性页（镜像）</a>
+<a href="https://www.gamepressure.com/download.asp?ID=65906" target="_blank" rel="noopener">GamePressure 1.7.2 完整包下载</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=324152" target="_blank" rel="noopener">MRT（LU 兼容例外）</a>
+</p>
+</article>
+
+<article class="mod" id="lu-scripts">
+<div class="mod-head"><h3>LU 脚本与 Mod 资源库<span class="zh">[Index][LU] Scripts and Mods Library</span></h3>
+<div class="badges"><span class="badge base">LU</span><span class="badge type">资源索引</span><span class="badge dead">2017 后不再维护</span></div></div>
+<p class="summary">solarahawk 2015 年建立的索引帖，集中收录约 26 个<b>专为 LU 制作/适配</b>的脚本与 mod——就是 2021 视频里说的"LU 杂项收集帖"。Joubarbe 的 Mayhem、Phanon Plus 等名作也发源于此。2019 年还有玩家确认帖内链接全部有效。</p>
+<ul class="features">
+<li>舰队 AI：Anarkis Defense System LU/Joubarbian Edition</li>
+<li>信息工具：Galactic News Service、Ship Browser、Satellites Monitoring</li>
+<li>贸易/建造：Mk3 Improvement Reloaded Reloaded、EasyConnect 联合体连接器</li>
+<li>UI/画面：Cockpit Mod、LU Gold UI、Pure X HUD、Space Dust Restored 等</li>
+<li>配套的 Addon/Script 兼容性帖提供 vanilla 脚本实测清单（OK Traders、Teleporter 可用；LIFE、Galaxy Explorers 不可用）</li>
+</ul>
+<p class="compat"><b>辟谣：IR2（Improved Races 2）不在此索引中，也不兼容 LU</b>——Joubarbe 原话"Will not work. Not compatible. Don't install this over LU"。Complex Cleaner 一般也不需要：直接用 LU 内置的 Saturn Complex Hub。</p>
+<p class="fit">👤 已装 LU、想按需补小功能的玩家；Mk3 Improvement、GNS、Satellites Monitoring 等条目偏经济与信息管理，对商业流很友好。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=380168" target="_blank" rel="noopener">LU 脚本索引帖</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=367414" target="_blank" rel="noopener">LU Addon/Script 兼容性实测帖</a>
+</p>
+</article>
+
+<article class="mod" id="swlu">
+<div class="mod-head"><h3>SWLU<span class="zh">Star Wars LU · 星球大战 LU</span></h3>
+<div class="badges"><span class="badge base">X3AP（1.3.0 起内含 LU）</span><span class="badge type">星战总体改造</span><span class="badge ver">1.3.1</span><span class="badge alive">Discord 活跃 · addon 更新到 2025</span></div></div>
+<p class="summary">在 LU 1.7.2 框架上从零打造的星球大战总体改造，开发组里就有本指南信息源的 XenonA7（1.3.0 起主开发为 Purls）。约 <b>300 艘星战舰船</b>（横跨旧共和国、克隆人战争、银河内战、Legends ABY 四个时代）与原版/LU 约 400 艘并存；全部激光特效音效星战化，多数贸易品换成星战主题，X3 阵营映射为星战势力。<b>1.3.0 起自带安装器且已内置 LU</b>——直接装在干净的 X3AP 上即可，入门门槛大降。</p>
+<ul class="features">
+<li>约 300 艘星战舰船、21 个开局，覆盖各阵营与难度</li>
+<li>激光重平衡：射程与弹道时间为普通 LU 两倍，重型激光射速加倍伤害减半</li>
+<li>NPC 按星战设定互相开战（帝国/义军、共和国/分离势力）</li>
+<li>完整保留 LU 框架：自动化物流、MLCC、Phanon、OCV 终局</li>
+<li>主力舰弃舰机制回归（按战斗军衔解锁）</li>
+<li>官方 Discord 提供附加模组（GiC、IR2 SWLU 版、Vanilla balance 手感补丁等）</li>
+</ul>
+<p class="compat">与绝大多数 X3AP mod 和其他大型 LU mod（如 Mayhem）互斥；可用脚本以官方清单为准（推荐 Satellites Monitoring 等）。IR2 的 SWLU 专版经 Discord 分发，官方不建议首个周目就用。</p>
+<p class="fit">👤 星战迷的不二之选；LU 的贸易、建站、自动化经营完整保留，但核心驱动仍是大规模舰队战与 OCV 终局。</p>
+<p class="links">
+<a href="https://www.moddb.com/mods/star-wars-lu-swlu" target="_blank" rel="noopener">ModDB 主页</a>
+<a href="https://www.moddb.com/mods/star-wars-lu-swlu/downloads" target="_blank" rel="noopener">下载页（1.3.0 完整包 4.41GB）</a>
+<a href="https://www.moddb.com/mods/star-wars-lu-swlu/downloads/swlu-131-patch" target="_blank" rel="noopener">1.3.1 补丁</a>
+<a href="https://discord.gg/S587CRb" target="_blank" rel="noopener">官方 Discord（约 2000 成员）</a>
+</p>
+</article>
+
+<article class="mod" id="gic">
+<div class="mod-head"><h3>Galaxy in Chaos<span class="zh">GiC · 混乱银河</span></h3>
+<div class="badges"><span class="badge base">SWLU 1.3</span><span class="badge type">子模组（地图/剧本）</span><span class="badge ver">1.1.5</span><span class="badge alive">2025-01 更新</span></div></div>
+<p class="summary">SWLU 的官方地图 addon：把 X3 地图整体重绘成<b>星球大战银河系</b>，以银河内战为中心——帝国与义军各占大片领土、边境冲突不断，官方称整体略难于基础 SWLU。主要阵营精简为 4 个（帝国/义军/海盗/Xenon），1.1.5 加入脚本化热区战役（如 The Battle for Endor）、26 个新星区、5 种新激光。</p>
+<ul class="features">
+<li>星战银河系全图重绘；Coruscant 等城市行星有 Ecumenopolis 贴图</li>
+<li>热区战役：声望达标触发 Endor 战役；Ringo Vinda 三星区围攻</li>
+<li>新单位 Marauder Artillery Platform 与 5 种新激光</li>
+<li>激光视觉重做、音效大量更新、原声带换为符合时代的星战曲目</li>
+</ul>
+<p class="compat">要求 SWLU 1.3；官方建议为 GiC 单独装一份 SWLU；旧 SWLU 存档不能迁入 GiC 地图；行星贴图与其他改 TPlanets 的画面 mod 冲突。</p>
+<p class="fit">👤 想要"真正的星战银河地图"和内战氛围的 SWLU 玩家；比基础版更难、更战争向。</p>
+<p class="links">
+<a href="https://www.moddb.com/mods/star-wars-lu-swlu/addons/swlu-gic-115" target="_blank" rel="noopener">GiC 1.1.5 下载页</a>
+<a href="https://www.moddb.com/mods/star-wars-lu-swlu/addons" target="_blank" rel="noopener">SWLU 官方 addon 列表</a>
+</p>
+</article>
+
+<article class="mod" id="stlu">
+<div class="mod-head"><h3>STLU<span class="zh">Star Trek LU · 星际迷航 LU</span></h3>
+<div class="badges"><span class="badge base">X3AP + LU</span><span class="badge type">子模组</span><span class="badge ver">0.3.9</span><span class="badge dead">2022 弃坑（ModDB 已归档）</span></div></div>
+<p class="summary">Purls（SWLU 开发者）在 LU 上加入星际迷航阵营、舰船与专属机制的粉丝项目。2021 视频里它还是"Discord 内测中"；后来 2022 年 3 月上架 ModDB、更新到 0.3.9 后悄然停更，ModDB 已官方标记 <b>ceased development</b> 并归档——永远停在了半成品阶段，但文件仍可下载。</p>
+<ul class="features">
+<li>种族替换：ATF→星际舰队、Boron→Voth、Split→Vulcan</li>
+<li>Constitution、Vengeance、Odyssey 等经典星舰，其中前两者带自发光贴图</li>
+<li>Constitution 级支持碟部分离（saucer separation）</li>
+<li>Phaser Bank 三色武器替换；Sublight 亚光速热键</li>
+</ul>
+<p class="fit">👤 星际迷航粉丝开个副档尝鲜可以；为它专门搭一套 LU 环境不值得。</p>
+<p class="links">
+<a href="https://www.moddb.com/mods/star-trek-litcubes-universe" target="_blank" rel="noopener">ModDB 主页</a>
+<a href="https://www.moddb.com/mods/star-trek-litcubes-universe/downloads" target="_blank" rel="noopener">下载页（全部 5 个版本）</a>
+</p>
+</article>
+</section>
+
+<section id="mayhem">
+<h2>Mayhem 系<span class="en">the 4X branch</span></h2>
+<p class="sub">Joubarbe 在 LU 上把 X3 改成了慢节奏 4X：占星区、拿蓝图、用资源（M3 起还要人口）自产舰队、对抗不断孵化的 OCV。2021 图上是 Mayhem 2 与 Mayhem 3；<b>2026 年入坑的答案是社区分支 Renegades</b>——一体化安装包，免去层层叠装。</p>
+
+<article class="mod" id="mayhem2">
+<div class="mod-head"><h3>Mayhem 2</h3>
+<div class="badges"><span class="badge base">X3AP + LU 1.7.2</span><span class="badge type">4X 总体改造</span><span class="badge ver">2.9.13</span><span class="badge dead">2019 停更 · 官方标注不再支持</span></div></div>
+<p class="summary">Mayhem 系的经典形态：各 NPC 派系（与 OCV 大敌）动态夺取和丢失星区，玩家也只能在自己占领的星区内建造；经济彻底资源化，舰船、空间站、武器都要在 <b>Sanctuary</b> 基地自行打造。全 mod 由 300 多个脚本组成，官方建议装在全新复制的游戏目录上。ModDB 下载页现已明确标注 "MAYHEM 2 IS NO LONGER SUPPORTED"。</p>
+<ul class="features">
+<li>星区征服：领土得而复失，NPC 之间同样互相攻伐</li>
+<li>Sanctuary 生产体系：蓝图/制造玩法的起点</li>
+<li>移除 LU 的 Phanon/Revelation，换自研 OCV 入侵 + Threat 威胁值调节</li>
+<li>公司任务、保险等系统（M3 中反而被删）</li>
+<li>内置改版 MK3 Improvement、Satellites Monitoring、Joubarbian Toolkit 等</li>
+</ul>
+<p class="compat">Steam 版必须换 Egosoft 官方 no-steam 主程序；不兼容一切贸易类脚本（OK Traders 等）与 Phanon/Revelation 类 mod；跨周目继承帝国用配套 Export/Import 1.35 插件。</p>
+<p class="fit">👤 想玩"经典版"Mayhem 的怀旧玩家——生产经济深度极高，但夺取并守住星区的战争是必修课。新入坑请直接看 Renegades。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=381503" target="_blank" rel="noopener">Egosoft 官方主帖（M2/M3 共用）</a>
+<a href="https://www.moddb.com/mods/mayhem" target="_blank" rel="noopener">ModDB 主页</a>
+<a href="https://www.moddb.com/mods/mayhem/downloads/mayhem-main" target="_blank" rel="noopener">Mayhem 2.9.13 主档下载</a>
+<a href="https://www.youtube.com/playlist?list=PL4c4Ymq37GHSJ4aUG86mgIir_marXo4RQ" target="_blank" rel="noopener">Darth Fiscus 教学系列</a>
+</p>
+</article>
+
+<article class="mod" id="sw-m2">
+<div class="mod-head"><h3>Star Wars Mayhem 2<span class="zh">SW-M2</span></h3>
+<div class="badges"><span class="badge base">X3AP（v2.4.0 起自带依赖）</span><span class="badge type">子模组（星战换装）</span><span class="badge ver">v2.5.2（GitHub）</span><span class="badge dead">2024 后无更新</span></div></div>
+<p class="summary">temetvince 的 Mayhem 2 星战全面换装：Xenon 变 Sith、海盗变 Hutts，原版舰船几乎全部换成星战船，玩法仍是 Mayhem 2 式慢节奏 4X 征服。2024 年 v2.4.0 起自带命令行安装器、自动处理依赖（无需再手动装 LU/Mayhem 2）。注意 <b>ModDB 页面停留在 2022 年的旧版</b>，最新版在 GitHub。</p>
+<ul class="features">
+<li>星战派系/舰船/货物全面替换，保留 Mayhem 2 核心循环</li>
+<li>官方 "Top 20 Changes"：可调难度、默认装备增强、随机 Corporations 等</li>
+<li>SWM2_Installer.bat 一键安装/更新</li>
+<li>刻意不含受版权保护音乐</li>
+</ul>
+<p class="compat">需全新 X3AP + no-steam 主程序，不能装 Bonus Pack；官方注明不支持 Farnham's Legacy；下载以 GitHub Releases 为准。</p>
+<p class="fit">👤 星战粉 + 4X 征服玩家的组合选项；战争扩张是核心循环。</p>
+<p class="links">
+<a href="https://github.com/temetvince/x3ap-swm2" target="_blank" rel="noopener">GitHub 仓库（README 安装说明）</a>
+<a href="https://github.com/temetvince/x3ap-swm2/releases" target="_blank" rel="noopener">GitHub Releases（v2.5.2）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?f=94&amp;t=444004" target="_blank" rel="noopener">Egosoft 主帖</a>
+<a href="https://www.moddb.com/mods/star-wars-mayhem-2" target="_blank" rel="noopener">ModDB（旧版 v2.2.1）</a>
+</p>
+</article>
+
+<article class="mod" id="mayhem3">
+<div class="mod-head"><h3>Mayhem 3</h3>
+<div class="badges"><span class="badge base">X3AP + LU</span><span class="badge type">4X 总体改造</span><span class="badge ver">3.21b</span><span class="badge dead">2022 定稿</span></div></div>
+<p class="summary">Mayhem 2 的续作，把 X3 变成真正的开图—扩张—经营—征服游戏：<b>程序化生成星系</b>（6×6 到 18×18 可调），以 Outpost 取代 Sanctuary，舰船不能随意购买——要拿蓝图、耗资源与人口（People）在 Outpost 里生产；OCV 从传送门逐艘孵化舰队，壮大后全面入侵。2021 图上的 3.14d 早已过时，最终版 3.21b 定格于 2022 年 5 月。</p>
+<ul class="features">
+<li>程序化星系生成，每局地图不同；移除跳跃引擎（跳跃信标夺取机制替代）</li>
+<li>蓝图 + 资源 + 人口的舰队生产线</li>
+<li>程序化任务系统（Intel / VIP / Supplies / Suppression）</li>
+<li>黑市购舰、雇佣兵、空间站黑客、Terraforming</li>
+<li>相比 M2 删去公司任务、保险等系统，更聚焦 4X 主循环</li>
+</ul>
+<p class="compat"><b>官方警告原话：99% 的 X3AP/X3LU 脚本不能用于 Mayhem 3</b>，修改 M3 的内容必须专为 M3 制作；LU 的 Export/Import 已停用；Phanon Plus 必须在 Mayhem 之后装，否则游戏冻结。</p>
+<p class="fit">👤 4X 玩家的正餐——经济系统很深，但完全服务于战争机器；排斥战斗的纯贸易流不适合。2026 年想玩这套，直接上 Renegades。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=381503" target="_blank" rel="noopener">官方主帖 [X3LU] Mayhem 3.21b（内含 ModDB 下载入口）</a>
+<a href="https://www.youtube.com/playlist?list=PL4c4Ymq37GHTWnfAx9mQvtusQg87exbiM" target="_blank" rel="noopener">Darth Fiscus · The Compendium 教程系列</a>
+</p>
+</article>
+
+<article class="mod" id="m3-backgrounds">
+<div class="mod-head"><h3>Mayhem 3 Backgrounds Pack<span class="zh">50 组新天空盒</span></h3>
+<div class="badges"><span class="badge base">Mayhem 3.9+</span><span class="badge type">画面增强</span><span class="badge dead">2021 停更</span></div></div>
+<p class="summary">Hector0x 为 Mayhem 3 做的星区背景扩展：新增 <b>50 个 360° 无缝全景星云天空盒</b>，并重新启用 8 个躺在图形包里没被用上的 IEX 背景——解决程序化大星系里背景重复感严重的痛点（原版去掉换色变体后实际只有 29 种样式）。纯视觉，不碰数值。</p>
+<ul class="features">
+<li>加权随机分配，稀有背景出现频率更低</li>
+<li>可通过两个 txt 文件自定义星区背景与雾/尘埃参数</li>
+<li>fake patch 安装；每次 Mayhem 更新后需重新放回自定义文件再生成新星系</li>
+</ul>
+<p class="compat">玩 Zero Hour / Renegades 的话，请改用各自官方帖提供的配套背景包。</p>
+<p class="fit">👤 任何嫌 M3 背景单调的玩家，零门槛。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=432009" target="_blank" rel="noopener">官方帖（含 Google Drive 下载）</a>
+</p>
+</article>
+
+<article class="mod" id="mss">
+<div class="mod-head"><h3>MSS Ship Pack<span class="zh">Machine Shipset 机械舰船包</span></h3>
+<div class="badges"><span class="badge base">Mayhem 3</span><span class="badge type">子模组（船包）</span><span class="badge lost">从未公开发布</span></div></div>
+<p class="summary">XenonA7 本人把 Stellaris mod「Machine Shipset」（AryxErin 作，已获原作者首肯）的机械帝国舰船移植进 Mayhem 3——已实装 37 艘，巡洋舰以 M1/M2 级登场，含轨道武器平台变体。但它<b>从未公开发布</b>：作者在教程帖里明言"请勿索要下载链接"。</p>
+<ul class="features">
+<li>37 艘机械风格舰船（Showcase 视频口径）</li>
+<li>作者同期发布了完整的自制主力舰导入视频教程，演示用的正是这套船</li>
+</ul>
+<p class="warn"><b>获取：</b>无任何公开下载页；想要只能去 Mayhem 社区聚集地 SWLU Discord 打听，能否拿到无保证。</p>
+<p class="fit">👤 看个热闹，或者跟着教程学怎么自己往 X3 里塞船。</p>
+<p class="links">
+<a href="https://www.youtube.com/watch?v=boDiO6W_Wa0" target="_blank" rel="noopener">Machine Shipset Showcase 3（XenonA7）</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=433864" target="_blank" rel="noopener">自制主力舰导入全流程教程帖</a>
+</p>
+</article>
+
+<article class="mod" id="m3r">
+<div class="mod-head"><h3>M3R: Stronger Factions<span class="zh">Rebalance Mod for Mayhem 3.14d</span></h3>
+<div class="badges"><span class="badge base">Mayhem 3.14d（严格限定）</span><span class="badge type">平衡性</span><span class="badge ver">1.0</span><span class="badge dead">被 Zero Hour 取代</span></div></div>
+<p class="summary">Hector0x 的平衡 mod，让 NPC 势力战败后不再雪崩躺平：核心是 <b>Revanchism</b> 追赶机制——每丢一个星区，剩余前哨获得累积生产加成（最多 25 层，满层双倍速度半价造舰）。只兼容 3.14d；帖中预告的"complete reboot"就是后来的 Zero Hour——2026 年视角下这是历史遗产，直接玩 Zero Hour / Renegades 即可。</p>
+<ul class="features">
+<li>Revanchism 失地反弹机制，防止一波推平</li>
+<li>Yaki/海盗 Unity 与 Chaos 阶段交替的内部政治循环</li>
+<li>主力舰再平衡：护盾削弱、船体加厚、大舰修理更快</li>
+</ul>
+<p class="fit">👤 只推荐给刻意停留在 3.14d 版本考古的老玩家；新入坑直接看 Zero Hour / Renegades。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=432930" target="_blank" rel="noopener">官方帖（含 Google Drive 下载）</a>
+</p>
+</article>
+
+<article class="mod" id="zero-hour">
+<div class="mod-head"><h3>Mayhem 3: Zero Hour<span class="zh">2021 图之后的新血</span></h3>
+<div class="badges"><span class="badge base">Mayhem 3.21b</span><span class="badge type">大型扩展</span><span class="badge ver">2.2</span><span class="badge dead">2024 后由 Renegades 接棒</span></div></div>
+<p class="summary">Hector0x 把 M3R 全面重制后的 Mayhem 3.21b 大型扩展（2022 年发布，2021 图上还没有它）：<b>动态战争与外交</b>——NPC 会结盟、高难度下会主动宣战；从单舰到势力政府战略的全层级 AI 改进；更顺手的 UI 与帝国自动化；经济翻新、跳帮与黑客重做、双结局剧情。Steam 讨论区玩家评它为"慢热太空经济沙盒的最佳形态"。</p>
+<ul class="features">
+<li>动态战争/外交、联盟体系</li>
+<li>引入 Phanon 势力、Terraforming、quickhacking</li>
+<li>Xenon/OCV 升级机制与双结局</li>
+<li>随包附带 ZMap 星系生成器与可选背景包</li>
+</ul>
+<p class="compat">需非 Steam 版 X3AP.exe 启动；同属"专为 M3 制作"生态。</p>
+<p class="fit">👤 想在经典 M3 框架上获得更聪明的 AI 与动态外交的玩家；2026 年新入坑仍建议直接上 Renegades。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=448700" target="_blank" rel="noopener">官方帖 [Mayhem 3.21b] Zero Hour</a>
+</p>
+</article>
+
+<article class="mod" id="renegades">
+<div class="mod-head"><h3>Mayhem 3: Renegades<span class="zh">2026 年 Mayhem 系的现役答案</span></h3>
+<div class="badges"><span class="badge base">X3AP（一体化安装包）</span><span class="badge type">大型扩展</span><span class="badge ver">v5.4</span><span class="badge alive">2025-07 更新 · 现役维护</span></div></div>
+<p class="summary">Hairless-Ape（ZMap 作者 Mordan）接棒 Zero Hour 2.2 的社区续作，<b>截至 2026 年是 Mayhem 系唯一还在维护的分支</b>。最大卖点：4.3GB <b>一体化完整安装包</b>，把臭名昭著的"LU→Mayhem→Zero Hour"层层叠装压缩到极少步骤；Steam 讨论区从 2024 年起就把它列为"当前应该玩的版本"。</p>
+<ul class="features">
+<li>蓝图逆向工程分级进阶；Terraforming 大幅重做</li>
+<li>Capital Shipyard 可同时建造 8 艘主力舰</li>
+<li>导弹重平衡；NPC 势力可在无玩家参与下自行征服星区</li>
+<li>配套 ZMap 1.8.2 星系生成/编辑工具（GitHub 公开，含星区编辑器与自定义音乐）</li>
+<li>可调难度、可延迟开启的 Renegades 剧情线</li>
+</ul>
+<p class="compat">需非 Steam 版 X3AP.exe、英文语言、停用 Bonus Pack、别装在 Program Files；技术上仍是 LU + Mayhem 3 + Zero Hour 2.2 的封装。</p>
+<p class="fit">👤 <b>2026 年想体验 Mayhem 4X 的新老玩家首选</b>——安装最简单、AI 最聪明、QoL 最完善；但骨子里仍是征服/战争游戏。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=460221" target="_blank" rel="noopener">官方帖 [Mayhem 3] Renegades v5.4（含完整安装包）</a>
+<a href="https://github.com/Hairless-Ape/ZMap/releases" target="_blank" rel="noopener">ZMap 星系生成器（GitHub）</a>
+</p>
+</article>
+</section>
+
+<section id="fl-family">
+<h2>X3：法纳姆遗产<span class="en">Farnham's Legacy &amp; its mods</span></h2>
+<p class="sub">FL 不是 mod——它是 Egosoft 官方发行、社区团队开发的<b>独立扩展</b>，AP 持有者免费领。2021 图把它画成 X3AP 的分支；到 2026 年，它已经是入坑 X3 的默认起点，还长出了自己的小 mod 生态。</p>
+
+<article class="mod" id="fl">
+<div class="mod-head"><h3>X3: Farnham's Legacy<span class="zh">法纳姆的遗产</span></h3>
+<div class="badges"><span class="badge base">拥有 X3AP 即免费</span><span class="badge type">官方独立扩展</span><span class="badge ver">1.3</span><span class="badge alive">社区 mod 生态活跃</span></div></div>
+<p class="summary">Egosoft DevNet 社区团队开发、官方 2021 年发行，把过去要靠一堆 mod 才有的功能<b>做进了本体</b>：外交系统、强化版玩家总部、探索机制、建站服务、真实的星区所有权。剧情承接 AP 的星门关闭事件。自带 <b>65 项 Steam 成就</b>，独立启动、与 TC/AP 旧档不兼容。官方更新停在 1.3，社区通过 Unofficial Patch 和 Guilds 持续维护。</p>
+<ul class="features">
+<li>外交与动态阵营关系系统，可主动经营种族关系</li>
+<li>全新探索机制 + Explorers Guild 探索者公会</li>
+<li>强化版玩家总部（PHQ）与高级设施</li>
+<li>空间站建造服务、新海盗玩法、星区所有权</li>
+<li>新船：无人机航母、装甲运输船等；带超链接的百科全书</li>
+<li>官方增强的 mod 支持（Plugin Manager 原生支持 FL）</li>
+</ul>
+<p class="compat">不少 TC/AP 脚本可在 FL 跑（装进 addon2 逐个测试；论坛实测 MARS、ADS、Pirate Guild 3、Lucike 合集可用，但 Lucike 命令库可能与 FL 自带脚本冲突，需小心处理）；大型总体改造一般不能直接沿用——XRM 要用移植版 FLXRM。</p>
+<p class="fit">👤 <b>所有人的 2026 默认起点，对经济/贸易流、不爱战斗的玩家尤其友好</b>——外交、探索、建站、贸易都比原版丰富且不强制战斗。想保 65 个成就就裸玩；想深度 mod 则以 Unofficial Patch 为基石。</p>
+<p class="links">
+<a href="https://store.steampowered.com/app/483330/X3_Farnhams_Legacy/" target="_blank" rel="noopener">Steam 商店页（免费领取）</a>
+<a href="https://www.egosoft.com/games/x3fl/info_en.php" target="_blank" rel="noopener">Egosoft 官方信息页</a>
+<a href="https://forum.egosoft.com/viewtopic.php?t=440275" target="_blank" rel="noopener">TC/AP 脚本在 FL 的兼容性讨论</a>
+<a href="https://www.xpluginmanager.co.uk/addons/x3-farnhams-legacy-addons/" target="_blank" rel="noopener">FL 专属 mod 列表（X-Plugin Manager）</a>
+</p>
+</article>
+
+<article class="mod" id="fl-patch">
+<div class="mod-head"><h3>FL Unofficial Patch<span class="zh">非官方补丁</span></h3>
+<div class="badges"><span class="badge base">X3FL 1.3</span><span class="badge type">修复合集</span><span class="badge ver">1.3.20</span><span class="badge alive">2026-03 更新 · 现役维护</span></div></div>
+<p class="summary">X-Plugin Manager 作者、论坛版主 <b>Cycrow</b> 维护的社区补丁：官方 1.3 停更后，它事实上接管了 FL 的 bug 修复，开发在 GitHub 公开进行，<b>2026 年 3 月还在出新版本</b>。也是 Guilds 等后续大 mod 的必需前置。装它会 Modified——想保成就的玩家跳过。</p>
+<ul class="features">
+<li>修复联队解散、工厂贸易菜单、舰船升级等大量 bug</li>
+<li>玩家空间站新增货物转移菜单；资产遇袭/损失通知</li>
+<li>SETA 安全开关、星区音乐控制等小功能</li>
+</ul>
+<p class="fit">👤 所有不在乎成就、打算给 FL 上 mod 的玩家的默认第一块基石。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?f=201&amp;t=448962" target="_blank" rel="noopener">Egosoft 官方发布帖</a>
+<a href="https://github.com/Cycrowuk/X3FLPatch/" target="_blank" rel="noopener">GitHub 仓库</a>
+</p>
+</article>
+
+<article class="mod" id="guilds">
+<div class="mod-head"><h3>Guilds<span class="zh">公会</span></h3>
+<div class="badges"><span class="badge base">X3FL + UP 1.3.19+</span><span class="badge type">大型扩展</span><span class="badge ver">Beta v0.88</span><span class="badge alive">2026-04 更新 · 积极开发中</span></div></div>
+<p class="summary">同样出自 Cycrow：把 12 个独立 mod 整合成一个包，新增<b>五个可加入的职业公会</b>（赏金猎人/刺客/领航员/商人/雇佣兵）、多条剧情线、新星区、120 余艘新船。FL 社区当前最受关注的内容型 mod，2026 年仍在 beta 持续更新。</p>
+<ul class="features">
+<li>五公会体系，各有剧情与身份玩法</li>
+<li>Beryll Incursion、Lost Colony 等多条新剧情线；部分新星区随剧情解锁</li>
+<li>整合 Old Plots（找回 TC/AP 旧剧情）、外交扩展、配装管理器等 12 个 mod</li>
+<li>120+ 新船、新阵营、经济调整</li>
+</ul>
+<p class="compat">硬性要求 Unofficial Patch 1.3.19+ 与 X-Plugin Manager 1.91+；安装前须按首帖清单卸载已被整合的单体 mod。</p>
+<p class="fit">👤 想在 FL 里获得更多剧情与长线目标的玩家；<b>含商人公会线，贸易流也有专属内容</b>，赏金/刺客/雇佣兵三条线偏战斗。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?t=459488" target="_blank" rel="noopener">Egosoft 官方发布帖</a>
+<a href="https://guilds.xpluginmanager.co.uk/" target="_blank" rel="noopener">Guilds 官方文档站</a>
+</p>
+</article>
+
+<article class="mod" id="flxrm">
+<div class="mod-head"><h3>FLXRM<span class="zh">FL 版 XRM 移植</span></h3>
+<div class="badges"><span class="badge base">X3FL</span><span class="badge type">平衡/内容移植</span><span class="badge ver">1.3.8</span><span class="badge dead">2023 停更</span></div></div>
+<p class="summary">-XeNoN- 把经典 XRM 的武器、船只与平衡改动<b>部分移植</b>到 FL（原版 XRM 只支持 TC/AP）。移植 XRM/XTC/Cadius 船包的大量船模，导弹速度翻倍并重调伤害，Xenon 更凶残并新增 M7M/M8 舰型。数值与原版 XRM 有差异，需开新档。</p>
+<ul class="features">
+<li>XRM + CPP 武器移植；主力舰速度/护盾/船体全面调整</li>
+<li>改进 Explorer Guild 探索奖励</li>
+<li>可选 XRM System Override Software、Bounties System 等文件</li>
+</ul>
+<p class="fit">👤 明显偏战斗/挑战向；纯经济流收益有限，可跳过。</p>
+<p class="links">
+<a href="https://forum.egosoft.com/viewtopic.php?f=201&amp;t=439763" target="_blank" rel="noopener">Egosoft 官方发布帖</a>
+</p>
+</article>
+</section>
+
+<section id="pick">
+<h2>怎么选<span class="en">2026 年版推荐</span></h2>
+<div class="pick-grid">
+<div class="p"><p class="q">我 2026 年才入坑 / 想要最顺滑的"原味增强"</p>
+<p class="a">直接玩 <b><a href="#fl">X3: Farnham's Legacy</a></b>——免费领、65 个成就、外交+探索+强化 HQ 全内置，过去要靠 mod 堆出来的体验它开箱即有。</p></div>
+<div class="p"><p class="q">我想保住 Steam 成就</p>
+<p class="a">那就<b>什么 mod 都别装</b>（本页全部会触发 Modified，且不可逆）。最多加官方签名 Bonus Pack。想玩 mod 就复制一份游戏目录单独开档。</p></div>
+<div class="p"><p class="q">我主要跑贸易建厂，讨厌打仗</p>
+<p class="a">首选 <b><a href="#fl">FL</a></b>（+<a href="#guilds">Guilds</a> 商人公会线）；想上大 mod 选 <b><a href="#xrm">XRM</a></b>/<a href="#lxxrm">LxXRM</a>（Lucike 物流全家桶，但含海盗/Yaki 威胁脚本）。<b>LU 和 Mayhem 系是战争游戏，慎入。</b></p></div>
+<div class="p"><p class="q">我要更大更平衡的经典 X3</p>
+<p class="a"><b><a href="#xrm">XRM</a></b>（TC/AP 双版本，注意官方下载已失效）；AP 玩家用 <b><a href="#lxxrm">LxXRM</a></b> 一键整合最省心。</p></div>
+<div class="p"><p class="q">我要一张全新宇宙 + 新剧情</p>
+<p class="a"><b><a href="#xtc">XTC</a></b>（199 新星区的新地图）、<b><a href="#tott">ToTT</a></b>（俄式重口剧情+可玩 Xenon）、<b><a href="#nhtc">NHTC</a></b>（法语 v3.0 经济向很强）；全是考古项目，先解决下载再说。</p></div>
+<div class="p"><p class="q">我要舰队自动化 + 终局压力</p>
+<p class="a"><b><a href="#lu">Litcube's Universe</a></b>——MLCC 舰队、Phanon 对手、OCV 终局；记住它和普通 AP 脚本彻底分家。</p></div>
+<div class="p"><p class="q">我要 4X 征服建国</p>
+<p class="a">2026 年直接上 <b><a href="#renegades">Mayhem 3: Renegades</a></b>（一体化安装包，现役维护）；考古党再回头玩 <a href="#mayhem2">Mayhem 2</a>/<a href="#mayhem3">3</a>。</p></div>
+<div class="p"><p class="q">我是星战 / 星际迷航粉</p>
+<p class="a">星战选 <b><a href="#swlu">SWLU</a></b>（要银河内战地图加 <a href="#gic">GiC</a>；要 4X 玩法选 <a href="#sw-m2">SW-M2</a>）。星际迷航的 <a href="#stlu">STLU</a> 已弃坑，尝鲜可以别当正餐。</p></div>
+</div>
+</section>
+
+<footer>
+<p>信息框架与流程图来自 <a href="https://www.youtube.com/watch?v=olkP3DPv2WM" target="_blank" rel="noopener">XenonA7 – X3 Modding Guide 2021</a>；
+所有 mod 归各自作者与团队所有，详见各卡片内的论坛 / ModDB 链接。
+版本号、链接与项目现状核实于 2026 年 7 月（研究底稿见仓库 _src/data.json），如有出入以官方帖为准。</p>
+<p>同作者的姊妹站：<a href="https://fabricsoul.github.io/deeptimes-archive/">深度时空 · 太空游戏攻略存档</a> ·
+<a href="https://github.com/FabricSoul/x3-mods-guide" target="_blank" rel="noopener">本站源码（GitHub）</a></p>
+</footer>
+
+</div>
+</body></html>

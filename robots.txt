@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fabricsoul.github.io/x3-mods-guide/sitemap.xml

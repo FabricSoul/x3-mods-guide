@@ -1,0 +1,1423 @@
+{
+ "groups": [
+  {
+   "id": "xtc",
+   "title": "XTC (X-Tended — Terran Conflict)",
+   "data": {
+    "mods": [
+     {
+      "id": "x-tended-terran-conflict",
+      "name": "X-Tended - Terran Conflict (XTC)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Terran Conflict 3.2 或更高补丁(必须全新纯净安装,不能装任何其他脚本/mod,连官方 Bonus Pack 都不行);另有单独的实验性移植版,基于 X3: Albion Prelude",
+      "summary_zh": "XTC 是 X3: Terran Conflict 的大型总体改造 mod,由 X-Tended 团队制作(即当年 X3: Reunion 上 XTM mod 的团队,64 艘新船中有 39 艘直接从 XTM 移植)。它把原版宇宙整个换成一张含 199 个新星区的全新地图,并加入 64 艘新船、57 种玩家可用新武器、全新 BBS 新闻系统、新任务和游戏内难度选择。最终版 2.2 于 2013-09-06 发布(附 hotfix 2.2a),同时放出了未经团队实测的 X3: Albion Prelude 实验性移植版(experimental,同样有 2.2a hotfix)。必须开新档,不支持原版存档;原版剧情任务在 mod 中不可用(论坛版主 X2-Illuminatus 2025 年在主帖中再次确认)。",
+      "features_zh": [
+       "全新自制宇宙地图:199 个新星区,星区尺寸比原版更大",
+       "新增 64 艘船(39 艘从 XTM 移植、24 艘全新、1 艘启用 Egosoft 未用模型),并重新平衡整体玩法",
+       "57 种玩家可用的新武器,分种族武器体系,配新引擎尾焰与烟迹特效",
+       "全新 BBS 系统:数百篇 XTC 专属静态文章 + 反映宇宙实时事件的动态新闻",
+       "新增空间站通用任务和获取 Leviathan M2+ 的专属任务;原版剧情任务不可用",
+       "游戏内可用的难度设置、统计中心(追踪资产/盈亏/工厂表现)和显示各种族关系的种族关系菜单",
+       "XXL 工厂、可生产护盾/武器/弹药的玩家迷你工厂复合体,装备码头可直接购买装备,玩家造船设施出厂舰船自动命名",
+       "全新星区音乐与战斗音乐,数百项性能调优,以及自制的舰船生成(ship spawn)与 Jobs 引擎"
+      ],
+      "latest_version": "2.2 + hotfix 2.2a(X3TC 最终版,2013-09-06);X3AP 实验版 2.2 + hotfix 2.2a",
+      "status_2026_zh": "已停止开发(最终版 2.2 发布于 2013 年);Egosoft 论坛主帖至今仍有零星问答(最后可见回帖 2026 年 2 月,版主 X2-Illuminatus 仍偶尔答疑);旧官网 thexuniverse.com 整站(含 archive 存档页)已返回服务器错误,主帖首楼的 MediaFire 镜像文件夹已被清空(2026 年 7 月验证为 0 文件),首楼还列有 Mega/OneDrive/Dropbox 镜像,下载前需自行确认可用性",
+      "modified_flag_zh": "会。XTC 未获得 Egosoft 签名(Egosoft 论坛版主 X2-Illuminatus 在 2021 年的提问帖中确认该 mod 未签名,Egosoft 官网下载区挂的也只是未签名的旧版 1.2a),启用后游戏会被标记为 ***modified***",
+      "compat_zh": [
+       "要求全新纯净的 X3TC 3.2+ 安装(不能有任何其他脚本/mod,包括官方 Bonus Pack),且必须开新档,不支持原版或旧版 XTC 存档",
+       "因大量改动游戏文件,多数第三方 mod 不兼容;脚本兼容性由社区专帖维护:如 Commercial Logistics Software、Auto Aim、Cycrow Cheat Package 等可用,Advanced Jumpdrive 会造成价格/货物异常,Extended Mod Pack 2.7、Crew Chatter、Jump to Derelict 不可用(2012 年起的玩家报告汇总)",
+       "XTC 2.0/2.2 本体只兼容 Terran Conflict,不能装在 Albion Prelude 上;AP 玩家需使用单独的实验性移植版(2.2 + hotfix 2.2a),该移植版发布时未经团队实测(故称 experimental),2.2a 修复了激光、星图、开局场景及海盗/Yaki 巡逻等问题",
+       "AP 实验版存在未修复的 NPC 舰船炮塔脚本 bug;团队成员 Killjaeden 2017 年在主帖中给出修复方法:删除/重命名 addon/scripts 下的 !turret 脚本,再从主 scripts 目录复制对应 !turret 脚本进去",
+       "2019 年 2 月玩家 Axeface 将含 AP hotfix 与补丁的 XTC 整合包上传到 Nexus Mods(X3: Terran Conflict 分区,页面名 X-Tended (XTC) for Albion Prelude)"
+      ],
+      "links": [
+       {
+        "label": "Egosoft 论坛主帖:XTC V2.2 发布(含下载镜像与 AP 实验版)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=293490",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛:XTC 2.0 脚本兼容性列表(玩家报告)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=331351",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛:XTC 原始公告帖(2009,标题含手册发布信息)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=260554",
+        "verified": true
+       },
+       {
+        "label": "Steam 讨论:XTC AP 移植版上架 Nexus Mods(2019,Axeface 发布)",
+        "url": "https://steamcommunity.com/app/201310/discussions/0/1777136225042580392/",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛:XTC 未签名/modified 确认帖(2021)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=439180",
+        "verified": true
+       },
+       {
+        "label": "Nexus Mods:X-Tended (XTC) for Albion Prelude(站点反爬 403,存在性经搜索结果确认,未能抓取页面内容)",
+        "url": "https://www.nexusmods.com/x3terranconflict/mods/106",
+        "verified": false
+       }
+      ],
+      "for_whom_zh": "适合已通关原版、想在一张完全陌生的新宇宙里从零探索的老玩家;它是全面型改造(经济、工厂、装备码头系统都保留并有增强),并非纯战斗/征服向,但整体重做了舰船与武器平衡、原版剧情不可用且不兼容多数第三方脚本,上手门槛较高,更适合已熟悉 X3 机制的玩家。",
+      "notes_zh": "官方手册早于 mod 正式版发布(2009 年公告帖标题标注 Manual available! - 12/10/10,而 1.0 版发布于 2010 年底);2.x 时代主帖镜像的文件列表中含手册 v2.11。主帖首楼 MediaFire 文件夹已被清空(2026 年 7 月抓取验证为 0 文件),下载前先看首楼其余镜像(Mega/OneDrive/Dropbox)。ModDB 页面(moddb.com 的 x-tended-terran-conflict)与 Nexus Mods 页面(X3TC 分区 mod 106)均存在,但两站反爬(HTTP 403)无法直接抓取验证内容;x1tp.com 与 xdownloads.co.uk 的下载库也收录有 XTC 2.2 与 AP 实验版文件(同样因反爬未能直接验证)。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nhtc",
+   "title": "New Horizons (NHTC)",
+   "data": {
+    "mods": [
+     {
+      "id": "nhtc-new-horizons",
+      "name": "New Horizons (NHTC)",
+      "name_zh": "新地平线 (NHTC)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Terran Conflict(v2.2 需 3.2 版、v3.0 需 3.4 版,Steam/非 Steam 均可);v2.2 英文帖明确要求先装官方 All-in-One Bonus Package 4.1.01(v3.0 法语帖未再提及);需全新开档,仅限 X3TC,不适用于 Albion Prelude",
+      "summary_zh": "NHTC(New Horizons / Nouveaux Horizons)是法语社区 Xchange Guild 制作的 X3TC 大型总体改造 mod,在原版宇宙基础上扩展新 sector、新船、新装备,并提供 7 个自定义开局和一条贯穿全宇宙的原创完整剧情——官方称其时长约等于原版全部剧情线的总和(Hub 剧情除外)。英文官方版本停留在 2014 年的 v2.2;真正的最终版本是 2020-07-28 发布、仅有法语官方文本的 v3.0 \"Le Renouveau Paranid\"(由版主 Phlt 代表 Xchange Guild 发帖,内容介绍出自开发者 OPR)。v3.0 新增 Paranid 复兴剧情与一个有独立经济和声望体系的新多元文化派系、75 艘新船,并大幅强化建造与经济玩法(78 种原 AI 专属空间站可购买、新增工业生产链)。社区后续制作了俄语翻译和一个不完整的英语翻译整合包。",
+      "features_zh": [
+       "在原版宇宙上扩展十余个带全新背景与音乐的新 sector(不是整张新地图);v3.0 再追加 6 个新 sector,其中 1 个需解开隐藏谜题",
+       "开局宇宙与原版略有不同:Aldrin 星区一开始就与 Commonwealth 及 Terran 星区连通",
+       "大量新船与新舰种:含 M0 超级航母、维修舰等;v3.0 追加 75 艘可入手的新船",
+       "新增激光、导弹、护盾等新武器装备",
+       "7 个难度跨度很大的自定义开局 + 一条覆盖全宇宙的长篇原创剧情(官方描述含 epic battles 与新盟友)",
+       "可选 \"Cockpits\" 版本:每艘船配备带功能显示的驾驶舱",
+       "v3.0 \"Le Renouveau Paranid\" 剧情(官方称数十小时)引入新多元文化派系,开放 78 种原 AI 专属空间站供玩家购买,新增 11 种功能站与工业生产链,目标是让玩家经济完全自给",
+       "v3.0 新增 Hexagate 六向传送门、军火库 (Citadelle Markus)、舰船升级包 (Duplicateurs d'Extensions) 等新设施与商品,并整合 Complex Cleaner、Anarkis Defense System(舰队/防御指挥)等脚本"
+      ],
+      "latest_version": "v3.0(2020-07-28,官方仅法语;英文官方最新为 v2.2,2014-12)",
+      "status_2026_zh": "已停止开发——v3.0(2020-07)后无任何更新:版主 Phlt 于 2021-11-22 在法语帖答复\"没有在准备任何更新\",并于 2022-06-10 确认作者 OPR 已不在社区活跃;英文 v2.2 帖最后回复 2021-08-22,法语 v3.0 帖此后主要作为社区镜像/翻译发布地,最后回复 2024-06-15;官方下载站 3enfamille.net 域名已无法解析(2026-07 实测 NXDOMAIN),只剩帖内社区镜像。",
+      "compat_zh": [
+       "官方首帖明确:与所有其他大型 mod(Transcend、Litcube's Universe、Time of the Truth 等)互不兼容,也不能用于 X3 Reunion / Albion Prelude / X Rebirth",
+       "只能叠加不修改原版文件的纯脚本;首帖列出的兼容脚本包括 MARS Fire Control、Marine Repairs and Training、NPC Bailing Addon、Salvage Commands & NPCs、Improved Boarding 等",
+       "必须全新开档:v2.2 首帖原话称原版或其他 mod 的存档 \"ARE NOT compatible\";但 NHTC 自身旧版存档完全兼容,v3.0 也能识别并沿用 v2.2 存档",
+       "按 v2.2 英文帖安装说明:先装官方 All-in-One Bonus Package 4.1.01,再在启动器中启用 \"NH TC\" 或 \"NH TC Cockpits\""
+      ],
+      "modified_flag_zh": "作为需经启动器 \"Select Mod Package\" 加载的非官方签名总体改造 mod,游戏会进入 **Modified** 状态;据 Egosoft 论坛多个关于 Modified 机制的帖子,存档一旦带上 Modified 标记即无法移除——只能回读未修改的旧存档或重新开档。",
+      "for_whom_zh": "适合想在 X3TC 框架内体验全新长篇剧情、且能接受语言门槛的老玩家——v3.0 对经济/建造流玩家其实相当友好(78 种可购空间站、工业生产链、可自给的玩家经济),但主线剧情包含大规模舰队战,而且 v3.0 官方仅有法语(英文官方只到 v2.2,社区俄译完整、英译不完整),纯英文/中文玩家上手成本较高。",
+      "links": [
+       {
+        "label": "Egosoft 论坛:NHTC v2.2 英文主帖(2014-12,英文最新版)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=375709",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛:NHTC v3.0 法语主帖 \"Le Renouveau Paranid\"(2020-07,最终版,含社区镜像与翻译)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=429332",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛:NHTC v1.2 旧帖(2010,已过时)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=285757",
+        "verified": true
+       }
+      ],
+      "notes_zh": "2026 年更新要点:① 英文社区流传的旧链接——2010 年 v1.2 帖(t=285757)和 2014 年 v2.2 帖(t=375709)——均已不是最新,最终版是法语 v3.0 帖(t=429332)。② 官方下载站 3enfamille.net 域名已无法解析(2026-07 实测),各帖首楼的官方下载链接全部失效;可用下载见 v3.0 帖后几页 alexalsp 整理的 Google Drive 镜像 \"mod NH-3.0 rus-eng-fr fix\"(含俄/英/法文本,2023 年多次更新),同目录还提供背景图与法语语音文件。③ v3.0 无官方英文版:俄语翻译由 alexalsp 于 2021-11-21 首发并持续修补(含合成语音),英语翻译由社区(billm01 等)于 2022-11 起推进、仅完成部分文件,未见整合完成的确认。④ v2.2 是最后一个官方双语(法/英)版本。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tc-story",
+   "title": "Jupiter Incident & Time of the Truth",
+   "data": {
+    "mods": [
+     {
+      "id": "x3-the-jupiter-incident",
+      "name": "X³ - The Jupiter Incident",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Terran Conflict 3.2(独立 mod,以 fake patch 形式安装,无需其他前置;另有可选 282MB 语音包)",
+      "summary_zh": "由 Einheit 101 制作的 X3TC mod,以即时战术游戏 Nexus: The Jupiter Incident 为主题,在获得原模型作者 Jorkin 授权后把 Nexus 的舰船和武器移植进 X-Universe。它加入 37 艘 Nexus 舰船、14 个新星区(含 4 个新船厂)和 15 种高度复刻的 Nexus 武器,并配有新音效、电脑语音、新主菜单和载入画面。没有新剧情——发布帖明言剧情被搁置('Eine Story ist ausgesetzt'),核心玩点是收集、驾驭 Nexus 风格战舰。最终版本 2.2 于 2013-08-26 发布,此后不再有大版本更新。",
+      "features_zh": [
+       "37 艘移植自 Nexus: The Jupiter Incident 的舰船(如 Angelwing、Walhalla、Wotan、Euros、Blitz、Asarja 等)",
+       "14 个新星区与 4 个新船厂(如 Vardrag 母星所在星区:行星 Chakris III 周围有会移动的动画轨道城市飞船)",
+       "15 种精确复刻 Nexus 的武器,配全新音效",
+       "新增电脑语音文件,可读出几乎所有新舰船/武器的名称(需另装 282MB 语音包,第 4 版)",
+       "新主菜单、28 张载入画面和 2 个新开局",
+       "对部分原版舰船做平衡调整(如 Tyr 货舱增至 10000 单位、略微降速并提价)",
+       "以 fake patch 方式安装"
+      ],
+      "latest_version": "2.2(2013-08-26 发布;mod 本体 168MB;语音包第 4 版 282.08MB)",
+      "status_2026_zh": "开发已停止(最终版 2.2 于 2013-08-26 发布;作者 2016 年 11 月明确表示'Für X3 mit ziemlicher Sicherheit niemals'——不会再为 X3 更新),但作者 2025 年 1 月仍修复并重传过文件(更新 juptwo.pck 修复 Jupiter 3/4 配置),发布帖最后回帖为 2025-10-23",
+      "compat_zh": [
+       "仅面向 X3: Terran Conflict 3.2;作者明确表示不兼容也不会移植到 X3: Albion Prelude(2013 年称其'肯定无法在 AP 上运行',2016 年 11 月论坛回复再次确认)",
+       "2.0 发布前论坛曾报告 M6 在 Vardrag 空间站对接会导致舰船损毁,作者当时已将其列入修复清单",
+       "早期 SendSpace 下载源的语音包曾被 Avira 报 Adware(2013-04),2013 年 5 月起改用 Dropbox 链接;作者 2025 年 1 月仍在维护文件",
+       "2024-2025 有玩家报告部分新星区的虫洞无法通行(作者 2025-01 修复 Jupiter 3/4 配置后,2025-10 仍有类似反馈)"
+      ],
+      "for_whom_zh": "适合 Nexus: The Jupiter Incident 情怀玩家和喜欢收集新战舰、打舰队战的战斗向玩家;它没有新剧情,对纯经济/贸易流玩家新增内容很少,不是首选。",
+      "notes_zh": "发布帖位于 Egosoft 德语版块(作者 Einheit 101 为德语区玩家),原计划的剧情战役被搁置;下载为帖内 Dropbox 直链(mod2.2.zip + 语音包 mov.zip)。",
+      "links": [
+       {
+        "label": "Egosoft 德语论坛发布帖 X³ - The Jupiter Incident 2.2",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=325895",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "time-of-the-truth",
+      "name": "X3: Time Of The Truth (ToTT)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Terran Conflict 干净安装(1.5.3 帖注明完整链为 X3TC 3.4 + TOTT 1.5 + 补丁 1.5.2 + 补丁 1.5.3;老版 1.2 要求 3.1),首次安装必须开新档",
+      "summary_zh": "俄罗斯团队 DES-Studio 打造的 X3TC 大型总体改造,带有以 Julian Brennan 为主角的全新主线\"Time of the Truth\"和大量支线。加入 The Ancient 与 The Fallen 两个新种族、多个 Yaki 氏族、80+ 新星区、53 艘新舰船、81 种新空间站/工厂和 40+ 首原创配乐,还能以 Xenon 身份开局蹂躏 X 宇宙。2010 年在 Egosoft 俄语版块首发,2011 年发英文版 1.2,2012 年德文帖出到 1.3 后项目在 Egosoft 线终止;俄方社区其后在自家论坛重制发布 1.5(2017-06-02)至 1.5.3(2019-03-08)。其 1.3 版内容被 Aldebaran_Prime 移植进 X3AP 的 EMC4AP 合集。",
+      "features_zh": [
+       "全新主线剧情\"Time of the Truth\"(Julian Brennan)+ 多条支线(CPU: Far Reconnaissance、CPU: Evolution、Plutarch vs. NMMC、Pirates' Vengeance、Three Sectors Races、The Yaki Enhancement 等);1.3 加入犯罪题材剧情 Corruption(需先完成原版 Terran 剧情)",
+       "新增 The Ancient 与 The Fallen 两个种族,以及多个各有总部(Home)和产业特长的 Yaki 氏族;另有新太空生物 Space Mutant-Flies",
+       "80+ 新星区并重制大部分原版星区;重新设计太阳系、调整跳跃门位置与 NPC 迁移航线",
+       "53 艘新舰船(含 M2L 轻巡逻舰级,如 Imir、Apollo、Ronin、Loki 等)与 81 种新空间站/工厂,含 XL 级大型工厂",
+       "6 种新开局:State's Enemy、Space Veteran、Yaki Rebel、New-built Xenon、Tough Xenon、Xenon-invader;Xenon/Yaki/Ancient 均有独立经济体系",
+       "40+ 首原创配乐;难度等级影响声望与军衔/商衔增速、任务数量以及种族核心星区的巡逻舰密度",
+       "1.5.x 重制版加入打造/合成系统(Nayana 支线)、新剧情(CPU: Disinfection、Xenon Offensive、Deadly Games、CPU: Epidemic 等)、导弹再平衡(Tornado/Phantom/Firestorm)、定点跳跃(跳后护盾降至 10%)、舰体耐久提高 3 倍等"
+      ],
+      "latest_version": "1.5.3(2019-03-08;完整安装链为 1.5 + 补丁 1.5.2 + 补丁 1.5.3,不需要 1.5.1)",
+      "status_2026_zh": "mod 本体已停更(最后版本 1.5.3,2019-03-08);Egosoft 论坛各语言帖多年无更新(德文帖标题已标注 Projekt eingestellt),但官方社区 des-studio.ru 截至 2026 年 4 月仍有发帖活动",
+      "compat_zh": [
+       "需在干净(无其他 mod/脚本)的 X3TC 上独立安装,首次安装必须开新游戏;1.4 与 1.5 的存档可直接升级 1.5.x 补丁继续玩",
+       "主线只在 State's Enemy 开局激活,且需飞行至少 4 小时并与 Argon/Boron/Paranid 声望达 +3(英文发布帖说明)",
+       "TOTT 1.3 内容已被 Aldebaran_Prime 移植整合进 X3AP 合集 EMC4AP(Enhanced Mod Collection for Albion Prelude,最新 2.4.4,2021-01-27);德文 1.3 帖官方标注 Projekt eingestellt 并指定 EMC4AP 为后继",
+       "支持俄/英/波/德四种语言;剧情语音为俄语,英文版为英文文本+俄语配音;德文翻译由 Aldebaran_Prime 等完成(EMC4AP 同样没有德语配音)",
+       "版本对应:英文 1.2 要求 X3TC 3.1,1.5 发布帖要求打到 3.2d,1.5.3 完整链要求 X3TC 3.4(des-studio 论坛说明)"
+      ],
+      "for_whom_zh": "适合想在 X3TC 框架下体验一条全新大型剧情战役和被彻底重塑的宇宙的玩家;内容以剧情+战斗(含 Xenon 入侵、军事任务)为主,虽有新经济体系和大量新工厂,但纯经济/贸易流且排斥战斗的玩家并非其目标受众。",
+      "notes_zh": "原 des-studio.su 域名现 301 跳转到 des-studio.ru,该站为 ToTT 的官方主论坛与下载源;Egosoft 论坛另有俄文原帖(2010,viewtopic.php?t=290305)。ModDB 镜像页 moddb.com/mods/x3-time-of-the-truth 对脚本抓取返回 403,但其 Wayback 存档快照确认了 '53 new ships / 81 new stations and factories' 等官方数据。",
+      "links": [
+       {
+        "label": "Egosoft 英文发布帖 [GLOBAL MOD] X3: Time Of The Truth V.1.2(2011)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=296104",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 德文帖 [MOD-TC] Time Of The Truth Mod V1.3(Projekt eingestellt)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=301716",
+        "verified": true
+       },
+       {
+        "label": "DES-Studio 官方社区(原 des-studio.su,现 301 跳转至此)",
+        "url": "https://www.des-studio.ru/",
+        "verified": true
+       },
+       {
+        "label": "des-studio 论坛:TOTT 1.5 & Patch 1.5.1 重制发布帖(2017-06-02)",
+        "url": "https://www.des-studio.ru/viewtopic.php?f=2&t=217",
+        "verified": true
+       },
+       {
+        "label": "des-studio 论坛:TOTT 1.5.3 最终补丁帖(2019-03-08)",
+        "url": "https://www.des-studio.ru/viewtopic.php?f=2&t=295",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 德语论坛 EMC4AP 帖(含 TOTT 1.3 内容的 X3AP 合集,2.4.4)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=369926",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ap-collections",
+   "title": "EMC4AP & Egosoft misc mods/scripts index",
+   "data": {
+    "mods": [
+     {
+      "id": "emc4ap",
+      "name": "Enhanced Mod Collection for Albion Prelude (EMC4AP)",
+      "name_zh": "X3AP 增强模组合集(EMC4AP,基于 TOTT)",
+      "type_zh": "大型总体改造(合集包)",
+      "base_zh": "经 Steam 安装的 X3: Terran Conflict/Albion Prelude 3.3,且不安装 Bonus Pack(官方帖原文 \"Über Steam installiertes X3TC/AP Version 3.3 ohne Bonuspaket\");需要未经修改的原版文件,另提供免 Steam 启动的 x3ap.exe 方案",
+      "summary_zh": "EMC4AP 是德语社区作者 Aldebaran_Prime 制作的 X3AP 一体化合集包,以俄罗斯团队 DES-Studio 的总体改造 TOTT 1.3(Time of the Truth,新增 The Ancient、The Fallen 两个种族,并可扮演 Xenon)为内核。它把 X3TC、X3AP 与 TOTT 的主线剧情整合进同一个宇宙,并额外加入 10 条新主线。官方帖明言设计目标是\"不求不同或更难,只求更好/更漂亮/更大\"(nicht anders oder schwerer, sondern besser/schöner/größer),面向剧情与冒险向玩家,并可选启用 Cycrow's Cheat Package。官方帖、文档与社区支持均为德语,内置组件语言德英混杂。",
+      "features_zh": [
+       "整合 TOTT 1.3 总体改造:新增 The Ancient、The Fallen 两个种族及专属经济、Yaki 氏族扩展、可扮演 Xenon 并拥有真正的 Xenon 经济",
+       "TC 与 AP 原版主线整合进同一宇宙,另加 10 条新主线(10 neue Hauptplots)及内置 mod 附带的支线",
+       "AP 的 Argon-Terran 战争改为可选,且被限制在 2 个 sector 内",
+       "新增 80+ 个 sector、40 首 sector 配乐;几乎所有舰船与空间站配备能量护盾;\"Altes Volk\"(古老种族)拥有专属 sector 与经济",
+       "X2 式小行星隧道采矿、行星登陆、剧情奖励专属座驾 \"Sunlight Angreifer\" 等特色内容",
+       "内置大量知名脚本:MARS(Gazz 修改版)、CODEA、Lucike 脚本合集、Anarkis Defense System、Advanced Patrol、Bounce 1.7、LIFE、MK3 Optimization Reloaded、Hephaistos Corp 建站服务等",
+       "改进版 Opponent Balancing System(OBS),按玩家自选的难度等级决定敌人强度",
+       "官方定位\"易于安装、全程引导\",可选启用 Cycrow's Cheat Package 作弊工具"
+      ],
+      "compat_zh": [
+       "前置为 Steam 安装的 X3TC/AP 3.3 且不装 Bonus Pack;它大量改写 TShips/TMissiles/Jobs 等原版文件,与 XRM、Litcube's Universe 等同样替换这些文件的大型 mod 天然互斥",
+       "MARS、CODEA、Lucike 合集等脚本已内置,切勿再单独安装;Lucike 的 Sorglospaket 被官方帖明确标注为不兼容",
+       "官方帖称\"应与多数 TC/AP 脚本兼容\",第三楼附有\"已测试兼容的脚本与扩展\"清单(EMC4AP Kompatible, getestete Scripts und Erweiterungen),第三方脚本请照单选用"
+      ],
+      "latest_version": "2.4.4(2021-01-27)",
+      "status_2026_zh": "已停止更新(最后版本 2.4.4,2021 年 1 月 27 日),官方帖首楼至今写着 \"AKTUELL Kein Download verfügbar\"(当前无官方下载)。社区镜像:用户 Lemmi11 于 2024 年 3 月 24 日在帖内发布 Google Drive 镜像并获玩家确认可用,版主 X2-Illuminatus 2024 年 12 月答复求档时再次指向该链接,2025 年 10 月又有用户转贴同一链接;2026 年 6 月仍有玩家发帖求新链接,版主 N8M4R3 2026 年 1 月仍在帖内答疑",
+      "modified_flag_zh": "会。属于非签名总体改造 mod,按 Egosoft 社区脚本/mod 索引对所有非签名内容的通用说明,安装后存档会被打上 ***Modified*** 标记",
+      "for_whom_zh": "适合想一次性体验 TC+AP+TOTT 剧情、追求内容量而非高难度、且不排斥德语文档的剧情向玩家;AP 战争剧情为可选项,非战斗向玩家也能玩,但整体偏剧情任务驱动而非沙盒经济深化",
+      "notes_zh": "德语社区作品,官方帖(280 页、5500+ 楼)与文档均为德语;下载需翻到官方帖末尾数页寻找社区 Google Drive 镜像(2024 年 3 月首发,其后被版主与玩家多次转贴),帖内亦有用户对镜像再分发提出版权疑虑,链接长期可用性无保证",
+      "links": [
+       {
+        "label": "Egosoft 论坛官方帖(介绍/兼容清单/下载讨论)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=369926",
+        "verified": true
+       },
+       {
+        "label": "TOTT(X3: Time Of The Truth)ModDB 页面(DES-Studio)",
+        "url": "https://www.moddb.com/mods/x3-time-of-the-truth",
+        "verified": false
+       }
+      ]
+     },
+     {
+      "id": "x3tc-ap-community-script-mod-library",
+      "name": "[Index] Community Script & Mod Download Library for X3: Terran Conflict and X3:AP",
+      "name_zh": "X3TC/AP 社区脚本与 Mod 下载索引(Egosoft 论坛置顶)",
+      "type_zh": "资源索引",
+      "base_zh": "X3: Terran Conflict 或 X3: Albion Prelude(适用版本以各条目及其原发布帖标注为准)",
+      "summary_zh": "由脚本区版主 Cycrow 于 2008 年 10 月 14 日建立的 Egosoft 官方论坛索引帖,分类收录数以百计的社区脚本与 mod,是查找零散小脚本/小 mod 的总入口。条目统一按\"[日期] 名称(链接)by 作者;一句话简介\"格式排列,直链原发布帖。索引明确警告:所列均为非签名、Egosoft 完全不提供支持的社区内容。想按需组装轻量 mod 方案的玩家应从这里查找,而不是装整包改造。",
+      "features_zh": [
+       "按类别收录:作弊、Artificial Life、战斗、舰队管理、拾荒/采集、热键、情报、导航、海盗/捕获、舰船指令与升级、空间站建设/管理、贸易脚本、僚机指挥、炮塔脚本、实用工具与库脚本等",
+       "Mission Director 内容与完整 mod(库、星系属性、物件可得性、舰船/空间站、总体改造)单列分区",
+       "每条目按\"[YYYY-MM-DD] 名称 by 作者;简介\"格式直链原发布帖",
+       "首楼附非签名脚本的风险说明:不受 Egosoft 支持,安装后会打 ***Modified*** 标记"
+      ],
+      "compat_zh": [
+       "索引同时覆盖 TC 与 AP;两作脚本框架相近,社区共识是绝大多数 TC 脚本可直接用于 AP(\"almost all TC scripts work with AP\"),但修改原版数据文件的 mod 需逐个确认",
+       "AP 兼容性可交叉参考 ptb_ptb 的 \"AP Compatibility Check on Community Scripts and Mods\" 帖(2012 年 11 月)"
+      ],
+      "status_2026_zh": "索引最后一次实质编辑为 2013 年 11 月 25 日,此后不再更新;帖子本身(现为锁定的索引帖)至 2026 年仍可正常访问,依旧是查找存档级小脚本的事实标准入口",
+      "modified_flag_zh": "索引本身不是 mod;其首楼明确说明:所列非签名脚本/mod 完全不受 Egosoft 支持,安装后会给存档打上 ***Modified*** 标记",
+      "for_whom_zh": "适合不想上大型总体改造、只想挑几个小脚本改善体验的玩家——尤其是经济/贸易向、不爱战斗的玩家,可以在贸易、空间站管理、实用工具等分类里找到大量非战斗自动化脚本",
+      "notes_zh": "条目年代久远(多为 2008-2013 年),部分原帖中的下载链接可能已失效;优先选择标注 AP 兼容或有近年回帖确认的脚本",
+      "links": [
+       {
+        "label": "索引置顶帖(Cycrow)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=216690",
+        "verified": true
+       },
+       {
+        "label": "X3: Terran Conflict / Albion Prelude - Scripts and Modding 子论坛",
+        "url": "https://forum.egosoft.com/viewforum.php?f=94",
+        "verified": true
+       },
+       {
+        "label": "AP Compatibility Check on Community Scripts and Mods(ptb_ptb, 2012-11)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=329847",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "ap-visual",
+   "title": "LooManckstrat's Overhaul & Enhanced Shield Effects",
+   "data": {
+    "mods": [
+     {
+      "id": "loomanckstrats-overhaul-mod",
+      "name": "LooManckstrat's Overhaul Mod",
+      "name_zh": "LooManckstrat 全面重制 Mod",
+      "type_zh": "平衡性",
+      "base_zh": "X3: Albion Prelude(最新版本);独立大改 mod,必须开新档,不能叠加在其他 mod 上",
+      "summary_zh": "由 Flippi 制作的 X3AP 大型玩法/平衡重制 mod,作者原话是\"一个更专注战斗、减少繁琐要素的 X3AP\"(a more combat focussed, less annoying X3 Albion Prelude),并非画面增强类 mod。它全面重调了所有舰船、武器、导弹和护盾,舰船出厂即自带装备,并取消了引擎/货舱/舵机调校等刷装备环节。同时新增多个星区(含玩家专属星区群)并大修玩家总部(HQ)。始终停留在 alpha 阶段,2018 年后未再更新。",
+      "features_zh": [
+       "全面重调所有舰船、武器、导弹、护盾的数值平衡",
+       "舰船出厂即自带武器、护盾等装备,免去四处采购装备的繁琐",
+       "取消引擎/货舱/舵机调校(tunings),所有舰船(含敌舰)始终满速满盾",
+       "所有武器和导弹均有对应工厂可生产(含 Hammerhead 等特殊武器)",
+       "HQ 大修:造船更快、所需资源种类更少;另有可建造几乎所有空间站的特殊 HQ(作者自称目前定价过低)",
+       "新增多个星区,包括玩家专属星区群和新的 Terran 工厂",
+       "新星区采用官方未用过的命名并带电脑语音播报",
+       "以 fake patch 方式安装(mod.cat/dat 放入 addon 文件夹并重命名为下一个编号),含德/英双语文本"
+      ],
+      "compat_zh": [
+       "必须开新档:与原版存档及其他 mod 的存档均不兼容;alpha 阶段新版本也不保证兼容旧档",
+       "修改 Globals、HQ、TBullets、TCockpits、TDocks、TFactories、TLaser、TMissiles、TShields、TShips、TWareT、WareLists、WareTemplate、x3_universe 等大量文件,与任何改动这些文件的 mod 互斥",
+       "作者推荐搭配 SunBlade 的 Square Galaxy Map mod 以完整显示新增星区",
+       "与 CODEA 脚本存在已知冲突:战机降落时预装武器会被卸下"
+      ],
+      "latest_version": "0.35 alpha(2018-09-13)",
+      "status_2026_zh": "已停止更新(最终版 0.35 于 2018-09-13 发布,帖内无 2019 年后发言,主帖最后编辑 2021-08-19);官方下载链接(file-upload.net)经实测返回 \"Datei existiert nicht!\",文件已被删除,且未发现 ModDB/Nexus 镜像",
+      "links": [
+       {
+        "label": "Egosoft 论坛英文主帖",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=398891",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛德文帖(2018-05 首发)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=398944",
+        "verified": true
+       },
+       {
+        "label": "XenonA7《X3AP - Guide to mods in 2021》视频指南(YouTube)",
+        "url": "https://www.youtube.com/watch?v=olkP3DPv2WM",
+        "verified": true
+       }
+      ],
+      "for_whom_zh": "适合喜欢正面战斗、讨厌刷装备和调校等繁琐环节的玩家;它以战斗为核心并刻意让玩家\"不再被迫参与经济\",对以经济/贸易为主、回避战斗的玩家吸引力很低,且目前下载已失效,实际上难以入手。",
+      "modified_flag_zh": "主帖未提及 Modified 标记/成就影响,不作断言",
+      "notes_zh": "始终处于 alpha:HQ 数值偏强且过于便宜(调试遗留)、预装装备因引擎限制无法被击毁、买卖同型标准武器会导致预装武器被卸下、个别舰船(Excalibur、Paranid Perseus、Yaki Susanowa)新模型的驾驶舱位置有 bug。XenonA7 2021 视频指南中提及的该 mod,截至 2026 年应视为\"已消失\"——除非社区有人重新上传,否则无法下载。"
+     },
+     {
+      "id": "enhanced-shield-effects",
+      "name": "Enhanced Shield Effects (Verbesserte Schildeffekte)",
+      "name_zh": "强化护盾特效(护盾气泡)",
+      "type_zh": "画面增强",
+      "base_zh": "X3TC 或 X3AP;以 AL(人工生命)插件形式运行",
+      "summary_zh": "由德国玩家 daye 基于 Einheit 101 的护盾气泡素材制作的纯视觉 mod,德语原名 Verbesserte Schildeffekte(Schildblasen),即 XenonA7 2021 视频指南里的 \"Enhanced Shield FX\"。护盾被击中时,舰船和空间站周围会显示护盾\"气泡\"受击特效,让战斗反馈更直观。提供纯白色和按种族配色两个版本,通过游戏内 AL(人工生命)菜单开关。最终版 V1.103 于 2014-06 发布,项目已官方宣告结束。",
+      "features_zh": [
+       "护盾受击时在舰船/空间站周围显示可见的护盾气泡特效",
+       "提供纯白色(white)和按种族配色(color)两种版本",
+       "覆盖约 95% 的原版舰船与空间站",
+       "M4/M5 等小型舰因体积过小未纳入特效范围,特效主要覆盖 M3 及以上舰级",
+       "以 AL 插件实现,可在游戏内\"人工生命(AL)设置\"菜单随时开关",
+       "可选的玩家座舰护盾受击音效",
+       "另有针对 Time of the Truth mod 的专用兼容版(2014-07,仅 X3TC,作者标注为不受支持的测试版)",
+       "配套资源帖提供 16 个预制护盾气泡、所需脚本、14.cat/dat 及 RTF 教程,供 modder 给自定义舰船挂接气泡"
+      ],
+      "compat_zh": [
+       "同时支持 X3TC 与 X3AP;V1.103 下载按 white/color 两个版本区分",
+       "其他 mod 的自定义舰船不会自动获得气泡:按原版舰级模板分配护盾特效,非标准船体需手动改脚本挂接,否则气泡尺寸可能不匹配",
+       "存在为 Time of the Truth mod 单独制作的兼容测试版"
+      ],
+      "latest_version": "1.103(2014-06-14 重新发布,作者声明为最终版)",
+      "status_2026_zh": "已停止更新,作者官方宣告项目结束([Projekt beendet],最终版 V1.103 于 2014-06 发布;资源帖最后更新 2013-12-21);经实测主帖 Dropbox 直链(旧式 /u/ 公共链接)已返回 404,Mediafire 备用文件夹仍存在但为空(0 个文件),下载实际已全部失效",
+      "links": [
+       {
+        "label": "Egosoft 论坛主帖(mod 本体,德语)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=343816",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 论坛资源/教程帖(Einheit 101 的 Schildblasen 素材)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=340315",
+        "verified": true
+       },
+       {
+        "label": "XenonA7《X3AP - Guide to mods in 2021》视频指南(YouTube)",
+        "url": "https://www.youtube.com/watch?v=olkP3DPv2WM",
+        "verified": true
+       }
+      ],
+      "for_whom_zh": "适合想让战斗画面更有打击反馈感的玩家;它是纯视觉特效、完全不改数值和玩法,对以经济/贸易为主的玩家没有任何负面影响,只是几乎看不到收益。不过截至 2026 年下载链接已全部失效,实际难以入手。",
+      "modified_flag_zh": "主帖未提及 Modified 标记/成就影响,不作断言",
+      "notes_zh": "主帖和资源帖均为德语(Egosoft 德语版块),但安装不需要德语能力。资源帖作者 Einheit 101 提醒:白色贴图因 4 分区 UVW 贴图不宜做动画;自制气泡需 3DS Max/Gmax、BOD Compiler、DBOX 2 等工具(Gmax 另需 YAGG)。资源帖的 Dropbox 教程包链接经核查无法确认是否仍有效。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "xrm",
+   "title": "XRM & LxXRM",
+   "data": {
+    "mods": [
+     {
+      "id": "xrm-x3-rebalance-mod",
+      "name": "X3 Rebalance Mod (XRM)",
+      "name_zh": "X3 重平衡 Mod(XRM)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3TC 3.2c 或 X3AP 3.1(TC/AP 双版本均支持,Windows/OSX/Linux;官方帖明确要求开新档)",
+      "summary_zh": "XRM 是 X3TC/AP 的全面改造(total conversion)Mod,对舰船、武器、画面、音效乃至整个宇宙进行重平衡。作者 Paul Wheeler(早期与 Mizuchi 合作,后者在 1.06 版后退出)的目标是\"没有无脑最强船\":全部原版舰船重新调校,并新增 200 余艘船和 10 种带全新特效与音效的武器。宇宙新增 50 多个带完整描述和语音播报的具名星区,还引入种族军事情报网络、赏金系统、商人议价系统等新机制。它更偏向打磨原版核心玩法而非彻底改变玩法,是 2010 年代 X3 社区最主流的大型 Mod 之一。",
+      "features_zh": [
+       "全部原版舰船重平衡,同级舰船跨种族对等,官方帖原话\"确保没有 'I Win' 船\"",
+       "新增 200+ 艘舰船(官方帖点名 Goner Crusader M3、Paladin M2 等)",
+       "10 种新武器,带全新特效与音效,武器配置有种族特化(基于 Litcube 的 CWP 脚本)",
+       "宇宙新增 50+ 个具名星区,全部有完整星区描述并支持舰载电脑语音播报",
+       "种族军事情报网络(Military Intelligence Network):实时通报入侵、军事打击与海盗动向",
+       "赏金系统与商人/议价(bartering)系统,经济玩法有实质改动",
+       "可选购买轨道武器平台(OWP)与多种玩家总部",
+       "顺带修复大量原版 TC 的 bug(座舱位置、炮塔/镜头视角、模型问题等)"
+      ],
+      "latest_version": "1.30d(2013-12-02)",
+      "status_2026_zh": "已停止更新(最终版 1.30d,2013 年 12 月);官方帖至 2026 年 2 月仍有回帖,但官方 OneDrive 分卷下载已失效——2026 年 1 月多名用户报告 Access denied,2026 年 2 月有玩家靠社区网友分享才补齐分卷,目前需在帖内向社区求档",
+      "links": [
+       {
+        "label": "Egosoft 官方论坛发布主题帖 [TC/AP]",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=304158",
+        "verified": true
+       },
+       {
+        "label": "GOG 论坛安装教程(全平台,2015-12)",
+        "url": "https://www.gog.com/forum/x_series/howto_install_the_x3_rebalance_mod_xrm_all_operating_systems",
+        "verified": true
+       }
+      ],
+      "compat_zh": [
+       "官方帖点名不兼容:XTended(XTC)、Combat Mod III/IV 等全面改造 Mod",
+       "官方帖点名不兼容 X3 Unleashed(与 XRM 的 Jobs 文件冲突)",
+       "与任何加船类 Mod、全座舱(cockpit)类 Mod 不兼容;Litcube's Universe 这类只兼容专属脚本的总体改造同样互斥",
+       "兼容 MARS(需装 XRM 专用数据文件)、Complex Cleaner(注意 cat/dat 加载顺序)、Enhanced Equipment Docks(仅限特定版本)",
+       "Gazz 的 Missile Defence Mk2 在 TC 版下被官方帖称为\"必备\""
+      ],
+      "modified_flag_zh": "安装 XRM 会使游戏被标记 **Modified**,Modified 状态下无法获得 Steam 成就(Steam 社区讨论中即以 XRM 为例确认此机制);只有官方签名脚本和部分纯 cat/dat 假补丁类改动可以不触发 Modified,而 XRM 含脚本必然触发",
+      "for_whom_zh": "适合想保留原版玩法框架、但希望宇宙更大更平衡的老玩家;内容以舰船/武器/战斗平衡为主,但商人议价与经济改动也让贸易向玩家有实质收益,不强迫打仗。",
+      "notes_zh": "官方帖标题即为 [TC/AP],TC 3.2c 与 AP 3.1 均支持。2026 年最大的现实问题是官方 OneDrive 下载已失效(2026 年 1 月起多人报告无法访问),获取全部分卷需在官方帖内向社区求档;GOG 教程仍指向官方帖。"
+     },
+     {
+      "id": "lxxrm",
+      "name": "LxXRM (Lucike XRM Resurrection Modding Package)",
+      "type_zh": "子模组(XRM 整合扩展包)",
+      "base_zh": "X3AP(官方帖注明 ONLY FOR ALBION PRELUDE)+ Cycrow's Plugin Manager V1.531(安装第一步即要求);XRM 本体由安装包自带,无需单独下载 XRM",
+      "summary_zh": "LxXRM 是 michtoen 制作的一键整合安装包,把 XRM、全套 Lucike 脚本和 Resurrection 等 40 多个 Mod/脚本按兼容顺序自动装入 X3AP。它解决了\"XRM + Lucike 脚本 + 各种流行脚本\"手动整合极其繁琐、易冲突的问题。可选组件包括 TCAP(在 AP 里玩 TC 剧情)和 Lost Colony,并附带 CPP 性能补丁与 X3 Customizer 调优。相当于 2019 年版的\"XRM 全家桶\"。",
+      "features_zh": [
+       "一个安装器整合 40+ 个 Mod/脚本,自动处理安装顺序与修复补丁",
+       "内含完整 XRM 本体",
+       "全套 Lucike 脚本合集(以贸易、物流、舰队自动化功能著称)",
+       "可选 TCAP(在 AP 中游玩 TC 剧情)与 Lost Colony 剧情",
+       "CPP 性能补丁 + X3 Customizer 调优,改善帧数与稳定性",
+       "工业/建站增强:Complex Cleaner、Enhanced Equipment Docks、Advanced/Saturn Complex Hubs",
+       "势力威胁类脚本:Pirate Guild、Yaki Armada、Phanon XRM、Improved Khaak、Revelation for XRM、Military Base Response Revamp",
+       "杂项:NPC 跳伞(bailing)、Awesomefied 武器特效(可选配置)、Bounce、Missile Safety、MARS、SCS、GPS、X-Achievements 等"
+      ],
+      "latest_version": "3.1(2019-10-06)",
+      "status_2026_zh": "原作者已停止更新(最后版本 3.1,2019 年 10 月),但官方帖内社区仍活跃:2025 年 7 月有玩家发布 New Home 剧情星区命名 bug 修复,2025 年 10 月用户 Echo4 发布集成各修复的重打包版并提供 Dropbox/Google Drive/MediaFire 镜像,最近回帖到 2026 年 2 月",
+      "links": [
+       {
+        "label": "Egosoft 官方论坛主题帖(LxXRM 3.1)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=399184",
+        "verified": true
+       },
+       {
+        "label": "Enigma Expansion 子扩展主题帖(仅限 LxXRM 2.0)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=417082",
+        "verified": true
+       }
+      ],
+      "compat_zh": [
+       "仅面向 X3AP,官方帖用大写注明 THIS IS ONLY FOR ALBION PRELUDE,不支持单独的 TC 安装",
+       "必须先安装 Cycrow's Plugin Manager V1.531",
+       "不要与手动安装的 XRM 叠加:安装包自带并管理 XRM 本体",
+       "第三方 Enigma Expansion v1.975 仅兼容 LxXRM 2.0,其帖子标题明确注明 NOT COMPATIBLE WITH LxXRM 3.0",
+       "2025 年帖内报告 TC 剧情(TCAP)存在触发问题,社区修复方法为重命名相关 cat/dat 编号;Echo4 的 2025 年 10 月重打包版已集成该修复"
+      ],
+      "modified_flag_zh": "整合包内含大量未签名脚本(Lucike 脚本、XRM 等),游戏必然被标记 **Modified**,Modified 状态下无法获得 Steam 成就(Steam 社区讨论对该机制有明确确认)",
+      "for_whom_zh": "很适合偏好贸易/物流经营的玩家——Lucike 脚本正是以贸易与物流自动化闻名——同时也想省去手动整合几十个 Mod 麻烦的人;但包内含 Pirate Guild、Yaki 入侵等战斗压力型脚本,完全厌恶战斗者需注意。",
+      "notes_zh": "名称全称为 Lucike XRM Resurrection Modding Package,作者 michtoen,首发 2018 年 7 月。下载为作者自建服务器的 zip 直链(LxXRM31.zip,约 160MB),2026 年 7 月实测仍可正常访问;官方帖内另有 2025 年 10 月社区重打包版的 Dropbox/Google Drive/MediaFire 镜像可作备份。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lu",
+   "title": "Litcube's Universe (X3LU)",
+   "data": {
+    "mods": [
+     {
+      "id": "litcubes-universe",
+      "name": "Litcube's Universe (LU)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Albion Prelude(Steam 明确标注 AP 需要拥有本体 X3: Terran Conflict 才能游玩)+ 官方最新补丁,且须干净安装;不得安装 Bonus Pack 与 Cycrow Plugin Manager",
+      "latest_version": "1.7.2(2016-08-24,安装方式为 1.7.1 基础包[2016-08-20] + 1.7.2 补丁;另有原声音轨 1.2.1、GUI 包 1.2.7、E/I 存档导出导入包 2.2.6)",
+      "summary_zh": "Litcube's Universe(LU)是 X3: Albion Prelude 最著名的引擎级总体改造,由 Litcube 历时约 7 年开发(官方 wiki 原文:7 years in the making),主打大规模舰队战、深度自动化、全面性能优化,并给沙盒加入真正的\"终局\"威胁。它引入与玩家对等经营扩张的 AI 企业 Phanon Corporation,以及盘踞星图远东、不断扩张的敌对势力 OCV。配套 MLCC 舰队指挥、Saturn Complex Hub 紧凑建站、Station/Dock Agent 自动化、彻底重写的股票交易所等大量系统。2016 年随 1.7.2 版停止更新,至今仍是 X3AP 改造的标杆,也是 SWLU 等后续大型 mod 的基础。",
+      "features_zh": [
+       "Phanon Corporation:与玩家对等的 AI 竞争企业,会交易、思考、作战、建造并不断扩张(官方 wiki 原文:They trade, fight, think, and build just like you do)",
+       "OCV:官方 wiki 称其为\"星图远东正在崛起的威胁\"(an emerging threat in the far East of the galaxy),会攻占星区,形成必须应对的终局压力",
+       "MLCC(Military Logistics Command Center)舰队指挥中枢:编组舰队、预设交战指令、自动加油补弹、拦截星区威胁",
+       "Saturn Complex Hub:用 Terran 科技把大型联合体压缩进单个紧凑枢纽站(官方 wiki:Easier to setup, better performance)",
+       "Station Agent / Dock Agent / 改动版 Universe Trader 等自动化贸易与后勤工具,以及 Dockware Manager、Template Manager 和 Hangar 系统——按舰船模板自动补充舰队战损(官方 wiki:set and forget to rebuild your fleet on your specifications)",
+       "从零重写的股票交易所(官方 wiki:a completely new system that overrides the vanilla stock exchange system),以及 FLC(Fightrank Loot Chance)战利品系统——击毁敌舰时每件装备按战斗军衔决定的概率掉落而非随舰摧毁",
+       "战斗规模显著升级,官方 wiki 称仅靠 M7 已不够用,需要驱逐舰、M6 联队和满载战机的多艘航母;全局性能提升与大量原版 bug/烦人设定修正(官方 wiki:increased performance across the board)",
+       "自带专用 GUI 界面包与原声音轨;通过 E/I(Export/Import)体系把帝国资产导出后导入新版本的全新开局,实现跨版本迁移"
+      ],
+      "compat_zh": [
+       "官方 FAQ 与安装指南明确:Cycrow Plugin Manager 不兼容(FAQ 原文:Lucike's script library overwrites a few key LU references),Egosoft Bonus Pack 不兼容,均不要安装",
+       "官方安装指南原文:凡不是作者注明专为 LU 设计的 mod/脚本一律视为不兼容(Mods not specifically designed for LU as per author description are not compatible)——2021 流程图\"绝大多数 X3AP 脚本在 LU 上不能用\"的说法属实",
+       "少数例外确证:MRT(Marine Repairs and Training,作者 DrBullwinkle)自 v2.12(2014-04-05)起专门重命名脚本适配 LU,并加入 LU 专用商品 \"MRT: Marine Repair Tools and Computer-Based Training Simulator\"(最新版 v2.14)",
+       "社区有专门的 \"[Index][LU] Scripts and Mods Library for Litcube's Universe\" 索引帖(solarahawk,2015-05 建,更新至 2017-02),想加装脚本只应从该列表选;帖内警告原文:很多脚本表面能跑,实际会因 LU 改动的 ware 代码及被重写/删除的原版脚本产生隐蔽错误(non-obvious errors)",
+       "Star Wars LU(SWLU,ModDB)等衍生 mod 以 LU 1.7.2 为前置基础"
+      ],
+      "modified_flag_zh": "会。LU 属于未经 Egosoft 签名的脚本/mod 总体改造;据 Steam 官方讨论区多帖证实,X3AP 安装此类内容后无法获得 Steam 成就,存档一旦被标记 **Modified** 即永久保留(即便之后删除 mod 也无法移除),要恢复成就资格需彻底重装干净版并重新开局",
+      "status_2026_zh": "已停止开发(官方 Change Log 终止于 1.7.2,发布于 2016-08-24,此后再无更新,也无人接手);原官方 wiki litcube.xtimelines.net 已下线(2026-07 实测连接失败);robunderscore.github.io 上的社区镜像完整保存了 wiki 内容,但镜像页面上的安装包下载链接(Wasabi S3 与站内相对链接)2026-07 实测已全部 404 失效,目前可用的下载是第三方站 GamePressure 提供的 1.7.2 完整包(901.8 MB,https://www.gamepressure.com/download.asp?ID=65906,实测可下载);Egosoft 论坛主帖(717 页、共 14,324 帖)至 2025-12 仍有零星求助与讨论",
+      "notes_zh": "对 2021 流程图的逐项核实:Phanon、MLCC、Saturn Complex Hub、性能/稳定性优化均在官方 wiki 镜像得到确认;但\"重写 OOS 战斗\"与官方 FAQ 原文相悖——FAQ 明确写 \"OOS combat is the same as the latest patched vanilla\"(LU 的 OOS 与官方最新补丁一致,真正变大变强的是 IS 玩家在场战斗);\"galaxy ranks\"未能在官方 wiki 任何页面确认,LU 实际的军衔相关新系统是 FLC——wiki 专页确认全称为 Fightrank Loot Chance,即按战斗军衔决定装备掉落概率,引用时建议改用该说法。安装顺序(官方 Installation 页确认):干净安装 X3AP → 1.7.1 基础包 → 1.7.2 补丁 → 原声音轨 → 任选 GUI;官方明确警告部分安装程序会清空 X3/addon 部分目录(WARNING: Some installers wipe data;基础包会清空 addon\\loadscr 与 addon\\scripts),务必按 Installation 页步骤执行;老存档跨大版本需用 E/I 包:旧安装内执行 Export 生成 8382-L044.xml,复制到新安装 addon\\t 后以 New Game -> Damyath Import 开局导入。",
+      "for_whom_zh": "适合想要大规模舰队战、帝国自动化管理和明确终局挑战的 X3 老玩家;OCV 威胁与 Phanon 竞争不可回避、整体偏战斗/征服向,虽然其贸易自动化非常出色,但完全不想打仗的纯经济玩家会被系统性军事压力劝退。",
+      "links": [
+       {
+        "label": "Egosoft 论坛官方主帖(Litcube 2014-04-22 发布,717 页 / 14,324 帖)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=365706",
+        "verified": true
+       },
+       {
+        "label": "官方 wiki 社区镜像 · 主页(原 litcube.xtimelines.net 已下线)",
+        "url": "https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Main_Page.html",
+        "verified": true
+       },
+       {
+        "label": "官方 wiki 镜像 · 下载页(各组件版本号来源;注意页内安装包链接已全部失效,下载请走 GamePressure)",
+        "url": "https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Download.html",
+        "verified": true
+       },
+       {
+        "label": "官方 wiki 镜像 · Features & Changes 特性页",
+        "url": "https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Features.html",
+        "verified": true
+       },
+       {
+        "label": "[Index][LU] LU 专用脚本与 mod 兼容索引帖(Egosoft 论坛)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=380168",
+        "verified": true
+       },
+       {
+        "label": "MRT(Marine Repairs and Training)官方发布帖——LU 兼容例外",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=324152",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "lu-scripts",
+   "title": "Misc mods/scripts for LU",
+   "data": {
+    "mods": [
+     {
+      "id": "lu-scripts-mods-library-index",
+      "name": "[Index][LU] Scripts and Mods Library for Litcube's Universe",
+      "name_zh": "LU 脚本与 Mod 资源库(Egosoft 论坛索引帖)",
+      "type_zh": "资源索引",
+      "base_zh": "X3: Albion Prelude + Litcube's Universe(帖内所有条目均以 LU 为前置)",
+      "summary_zh": "solarahawk 于 2015 年 5 月在 Egosoft 官方论坛创建的索引帖,集中收录专为 Litcube's Universe 制作或适配的第三方脚本与 Mod,也是 XenonA7 2021 年 X3 Mod 视频指南中提到的 \"LU 杂项 Mod 收集帖\"。条目按人工生态(Artificial Life)、玩法微调、信息工具、任务、贸易/生产脚本、UI/HUD 及杂项分类,每条附论坛链接与简介。首帖共编辑 51 次,最后一次整理于 2017 年 2 月,但帖子至今仍有零星回复(最后一帖 2025-03),仍是 LU 玩家寻找周边脚本的第一入口。Joubarbe 的 Mayhem、Phanon Plus 等知名作品也收录于此。",
+      "features_zh": [
+       "收录约 26 个专为 LU 制作/适配的脚本与 Mod,分类整理并附下载链接",
+       "舰队 AI:Anarkis Defense System – LU Edition / Joubarbian Edition(自动防务与护航)",
+       "Joubarbe 系列:Mayhem、Phanon Plus、Revelation Plus、The Joubarbian Toolkit",
+       "信息工具:Galactic News Service – LU Edition、Ship Browser(游戏内舰船对比)、Satellites Monitoring",
+       "贸易/建造:Mk3 Improvement Reloaded Reloaded(增强 Mk3 贸易软件)、EasyConnect 综合体连接器",
+       "开局与任务:Diverse Game Starts – LU Edition、X-Missions Reloaded / Overloaded",
+       "UI/画面:Cockpit Mod、LU Gold UI HUD、Pure X HUD、Space Dust Restored、Alternate Ringless Gates,另有 memeics 的 Small Improvements and Fixes 等杂项",
+       "2019-06 有用户回帖确认帖内链接全部有效(\"All the links work. Even after so many years.\");2021–2025 年仍偶有玩家回帖提问求 Mod"
+      ],
+      "latest_version": "索引首帖最后整理于 2017-02-19(共编辑 51 次)",
+      "status_2026_zh": "索引本身已停止维护(首帖最后编辑 2017-02),但帖子仍偶有回复(最后一帖 2025-03-24);2019 年有玩家确认帖内链接全部有效",
+      "compat_zh": [
+       "帖内条目均专为 LU 制作或适配;LU 大幅改动了游戏底层,普通 vanilla TC/AP 脚本不能想当然直接装进 LU",
+       "IR2(Improved Races 2)不在此索引中:在配套的 LU Addon/Script 兼容性帖中,Joubarbe 明确回复 \"Will not work. Not compatible. Don't install this over LU\"(2015-07)——它是 vanilla AP 脚本,勿与 LU 混装",
+       "配套的 \"Litcube's Universe - Addon/Script Compatibility Thread\"(Sinnerman49,2014 年起)提供 vanilla 脚本实测清单:OK Traders、Teleporter、Salvage Commands and NPCs、Smart Turrets 等可用;CODEA v3 需改版 LucikesLibraries、CAG 需兼容补丁、MARS 需针对新武器更新;LIFE、Galaxy Explorers 判定不兼容",
+       "Complex Cleaner 一般无需安装:兼容性帖中的建议是直接用 LU 内置的 Saturn Complex Hub(注意其为单一货物 Hub,功能不完全等同 Complex Cleaner)"
+      ],
+      "modified_flag_zh": "帖内收录的均为第三方脚本/Mod,且都以 Litcube's Universe 为前置——LU 环境下存档本就带 **Modified** 标记,再叠加这些脚本不会有额外损失",
+      "links": [
+       {
+        "label": "Egosoft 论坛索引帖:[Index][LU] Scripts and Mods Library",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=380168",
+        "verified": true
+       },
+       {
+        "label": "配套帖:LU Addon/Script Compatibility Thread",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=367414",
+        "verified": true
+       }
+      ],
+      "for_whom_zh": "适合已装好 LU、想按需补充小功能的玩家查阅;其中 Mk3 Improvement、EasyConnect、GNS、Ship Browser、Satellites Monitoring 等条目偏经济/贸易与信息管理,对不爱战斗的商业流玩家很友好,战斗向大改(如 Mayhem)则需另行斟酌",
+      "notes_zh": "重要更正:若有指南把 IR2(Improved Races 2)当作该帖收录条目属于误传——经核实 IR2 既不在此索引中,也被官方兼容性帖明确判定与 LU 不兼容。另注意帖内的 Mayhem 后来发展为独立大型总体改造(ModDB 上已出到 Mayhem 3,2019 年 12 月起开发),不再只是 LU 附属脚本。索引作者 solarahawk 自 2017 年 2 月后未再更新首帖,此后新出的 LU 周边不再被收录。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "swlu",
+   "title": "Star Wars LU (SWLU) & Galaxy in Chaos",
+   "data": {
+    "mods": [
+     {
+      "id": "swlu",
+      "name": "Star Wars LU (SWLU)",
+      "name_zh": "星球大战 LU(SWLU)",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3: Albion Prelude(必须是 X3AP,作者在 ModDB 明确回复 'You need X3AP for this mod';ModDB 页面本身挂在 X³: Terran Conflict 分类下)。1.3.0 起安装包已把 LU 整合进游戏文件('no more installing LU first'),可直接装在干净的 X3AP 上;旧版 1.2.x 需先自行装好 Litcube's Universe 1.7.2(核心 + 1.7.2 补丁 + 原声 + GUI)再覆盖 SWLU",
+      "summary_zh": "SWLU 是基于 Litcube's Universe 1.7.2 框架从零打造的星球大战总体改造,由 SWLU Dev Group 开发(XenonArchitect7,即 XenonA7,任 Lead Developer;1.3.0 起主开发为 Purls),舰船资源最初取自 MikSka(Mikhail Skatchkav)的 Star Wars Reborn,后扩充 Warb Null、Jeroenimo、Dinoff 等作者的模型。加入约 250–300 艘星战舰船(含变体;ModDB 页面简介先后写过 294 与 250+,1.3.0 特性列表写约 300),与原版/LU 约 400 艘并存,总计约 650–700 艘,横跨 Old Republic、Clone Wars、Galactic Civil War 与 Legends ABY 四个时代。全部激光的特效、音效与舰船适配按星战风格重做,并围绕 LU 的战斗平衡调整;多数贸易品换成星战主题,X3 各阵营映射为星战势力。自 1.3.0 起自带安装器且 LU 已整合,安装门槛大幅降低。",
+      "features_zh": [
+       "约 300 艘星战舰船(含变体,官方 1.3.0 特性列表口径;页面简介写 250+/294),覆盖 Old Republic、Clone Wars、Galactic Civil War、Legends ABY 四个时代,可在特殊星区购买",
+       "全部激光特效/音效星战化并重新平衡:射程与弹道持续时间为普通 LU 的两倍,PAA/TBC/PALC/FBC 等重型激光射速加倍、伤害减半",
+       "多数贸易品替换为星战主题商品(如 Admiral Ackbar Cereal),X3 阵营映射为星战势力,NPC 按星战设定互相开战(Empire/Rebel、Republic/Separatist)",
+       "共 21 个开局(gamestart),覆盖各阵营与各种难度/剧本;另有隐藏维修船与 Battle Sectors(Heretic's End、Duke's Domain)等内容",
+       "1.3.0 新增安装器、重新加入主力舰弃舰机制(TL/M7 战斗军衔 19 级起、M1/M2 28 级起),并把 LU 与 Alaankwa 整合进游戏文件",
+       "完整保留 LU 玩法框架:自动化物流、mobile mining、MLCC 舰队体系、Phanon Corporation 竞争对手、OCV 入侵终局等",
+       "为所有星战舰船调校 PSCO1/Klaus11 驾驶舱;1.3.0 起 LU Wiki 全文与 SWLU 提示内置进游戏百科",
+       "官方 Discord 提供附加模组(GiC、IR2 SWLU 版、Mothership Mod、MARS for LU 等)、恢复原版战斗手感的 Vanilla balance 补丁与技术支持"
+      ],
+      "compat_zh": [
+       "官方 ModDB 页面与安装说明明确:LU 以及 SWLU 与绝大多数 X3AP mod 高度不兼容,只有特定 mod/脚本可用;SWLU 还与 Mayhem 等其他大型 LU mod 不兼容,且不要用 Plugin Manager 安装 LU/LU mod",
+       "存在 Improved Races 2(IR2)的 SWLU 专用版,经 SWLU Discord 分发(ModDB 主页与安装说明均提及):各阵营互相争夺、占领星区,玩家亦可参战夺取领土;官方不建议首个周目就用",
+       "官方安装说明强烈推荐 Joubarbe 的 Satellites Monitoring,并建议不喜欢 Saturn Complex Hub 的玩家使用其 Internal Distribution Network;主页另列出 Smart Turrets、Salvage Commands、Mineral Courier、Mk.3 Improvement Reloaded、Marine Repairs、MARS for LU 等可用脚本",
+       "子模组 Galaxy in Chaos(GiC)以官方 addon 形式发布在 SWLU 的 ModDB 页面,最新版要求 SWLU 1.3"
+      ],
+      "latest_version": "1.3.0(2023-04-08)+ 1.3.1 补丁(2023-04-16 上传)",
+      "status_2026_zh": "本体停留在 1.3.1(2023 年 4 月);此后唯一的官方更新是 2025 年 1 月的 addon GiC 1.1.5,ModDB 评论区 2024–2025 年仍有活动。截至可查证的最近页面快照(2025-10)未见新本体版本;Discord 邀请在 2026-07 仍有效,服务器(名为 SWLU)约 2,000 名成员、在线数百人",
+      "modified_flag_zh": "会。SWLU/LU 属深度改造(X3 中仅官方 Bonus Pack 的签名脚本不触发标记),存档会被永久标记 **Modified**,被标记后无法获得 X3AP 的 Steam 成就(Steam 社区讨论证实);已标记的存档无法洗白,需彻底清除 mod 文件(校验完整性/重装)并重新开局才能恢复未修改状态",
+      "for_whom_zh": "适合星战迷以及想在 LU 成熟框架下体验星战舰队大战与阵营战争的玩家;LU 的贸易、建站、自动化经营完整保留,但整体仍以大规模舰队战斗和 OCV 终局为核心驱动;不习惯 LU 慢射速战斗节奏的玩家可用官方 Discord 上的 Vanilla balance 补丁恢复原版手感。",
+      "notes_zh": "旧版 1.2.3–1.2.9(2019-06 至 2020-12,ModDB 下载页可查)需先手动装好 LU 1.7.2 再覆盖安装;如今直接下载 1.3.0 完整包(4.41 GB,内含 LU 与安装器)+ 1.3.1 补丁(48.66 MB)即可。ModDB 上的安装说明文章主体写于 2019 年(描述手动装 LU 的旧流程);官方提示 SWLU 在 Windows 7 下不稳定、推荐 Windows 10。官方渠道为 ModDB + Discord,附加内容(GiC、IR2 SWLU 版、兼容脚本清单)经 Discord 汇总分发。",
+      "links": [
+       {
+        "label": "ModDB 主页",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu",
+        "verified": true
+       },
+       {
+        "label": "ModDB 下载页(1.3.0 完整包与历史版本)",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu/downloads",
+        "verified": true
+       },
+       {
+        "label": "SWLU 1.3.1 补丁(2023-04-16)",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu/downloads/swlu-131-patch",
+        "verified": true
+       },
+       {
+        "label": "官方安装/升级说明(2019 年撰写的手动流程)",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu/features/installation-instructions5",
+        "verified": true
+       },
+       {
+        "label": "官方 Discord(服务器名 SWLU,约 2,000 成员)",
+        "url": "https://discord.gg/S587CRb",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "swlu-galaxy-in-chaos",
+      "name": "SWLU: Galaxy in Chaos (GiC)",
+      "name_zh": "混乱银河(Galaxy in Chaos)",
+      "type_zh": "子模组",
+      "base_zh": "X3AP + SWLU 1.3(1.3.0 起 SWLU 安装包已内含 LU)。官方安装步骤:干净的 X3:TC/X3:AP → 用 SWLU Installer 装好 SWLU 与 LU → 把 GiC 压缩包内 'x3 terran conflict' 文件夹的内容直接覆盖进游戏目录",
+      "summary_zh": "Galaxy in Chaos 是 SWLU 的官方地图/剧本 addon(作者 Argonaut0201,又名 Rice Vessel;ModDB 上传账号 ArgonautOne),把 X3 地图整体重绘成星球大战银河系,收录正史与 Legends 素材中的众多星球。地图以 Galactic Civil War 为中心:Empire 与 Rebels 各占大片领土,边境冲突不断,官方称整体难度略高于基础 SWLU。主要阵营从 7 个精简为 4 个(Empire、Rebels、Pirates、Xenon),CIS、CSA、Mandalorians、Jedi 降为次要阵营。1.1.5 版加入脚本化热区战役、新舰船、5 种新激光与大量音效改进,并对基础 SWLU 做了明显的平衡调整。",
+      "features_zh": [
+       "以星球大战银河系重绘全地图;1.1.5 新增 26 个星区(Dubrillion、Eadu、Lothal、Ringo Vinda、Mortis、Dosuun 等)",
+       "阵营重组:4 大主要阵营(Empire/Rebels/Pirates/Xenon),CIS、CSA、Mandalorians、Jedi 为次要阵营;原 X3 种族舰船仍可在其母族星区买到",
+       "脚本化热区战役:与参战阵营声望达标后触发 'The Battle for Endor'(脚本化以改善性能);另有 'The Siege at Ringo Vinda'——银河北部一组 3 个非脚本热区",
+       "新单位 Marauder Artillery Platform 与 5 种新激光(CIS Siege Battery、SPHAT Cannon、DBY Turbolaser Cannon、Superheavy Quad Ion Cannon、Ancient Rapid-fire Dual Turbolaser)",
+       "激光视觉重做(明显更细长,双联/四联炮外观名副其实),大量音效更新,原声带修订为符合时代的星战曲目",
+       "开局按阵营分类排序;新增 Reactivated Droid、Siege At Ringo Vinda 开局,移除多个旧开局;Bravo Flight 开局可选择内战阵营",
+       "为 Coruscant、Empress Teta 等新增 Ecumenopolis 行星贴图"
+      ],
+      "compat_zh": [
+       "GiC 1.1.5 要求 SWLU 1.3(完整前置链:X3AP + SWLU 1.3,LU 已内含)",
+       "官方建议为 GiC 另做一份 SWLU 安装,否则想切回基础 SWLU 需再装一份 X3LU",
+       "旧版对应关系(ModDB addon 存档可查):GiC 1.0.2/1.1.1 对应 SWLU 1.2.8(2020-08/2020-10),GiC 1.1.2/1.1.3 对应 SWLU 1.2.9(2021-08/2021-10),GiC 1.1.4 为 2022-07",
+       "1.1.5 的行星贴图会覆盖 LU 的 TPlanets 文件,官方原文警告与自带 TPlanets 实现的画面类 mod 冲突",
+       "旧 SWLU 存档不能经 export/import 迁入 GiC 地图(GiC 地图不含原 X 宇宙的全部星区)"
+      ],
+      "latest_version": "1.1.5(2025-01-20 上传、2025-01-26 最后更新;文件名 SWLU_GIC_1.1.5.6.zip,约 1.35 GB)",
+      "status_2026_zh": "低频维护:最新版 1.1.5 于 2025 年 1 月发布,截至可查证的最近 ModDB 快照(2025-08/2025-10)无后续版本;SWLU Discord 在 2026-07 仍在运作",
+      "modified_flag_zh": "会(叠加于 SWLU/LU 之上,存档同样被永久标记 **Modified**,X3AP Steam 成就不可用)",
+      "for_whom_zh": "适合想在 SWLU 里获得'真正的星战银河地图'与 Galactic Civil War 氛围的玩家;官方称其整体比基础 SWLU 略难,内容以阵营战争和热区战役为核心,专注经济贸易、不爱打仗的玩家不建议首选。",
+      "notes_zh": "以官方 addon 形式发布在 SWLU 的 ModDB 页面 addons 栏目(共 7 个历史文件);ModDB 上另有一个独立的 'SWLU: Galaxy In Chaos' 页面(moddb.com/mods/swlu-galaxy-in-chaos),但历代文件实际都挂在 SWLU 主页面下。下载量不大(截至 2025-08,SWLU 全部 7 个 addon 文件合计约 1,600 次下载),遇到问题主要通过 SWLU Discord 求助。安装是否成功可检查:欢迎信息应显示当前 GiC 版本,且不应出现 =TextIdNotFound= 或旧 X3 星区名。",
+      "links": [
+       {
+        "label": "GiC 1.1.5 下载页(含安装说明与更新日志)",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu/addons/swlu-gic-115",
+        "verified": true
+       },
+       {
+        "label": "SWLU 官方 addon 列表(GiC 各历史版本)",
+        "url": "https://www.moddb.com/mods/star-wars-lu-swlu/addons",
+        "verified": true
+       },
+       {
+        "label": "SWLU 官方 Discord(GiC 支持渠道)",
+        "url": "https://discord.gg/S587CRb",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "stlu",
+   "title": "Star Trek LU (STLU)",
+   "data": {
+    "mods": [
+     {
+      "id": "stlu",
+      "name": "STLU (Star Trek Litcube's Universe)",
+      "name_zh": "星际迷航 Litcube's Universe 子模组 (STLU)",
+      "type_zh": "子模组",
+      "base_zh": "X3: Terran Conflict + X3: Albion Prelude + Litcube's Universe",
+      "summary_zh": "STLU 是在 Litcube's Universe (LU) 基础上加入 Star Trek 阵营、舰船、武器与专属机制的粉丝向子模组,作者为 Purls(SWLU 开发者之一)。XenonA7 在 2021-08 的模组指南视频中将它列为 'Star Trek LU (in early development)',当时仅提供 Discord 链接;2022-03-24 它正式上架 ModDB,公开版本从 0.3.6 一路更新到 0.3.9。最后一次更新是 2022-06-30 的 0.3.9,此后再无任何动静,ModDB 官方已将页面标记为 ceased development 并归档。文件目前仍可下载,但内容永远停在了 0.3.x 的半成品阶段。",
+      "features_zh": [
+       "在 LU 宇宙中加入 Star Trek 各阵营及其舰船、武器、建筑与专属机制(ModDB 简介原文:factions, ships, weapons, buildings, unique mechanics)",
+       "种族替换:ATF→Starfleet,Boron→Voth,Split→Vulcan(0.3.7 更新日志)",
+       "武器换装:Fusion Beam/Gauss Cannon/Phased Array Laser 替换为绿/蓝/红三色 Phaser Bank(0.3.7 更新日志)",
+       "包含 Constitution、Vengeance、Odyssey 等经典星舰,Constitution 与 Vengeance 带自发光贴图 (emissive maps,暗处发光)",
+       "Constitution 级支持碟部分离 (saucer separation,ModDB 站内演示视频)",
+       "Sublight 亚光速热键脚本:临时叠加引擎调校,约一分钟内大幅提速(0.3.7 更新日志)",
+       "Federation Recruit 专属开局,0.3.9 起启用 Flight School 新手教程",
+       "有专属 Discord 社区(上架 ModDB 前的唯一分发渠道)"
+      ],
+      "latest_version": "0.3.9(2022-06-30)",
+      "status_2026_zh": "已停止开发(最后更新 2022-06-30;ModDB 页面已被官方标记 ceased development 并归档,该标记文本经 Wayback 2024-05-29 快照确认;ModDB 官方 RSS 实时核实至 2026-07 无任何新文件或新闻)",
+      "compat_zh": [
+       "硬性前置:必须先装好 X3: Albion Prelude 和 Litcube's Universe(ModDB 页面原文:Albion Prelude and Litcube's Universe is required to run this)",
+       "LU 环境本身与官方 Bonus Pack、X Plugin Manager 以及一切非 LU 专用 mod 不兼容(LU 官方安装指南原文),STLU 只能装在纯净的 LU 之上",
+       "0.3.7 起直接替换 LU 的种族和武器条目,属于覆盖式改动,不宜与其他同样替换种族/武器的 LU 子模组叠加"
+      ],
+      "modified_flag_zh": "会。STLU 基于 Litcube's Universe,属于修改游戏文件的总体改造;X3TC/AP 中除官方 Bonus Pack 外的文件级 mod 都会把存档标记为 **Modified**,而 X3: Albion Prelude 被标记 Modified 后 Steam 成就失效(Steam 社区讨论与安全改装指南多处证实)。",
+      "for_whom_zh": "适合怀旧的 Star Trek 粉丝在主存档之外开个副档尝鲜;它以星舰展示和战斗内容为主,且只做到 0.3.x 就弃坑,纯经济贸易向、不爱战斗的玩家不值得为它专门搭一套 LU 环境。",
+      "notes_zh": "对 2021 年 XenonA7 流程图的更新:XenonA7 视频 'X3AP - Guide to mods in 2021'(2021-08-18)的说明中将本 mod 列为 'Star Trek LU (in early development)',仅附 Discord 邀请链接——该信息已过时:mod 后来于 2022-03-24 上架 ModDB(0.3.6 与唯一一篇新闻 Welcome 同日发布),2022-03 至 2022-06 共发布 5 个文件(0.3.6/0.3.7/0.3.8/0.3.8 FIX/0.3.9),随后悄然停更,ModDB 已归档但文件仍可下载。开发者为 Purls。相关视频出自 TheFlumpySquid 频道(并非 XenonA7):2021-10-18 的开发者访谈(采访 Purls)与 2022-10-19 的试玩视频。核实方式说明:www.moddb.com 对自动抓取返回 403,以上 ModDB 链接均通过 ModDB 官方 RSS 源 (rss.moddb.com) 于 2026-07-05 (UTC) 逐条实时核实存在且内容相符;'ceased development 并归档' 的页面原文及 0.3.7 完整更新日志通过 Wayback Machine 2024-05-29 快照确认。",
+      "links": [
+       {
+        "label": "ModDB 主页(Star Trek Litcube's Universe)",
+        "url": "https://www.moddb.com/mods/star-trek-litcubes-universe",
+        "verified": true
+       },
+       {
+        "label": "ModDB 下载页(全部 5 个版本文件)",
+        "url": "https://www.moddb.com/mods/star-trek-litcubes-universe/downloads",
+        "verified": true
+       },
+       {
+        "label": "最终版本 STLU 0.3.9(2022-06-30)",
+        "url": "https://www.moddb.com/mods/star-trek-litcubes-universe/downloads/stlu-version-039",
+        "verified": true
+       },
+       {
+        "label": "ModDB 站内新闻 Welcome(2022-03-24,唯一一篇)",
+        "url": "https://www.moddb.com/mods/star-trek-litcubes-universe/news/welcome134",
+        "verified": true
+       },
+       {
+        "label": "ModDB 站内视频:Constitution Class Saucer Separation(2022-03-24)",
+        "url": "https://www.moddb.com/mods/star-trek-litcubes-universe/videos/constitution-class-saucer-separation",
+        "verified": true
+       },
+       {
+        "label": "前置 Litcube's Universe 官方安装指南(镜像)",
+        "url": "https://robunderscore.github.io/litcube/litcube.xtimelines.net/wiki/index.php/Installation.html",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mayhem2",
+   "title": "Mayhem 2 & Star Wars Mayhem 2",
+   "data": {
+    "mods": [
+     {
+      "id": "mayhem-2",
+      "name": "Mayhem 2",
+      "type_zh": "大型总体改造(LU 系:征服/4X)",
+      "base_zh": "X3: Albion Prelude(全新英文版安装,不能装官方 Bonus Package)+ Litcube's Universe 升级至 1.7.2(含 LU 原声与 GUI)+ Mayhem 2 Graphics 图形包(必装);Steam 版需替换 Egosoft 官方 no-steam 主程序",
+      "summary_zh": "Joubarbe 在 Litcube's Universe 基础上打造的 4X 化总体改造,把 X3AP 变成慢节奏的领土征服游戏:各 NPC 派系(以及 OCV 大敌)会动态夺取和丢失星区,玩家同样只能在自己占领的星区内建造。经济彻底重做,多种资源各有专门用途,舰船、空间站和武器装备都要在 Sanctuary 基地中自行打造。整个模组由 300 多个脚本组成,大量覆盖原版与 LU 的脚本,官方强烈建议装在全新复制的游戏目录上。2.9.13(2019-09-13)为最终版,作者其后转向 Mayhem 3。",
+      "features_zh": [
+       "星区征服:只能在自己名下的星区建造,星区会得而复失、需要布防;NPC 派系之间同样互相攻城略地",
+       "Sanctuary 生产体系:在自己的 Sanctuary 中打造舰船、空间站、武器和装备(蓝图/制造玩法)",
+       "资源型经济:多种资源在帝国中各司其职,金钱不再是唯一要操心的东西",
+       "移除 LU 原有的 Phanon 与 Revelation(OCV)剧情,改用自研的 OCV 入侵体系,配合 Threat(威胁值)机制调节战争压力(该值可在设置文件中调整)",
+       "新增 company missions(公司任务)、保险等系统,并重写了大量战斗/AI 脚本(ModDB 官方文章确认这些系统在 Mayhem 3 中才被移除)",
+       "自带专属新星区与新星图,配套专用图形包(官方标注必装)与 Mayhem Soundtrack(官方安装步骤之一,为新星区提供免版税音乐)",
+       "内置多个改版脚本:MK3 Improvement Reloaded、Satellites Monitoring、Joubarbian Toolkit(去掉多数热键)、无害化 Cheat Package、修改版 IEX,以及 MLCC TM 兼容补丁"
+      ],
+      "compat_zh": [
+       "官方安装说明(ModDB):强烈建议全新英文版 X3AP + LU 1.7.2,不能装官方 Bonus Package,文件不要复制进 addon 目录;Steam 版必须换用 Egosoft 官方 no-steam 主程序",
+       "Joubarbe 自己的多数社区脚本已以修改版内置(见特性列表);官方兼容列表点名 ADS – Joubarbian Edition(航母/舰载机管理)可用,但作者称因新的舰队系统自己已不再使用它",
+       "官方列为不兼容:Phanon 与 Revelation(OCV)相关模组、独立版 IEX、X-Missions Reloaded、Bounty Board,以及 OK Traders 等一切贸易类脚本",
+       "无需 LU 自带的 Export/Import 模块(Mayhem 已内置修改版);跨周目继承帝国需使用配套插件 Mayhem Export Import 1.35(ModDB 提供,随 2.9.13 于 2019-09-13 更新)"
+      ],
+      "latest_version": "2.9.13(最终版,2019-09-13;后续的 Mayhem 3 最终版为 3.21b,2022-05-25)",
+      "status_2026_zh": "已停止更新:ModDB 下载页明确标注“MAYHEM 2 IS NO LONGER SUPPORTED”,最终版 2.9.13 定格于 2019-09;续作 Mayhem 3 也已在 3.21b(2022-05-25)定稿,官方论坛主帖最后回复为 2024-09-04,此后至 2026 年无新动态;社区由 Hector0x 的 Mayhem 3: Zero Hour 与 Hairless-Ape 的 Mayhem 3: Renegades(整合 LU + Mayhem 3 + Zero Hour,2025-07 仍更新至 v5.4)接棒",
+      "modified_flag_zh": "是:官方安装说明要求 Steam 版替换 no-steam 主程序;X3 装脚本/模组后存档会被标记 **Modified**,而 X3AP 在 Modified 状态下无法解锁 Steam 成就(Steam 社区讨论证实,需重装才能恢复)",
+      "for_whom_zh": "适合想把 X3 玩成 4X 领土征服、愿意从零搭建军工产业链的资深玩家;虽然生产经济深度极高,但夺取并守住星区的战争是必修课,完全不想打仗的纯贸易玩家不适合。",
+      "notes_zh": "Darth Fiscus 制作了完整的 Mayhem 2 教学视频系列(YouTube 播放列表“X3 Mayhem 2 - Tutorial Series (finished)”),ModDB 官方安装说明将其列为推荐教程,并注明 Darth Fiscus 即 Hector0x(Mayhem 官方预告片与后来 Zero Hour 的作者)。2026 年视角:该系列的最新形态已是 Mayhem 3.21b——两者玩法差异较大(据 ModDB 官方文章,M3 引入程序生成星图、以 Outpost 取代 Sanctuary、移除跳跃引擎,并删去了 company missions、保险等 M2 系统);想玩 Mayhem 2 经典版仍可从 ModDB 下载全部文件。",
+      "links": [
+       {
+        "label": "Egosoft 官方论坛主帖(现题为 [X3LU] Mayhem 3.21b,Joubarbe 2015-07-28 开帖,涵盖 Mayhem 2/3 全部历史)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=381503",
+        "verified": true
+       },
+       {
+        "label": "ModDB 模组主页(Mayhem)",
+        "url": "https://www.moddb.com/mods/mayhem",
+        "verified": true
+       },
+       {
+        "label": "ModDB 下载页:Mayhem 2.9.13 主档(含官方安装要求、兼容列表与“不再支持”声明)",
+        "url": "https://www.moddb.com/mods/mayhem/downloads/mayhem-main",
+        "verified": true
+       },
+       {
+        "label": "ModDB 下载页:Mayhem Export Import 1.35(跨周目帝国继承插件)",
+        "url": "https://www.moddb.com/mods/mayhem/downloads/mayhem-export-import",
+        "verified": true
+       },
+       {
+        "label": "Darth Fiscus:X3 Mayhem 2 - Tutorial Series(YouTube 播放列表)",
+        "url": "https://www.youtube.com/playlist?list=PL4c4Ymq37GHSJ4aUG86mgIir_marXo4RQ",
+        "verified": true
+       },
+       {
+        "label": "Steam 社区讨论:Modified 存档与成就(佐证成就失效)",
+        "url": "https://steamcommunity.com/app/201310/discussions/0/622954302093138129/",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "star-wars-mayhem-2",
+      "name": "Star Wars Mayhem 2 (SW-M2)",
+      "type_zh": "子模组(基于 Mayhem 2 的 Star Wars 全面换装)",
+      "base_zh": "全新 X3: Albion Prelude(不能装 Bonus Pack,需 Egosoft 官方 no-steam 主程序);v2.4.0(2024-05-30)起自带命令行安装器、无需再预装 LU(现行 GitHub README 亦不再要求预装 Mayhem 2);ModDB 旧版 v2.2.1 仍需 X3AP + Litcube's Universe + Mayhem 2",
+      "summary_zh": "temetvince 制作的 Mayhem 2 星球大战全面换装:用 Star Wars 的派系(Sith、Hutts 等)、舰船和货物替换原有内容,玩法仍是 Mayhem 2 式的慢节奏 4X 帝国征服,并在其基础上官方列出“Top 20 Changes”玩法调整。2024 年 v2.4.0 起安装器自动处理依赖,只需一份全新的 X3AP。最新版为 GitHub 上的 v2.5.2(2024-07-09),ModDB 页面停留在 v2.2.1(2022)。",
+      "features_zh": [
+       "Star Wars 派系全面替换:Xenon 变为 Sith、海盗变为 Hutts、Kha'ak 变为 Rogue Mining Droids;原版舰船几乎全部移除,货物也大多 Star Wars 化",
+       "沿用 Mayhem 2 核心玩法:星区征服、Sanctuary 巨型基地、工厂与船坞式帝国建设",
+       "保留 OCV 式末日入侵威胁(设定改为 Omnicron Channel Virus)",
+       "官方“Top 20 Changes”:可调难度(起始 Threat 等级)、舰船默认装备大幅增强、随机刷新的派系 Corporations、各派系“dirty wars”改善后期平衡、新开局(加入 Rebellion 或 Empire)及大量修错",
+       "批处理一键安装/更新(SWM2_Installer.bat / SWM2_Updater.bat)",
+       "附带可选 Reshade 画面预设(ReshadePreset.ini);刻意不含任何受版权保护音乐(未收录 SWLU 原声)"
+      ],
+      "compat_zh": [
+       "v2.4.0(2024-05-30)起无需再预装 Litcube's Universe(论坛首帖说明),现行 README 只要求一份全新 X3AP;ModDB 上的旧版 v2.2.1 则要求先装 LU + Mayhem 2",
+       "安装前不得安装官方 Bonus Pack;必须使用 Egosoft 官网提供的 no-steam 主程序(README 明确要求)",
+       "ModDB 页面注明“Farnham's Legacy is not supported”",
+       "GitHub 版(v2.5.2,2024-07)远新于 ModDB 版(v2.2.1,2022-09-16,4.54 GB),下载应以 GitHub/论坛链接为准"
+      ],
+      "latest_version": "v2.5.2(GitHub Releases,2024-07-09);ModDB 仅到 v2.2.1(2022-09-16)",
+      "status_2026_zh": "已基本停更:GitHub 最后发布 v2.5.2(2024-07-09),Egosoft 论坛首帖最后编辑 2024-06-03,ModDB 页面停留在 2022 年的 v2.2.1;截至 2026-07 未见新版本",
+      "modified_flag_zh": "是:官方 README 要求使用 no-steam 主程序,且整个 LU/Mayhem 脚本体系必使存档标记 **Modified**,X3AP 的 Steam 成就无法解锁",
+      "for_whom_zh": "适合星球大战粉丝以及想玩 4X 帝国征服的玩家;与 Mayhem 2 一样以战争扩张为核心循环,不适合只想安静跑商建厂、回避战斗的玩家。",
+      "notes_zh": "论坛帖现题为“[Mayhem 2] Star Wars - v2.5.0”(temetvince,2022-01-02 开帖),模组本体经论坛/README 指引的 OneDrive + 批处理安装器分发,ModDB 仅存旧版。同作者此前还发布过基于 Mayhem 3 + LU 的 Star Wars Mayhem 3(ModDB 独立条目,数据包 2021-10-06 上传,页面注明“Hector made the majority of this mod”,并大量借用 XenonArchitect7 的 SWLU 素材),SW-M2 反而是其后回归 Mayhem 2 框架的作品。",
+      "links": [
+       {
+        "label": "ModDB 模组页(Star Wars Mayhem 2,存 v2.2.1 旧版)",
+        "url": "https://www.moddb.com/mods/star-wars-mayhem-2",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 官方论坛主帖([Mayhem 2] Star Wars,temetvince)",
+        "url": "https://forum.egosoft.com/viewtopic.php?f=94&t=444004",
+        "verified": true
+       },
+       {
+        "label": "GitHub 仓库(temetvince/x3ap-swm2,README 与安装说明)",
+        "url": "https://github.com/temetvince/x3ap-swm2",
+        "verified": true
+       },
+       {
+        "label": "GitHub Releases(最新版 v2.5.2)",
+        "url": "https://github.com/temetvince/x3ap-swm2/releases",
+        "verified": true
+       },
+       {
+        "label": "ModDB:Star Wars Mayhem 3(同作者的 Mayhem 3 版本,仅数据包)",
+        "url": "https://www.moddb.com/games/star-wars-mayhem-3",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mayhem3",
+   "title": "Mayhem 3 & its submods",
+   "data": {
+    "mods": [
+     {
+      "id": "mayhem-3",
+      "name": "Mayhem 3",
+      "type_zh": "大型总体改造",
+      "base_zh": "X3AP + Litcube's Universe 1.5.2(必须全新开档)",
+      "summary_zh": "Joubarbe 在 Litcube's Universe 之上打造的 4X 征服式总体改造,是 Mayhem 2 的续作,把 X3 变成一款真正的开图—扩张—经营—征服游戏。玩家作为新兴帝国领袖,占领星区、建立 Outpost、获取蓝图并用资源与人口自产舰队,同时对抗从传送门持续孵化舰队的 OCV 大敌。2021 年流程图上的 3.14d 早已过时:最后一个版本 3.21b 于 2022-05-25 发布,此后再无更新,社区通过 Zero Hour 与 Renegades 延续该血脉。",
+      "features_zh": [
+       "完整 4X 化:以 Outpost 为核心征服并统治星区,建立玩家帝国",
+       "程序化生成星系(规模 6x6 至 18x18 可调),每局地图不同",
+       "舰船不能随意购买,需获取蓝图并在 Outpost 中生产(消耗资源与 People/船员)",
+       "OCV 威胁:开局即有一个传送门,逐艘孵化舰队,壮大后发动全面入侵(官方帖原文)",
+       "程序化任务系统(Intel / VIP / Supplies / Suppression 等)",
+       "黑市购舰(个人控制台)、雇佣兵、空间站黑客与 Terraforming 等扩展玩法",
+       "多轮全面舰船再平衡(见 3.17–3.20 更新日志),并有带 Terran Memory 的星区跳跃信标夺取机制"
+      ],
+      "latest_version": "3.21b(2022-05-25,此后无更新)",
+      "status_2026_zh": "已停止更新(最后版本 3.21b 发布于 2022-05-25;官方帖首帖最后编辑 2024-10);由社区续作 Zero Hour / Renegades 接力",
+      "compat_zh": [
+       "官方帖明确警告:99% 的 X3AP / X3LU 脚本不能用于 Mayhem 3,任何修改 M3 的内容必须专为 M3 制作",
+       "官方帖明确:LU 的 Export/Import 存档导入功能已被停用,旧档特性不会带入 Mayhem",
+       "Phanon Plus 子模组必须在 Mayhem 之后安装,否则会导致游戏冻结(官方帖原文)",
+       "星战玩法有独立的 Star Wars for Mayhem 3 移植(官方帖社区链接列出,Hector0x、XenonArchitect7 与 temetvince 制作,另见 IndieDB)",
+       "需要全新开档;小版本升级(如 3.20→3.21)更新日志标注旧存档兼容,大版本通常需重开(以各版本日志为准)"
+      ],
+      "modified_flag_zh": "会。X3AP 中安装官方 Bonus Pack 以外的任何 mod/脚本都会将存档标记为 **Modified** 并禁用 Steam 成就,Mayhem 及其前置 LU 均属此类",
+      "links": [
+       {
+        "label": "官方论坛帖 [X3LU] Mayhem 3.21b(含 ModDB 下载与文档链接)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=381503",
+        "verified": true
+       },
+       {
+        "label": "Darth Fiscus 视频教程合集 X3 Mayhem 3 - The Compendium",
+        "url": "https://www.youtube.com/playlist?list=PL4c4Ymq37GHTWnfAx9mQvtusQg87exbiM",
+        "verified": true
+       },
+       {
+        "label": "Darth Fiscus 教程:Getting more Ships (Mayhem 3 Guide)",
+        "url": "https://www.youtube.com/watch?v=Ctgz7y6pCnE",
+        "verified": true
+       }
+      ],
+      "notes_zh": "官方下载在 ModDB(入口见官方帖首帖;ModDB 页面对自动抓取有封锁,请从官方帖进入)。主题帖自 2015-07-28 开帖,更新日志覆盖从 1.00RC 到 3.21b 的历代版本。Steam 讨论区老玩家自 2024 年起建议新开坑直接玩 Renegades 分支。求助与资料集中在 SWLU Discord(Mayhem 社区聚集地),Darth Fiscus 的 Compendium 系列是最系统的视频教程。",
+      "for_whom_zh": "适合喜欢 4X 征服、舰队生产和领土战争的玩家;经济系统很深但完全服务于战争机器,排斥战斗的纯贸易/经济流玩家不适合。"
+     },
+     {
+      "id": "mayhem-3-backgrounds-pack",
+      "name": "Mayhem 3 Backgrounds Pack (50 new Skyboxes)",
+      "type_zh": "画面增强",
+      "base_zh": "X3AP + Litcube's Universe + Mayhem 3(3.9 及以上)",
+      "summary_zh": "Hector0x 制作的星区背景扩展包,为 Mayhem 3 新增 50 个无缝全景天空盒(完整 360° 星云),并重新启用 8 个仍在 Mayhem 3 图形包内、但未被星系生成器使用的 IEX 背景。它解决了原版痛点:按作者原话,去掉换色变体后 Mayhem 3 实际只用了 29 种独立背景样式,在程序化生成的大星系里重复感严重。制作时得到 XenonArchitect07(新天空盒球体模型)与 Joubarbe(3.9 起必需的模板文件)协助。",
+      "features_zh": [
+       "新增 50 个 360° 全景无缝星云天空盒",
+       "重新启用 8 个未被 Mayhem 3 星系生成器使用的 IEX 背景",
+       "加权随机分配:稀有背景出现频率更低",
+       "通过 custom_backgrounds.txt(星区 ID 表)与 template_TBackgrounds.txt(雾/尘埃参数)自定义",
+       "以 fake patch 方式安装:解压到主游戏目录(非 addon),将 cat/dat 改名为最高编号",
+       "纯视觉改动,不影响任何玩法数值"
+      ],
+      "latest_version": "2021-02-23 更新版(适配 Mayhem 3.9+)",
+      "status_2026_zh": "已停止更新(最后更新 2021-02-23,帖子最后编辑 2021-10-07);同作者 Hector0x 后来在 Zero Hour 官方帖中提供可选星区背景包下载",
+      "compat_zh": [
+       "需 Mayhem 3.9 或更高版本",
+       "作者原话:每次 Mayhem 更新会覆盖 custom_backgrounds.txt 与 template_TBackgrounds.txt,更新后、生成新星系前必须重新放回这两个自定义文件",
+       "继续玩已用该包生成的旧星系无需重新应用"
+      ],
+      "modified_flag_zh": "本体为纯贴图 cat/dat,但其前置 Mayhem 3 本身已使存档处于 Modified 状态、成就失效",
+      "links": [
+       {
+        "label": "官方论坛帖 [Mayhem 3] Backgrounds Pack - 50 new Skyboxes(含 Google Drive 下载)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=432009",
+        "verified": true
+       }
+      ],
+      "notes_zh": "下载为帖内 Google Drive 链接。若玩 Zero Hour / Renegades 分支,请改用各自官方帖提供的配套背景包。",
+      "for_whom_zh": "任何嫌 Mayhem 3 星区背景重复的玩家都可以装,纯视觉增强、零玩法门槛,对经济流和战斗流同样友好。"
+     },
+     {
+      "id": "mss-ship-pack",
+      "name": "MSS Ship Pack (Machine Shipset for Mayhem 3)",
+      "type_zh": "子模组",
+      "base_zh": "X3AP + Litcube's Universe + Mayhem 3",
+      "summary_zh": "XenonA7(论坛名 XenonArchitect7)将 AryxErin 的 Stellaris mod「Machine Shipset」中的机械帝国舰船移植到 X3AP / Mayhem 3。据其 Showcase 视频简介口径:项目获 AryxErin 首肯(greenlit),已实装 37 艘舰船并在 Mayhem 3 环境中演示,巡洋舰以 M1/M2 级实装,还包含 OWP(轨道武器平台)变体。该包从未公开发布下载:作者 2021-02 的教程帖明言「请勿索要下载链接」。",
+      "features_zh": [
+       "移植 Stellaris「Machine Shipset」(AryxErin 作)的机械风格舰船模型",
+       "已实装 37 艘舰船(Showcase 视频简介口径),巡洋舰对应 M1/M2 级",
+       "包含 OWP 轨道武器平台变体(视频简介口径)",
+       "在 Mayhem 3 环境中制作并演示",
+       "作者另发布了完整的自制主力舰导入视频教程(演示用的正是 Machine Shipset 的 M1 航母)"
+      ],
+      "status_2026_zh": "无公开发布页(作者教程帖明确不提供下载链接);2021 年后无公开更新信息,当前维护状态不明",
+      "compat_zh": [
+       "面向 Mayhem 3 制作;按 Mayhem 官方帖警告(99% 通用脚本不兼容、修改 M3 的内容必须专为 M3 制作),不应当作通用 X3AP/LU 船包使用"
+      ],
+      "modified_flag_zh": "前置 Mayhem 3 已使存档处于 Modified 状态、Steam 成就失效",
+      "links": [
+       {
+        "label": "XenonA7 视频:X3 Albion Prelude - Machine Shipset Showcase 3",
+        "url": "https://www.youtube.com/watch?v=boDiO6W_Wa0",
+        "verified": true
+       },
+       {
+        "label": "XenonA7 论坛帖:[Video] Full Walkthrough on Adding a Custom Capital Ship(演示用 Machine Shipset 舰船)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=433864",
+        "verified": true
+       }
+      ],
+      "notes_zh": "作者在 2021-02-21 的教程帖中强调:模型若要以 mod 形式发布必须获得原艺术家授权,且「请勿索要下载链接」。该包无任何公开下载页;若想获取,只能自行联系作者或到 Mayhem 社区聚集地 SWLU Discord 询问(能否拿到无保证)。",
+      "for_whom_zh": "想给 Mayhem 3 增加一套新舰船外观的玩家;内容以战斗舰船为主,且没有公开下载渠道,需要自己去社区打听。"
+     },
+     {
+      "id": "mayhem-3-rebalance-stronger-factions",
+      "name": "Rebalance Mod - Stronger Factions (for Mayhem 3.14d)",
+      "type_zh": "平衡性",
+      "base_zh": "X3AP + Litcube's Universe + Mayhem 3.14d(严格限定此版本)",
+      "summary_zh": "Hector0x 为 Mayhem 3.14d 制作的平衡性 mod(官方帖标题 [Mayhem 3.14d] Rebalance Mod 1.0 - Stronger Factions),目标是让 NPC 势力战败后不再经济崩盘、彻底躺平。核心是「Revanchism」追赶机制:每丢失一个星区,该势力剩余所有前哨获得 +1% 生产专精加成(上限 75%);Revanchism 最多叠 25 层,满层时造舰速度翻倍、资源消耗减半。作者明言与 Mayhem 3.15 不兼容,帖中预告的「complete reboot」即后来的 Zero Hour。",
+      "features_zh": [
+       "Revanchism 追赶机制:失地势力获得累积生产加成(专精上限 75%,最多 25 层,满层双倍速度半价造舰),避免雪崩式衰亡",
+       "Yaki/海盗内部政治循环:Unity 阶段(海盗削弱、Yaki 增强)与 Chaos 阶段交替",
+       "主力舰再平衡:护盾削弱、船体血量提高,大型舰修理速度更快",
+       "维护经济调整:入坞舰船维护费只减免 50%(原为全免),TS/TP 民用船不再收维护费",
+       "NPC 武器配置限制并标准化,取消击退效果使战斗更稳定",
+       "玩家侧预装 Transporter Device(短程传送)与 Video Enhancement Goggles(随时变焦)"
+      ],
+      "latest_version": "1.0(2021-01-21 发布,帖子最后编辑 2021-08-24)",
+      "status_2026_zh": "已停止更新(最后编辑 2021-08-24,主题最后回复 2021-02-05);已被同作者的 Zero Hour 重制取代",
+      "compat_zh": [
+       "仅兼容 Mayhem 3.14d,作者明确声明与 Mayhem 3.15 不兼容",
+       "属于\"必须专为 M3 制作\"的 M3 子模组,不可用于 LU 或原版 X3AP"
+      ],
+      "modified_flag_zh": "前置 Mayhem 3 已使存档处于 Modified 状态、Steam 成就失效",
+      "links": [
+       {
+        "label": "官方论坛帖 [Mayhem 3.14d] Rebalance Mod 1.0 - Stronger Factions(含 Google Drive 下载)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=432930",
+        "verified": true
+       }
+      ],
+      "notes_zh": "2026 年视角下这是历史遗产:除非特意停留在 3.14d 版本,否则应直接玩它的精神续作 Zero Hour 或更新的 Renegades。",
+      "for_whom_zh": "只推荐给刻意考古 3.14d 时代、想要更顽强 NPC 对手的老玩家;纯战争向,不适合回避战斗的经济流玩家。"
+     },
+     {
+      "id": "mayhem-3-zero-hour",
+      "name": "Mayhem 3: Zero Hour",
+      "type_zh": "子模组",
+      "base_zh": "X3AP(需以非 Steam 版 X3AP.exe 启动)+ Litcube's Universe + Mayhem 3.21b",
+      "summary_zh": "Hector0x 把 Rebalance Mod 全面重制后的 Mayhem 3.21b 大型扩展(官方定位 Addon for Mayhem 3),2022-07 开帖,2021 年的流程图上还没有它。官方帖原话主打:动态战争与外交、从单舰到势力政府战略的全层级更可信 AI、更顺手的 UI 与帝国自动化、更多活动与更大舰队但性能反而更好。最新版 2.2 发布于 2024-02-06,下载自带 Mordan 制作的星系生成器 ZMap 1.7.4 与可选星区背景包。",
+      "features_zh": [
+       "动态战争与外交系统:NPC 可组建联盟,高难度下 AI 会主动宣战",
+       "从最底层单舰到势力政府战略的全层级 AI 行为改进(官方帖原话)",
+       "帝国管理自动化与更顺手的 UI",
+       "经济体系翻新(税收效率、工人机制等)",
+       "跳帮(boarding)与黑客玩法重做,含 quickhacking",
+       "引入 Phanon 势力,提供 terraforming 玩法",
+       "Xenon/OCV 升级机制与双结局剧情",
+       "随包附带 ZMap 1.7.4 星系生成器(Mordan 制作)与可选星区背景包"
+      ],
+      "latest_version": "2.2(2024-02-06)",
+      "status_2026_zh": "更新至 2024-02 的 v2.2(帖子最后编辑 2024-03-07)后无新版本;该分支现由 Renegades 继续演进",
+      "compat_zh": [
+       "必须基于 Litcube's Universe + Mayhem 3(更新日志通篇以 [Mayhem 3.21b] 为基准)",
+       "官方安装说明要求以非 Steam 版 X3AP.exe 启动游戏",
+       "同属\"专为 M3 制作\"生态,不兼容普通 X3AP/LU 脚本"
+      ],
+      "modified_flag_zh": "前置 Mayhem 3 已使存档处于 Modified 状态,且需换用非 Steam exe,Steam 成就无从谈起",
+      "links": [
+       {
+        "label": "官方论坛帖 [Mayhem 3.21b] Zero Hour(含下载链接)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=448700",
+        "verified": true
+       }
+      ],
+      "notes_zh": "这是 Rebalance Mod 帖中预告的「complete reboot」的最终形态。给中文指南的定位:比原版 Mayhem 3 更现代、AI 更强,Steam 讨论区玩家评为「慢热太空经济沙盒的最佳形态」;但 2024 年起同一批玩家已把在它基础上继续开发的 Renegades 列为当前首选。",
+      "for_whom_zh": "想要比原版 Mayhem 3 更聪明的 AI 和动态战争体验的玩家;仍是征服/战争核心玩法,不适合纯和平贸易流。"
+     },
+     {
+      "id": "mayhem-3-renegades",
+      "name": "Mayhem 3: Renegades",
+      "type_zh": "子模组",
+      "base_zh": "X3AP(英文语言、停用官方 Bonus Package、需非 Steam 版 X3AP.exe,安装到非 Program Files 目录);技术链为 Litcube's Universe + Mayhem 3 + Zero Hour 2.2,v5.4 提供一体化完整安装包(4.3 GB)",
+      "summary_zh": "Hairless-Ape(SWLU Discord 上的 Mr Mordan,即 ZMap 作者)接棒 Zero Hour 2.2 的社区续作,2024-02 开帖。Steam 讨论区玩家 2024-04 起称它是该系列「当前应该用的版本」(the one to be using currently):一体化完整安装包把臭名昭著的多层安装流程压缩到极少步骤,并在 Zero Hour 之上叠加大量新功能与 QoL。最新版 v5.4 发布于 2025-07-03,配套星系生成器 ZMap 也更新到 1.8.2(2025-06-27)。",
+      "features_zh": [
+       "一体化完整安装包,免去传统 LU→Mayhem→ZH 层层叠装",
+       "蓝图逆向工程改为分级进阶系统",
+       "Terraforming 玩法大幅重做、收益增强",
+       "Outpost 管理器新增人口转移能力",
+       "运输船新增空间站部署指令",
+       "Capital Shipyard 升级:可同时建造 8 艘主力舰并带专属加成",
+       "导弹重平衡,大幅提升导弹实用性;NPC 势力可在无玩家参与下自行征服星区",
+       "ZMap 星系生成/编辑工具(GitHub 公开发布:舰船数值随机化、星区编辑器、自定义音乐)"
+      ],
+      "latest_version": "5.4(2025-07-03)",
+      "status_2026_zh": "截至 2026-07 是 Mayhem 系最新维护的分支:v5.4 于 2025-07-03 发布(官方帖同日更新);配套 ZMap 1.8.2 于 2025-06-27 发布;按 ZMap 发布说明,作者经 SWLU Discord 提供支持并关注 Egosoft 论坛 Mayhem 3 版块",
+      "compat_zh": [
+       "基于 Zero Hour 2.2 与 Litcube's Universe 构建,遵循同一\"专为 M3 制作\"生态,不兼容普通 X3AP/LU 脚本",
+       "需非 Steam 版 X3AP.exe、英文语言、停用官方 Bonus Package,勿装在 Program Files",
+       "自定义星系生成使用配套 ZMap 工具"
+      ],
+      "modified_flag_zh": "同 Mayhem 系全家:存档 Modified、需非 Steam exe,Steam 成就不可用",
+      "links": [
+       {
+        "label": "官方论坛帖 [Mayhem 3] Renegades v5.4 - 7/2025(含完整安装包下载)",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=460221",
+        "verified": true
+       },
+       {
+        "label": "ZMap 星系生成器 GitHub Releases(Hairless-Ape)",
+        "url": "https://github.com/Hairless-Ape/ZMap/releases",
+        "verified": true
+       }
+      ],
+      "notes_zh": "2021 年流程图上没有此 mod——它 2024-02 才发布,是对流程图 Mayhem 分支最重要的更新:Steam 讨论区与官方帖都把它列为当前入坑 Mayhem 系的首选。另含可调难度、可延迟开启的 Renegades 剧情线。作者可在 SWLU Discord 与 Egosoft 论坛联系。",
+      "for_whom_zh": "想在 2026 年体验 Mayhem 系 4X 玩法的新老玩家的首选(安装最简单、QoL 最完善);但骨子里仍是征服/战争游戏,不推荐给排斥战斗的纯经济贸易玩家。"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fl",
+   "title": "X3 Farnham's Legacy",
+   "data": {
+    "mods": [
+     {
+      "id": "x3-farnhams-legacy",
+      "name": "X3: Farnham's Legacy",
+      "name_zh": "X3:法纳姆的遗产",
+      "type_zh": "独立扩展(Egosoft 官方发行的社区作品)",
+      "base_zh": "Steam 上需已拥有 X3: Albion Prelude,即可免费领取并游玩(独立启动、独立成就)",
+      "summary_zh": "由 Egosoft DevNet 社区玩家团队自 2016 年起开发、Egosoft 官方发行的 X3 独立扩展,2021 年 5 月 4 日上线,对所有 Steam 版 X3: Albion Prelude 持有者完全免费。剧情承接 X3: Albion Prelude 的星门关闭事件之后,把过去要靠一堆 mod 才有的功能做进了本体:外交系统、强化版玩家总部、探索机制、建站服务等。与 X3TC/X3AP 旧存档不兼容(Steam 商店页与 Egosoft 官网均注明),自带 65 项 Steam 成就。官方更新停留在 1.3 版,但社区仍在通过 Unofficial Patch、Guilds 等 mod 持续维护。",
+      "features_zh": [
+       "外交与动态阵营关系系统,可主动经营与各种族的关系",
+       "全新探索机制与 Explorers Guild 探索者公会",
+       "强化版玩家总部(PHQ),附带新的高级设施",
+       "空间站建造服务与新的海盗玩法选项",
+       "新船只:无人机航母、装甲运输船等",
+       "真实的星区所有权(sector ownership)机制",
+       "新船只浏览器与带超链接的百科全书",
+       "官方增强的 mod 支持;65 项 Steam 成就"
+      ],
+      "compat_zh": [
+       "需要 Steam 版 X3: Albion Prelude 才能领取;与 X3TC/X3AP 的旧存档不兼容(Steam 商店页与 Egosoft 官网均注明)",
+       "不少 TC/AP 脚本类 mod 可在 FL 运行,但需装入 FL 所在的 addon2 目录并逐个测试;论坛实测可用的有 MARS、Anarkis Defense System、Pirate Guild 3、Military Base Response Revamp、Lucike 脚本集(后者的命令库可能与 FL 自带脚本冲突,需小心处理)",
+       "大型总体改造 mod 一般不能直接沿用:原版 XRM 面向 X3TC/AP,在 FL 上需改用社区移植版 FLXRM(部分移植,平衡与原版有差异)",
+       "Cycrow 的 X-Plugin Manager 原生支持 FL;FL 专属 mod 目前主要有 Unofficial Patch、Guilds、Old Plots"
+      ],
+      "latest_version": "1.3(官方最终版本)",
+      "status_2026_zh": "官方更新已停留在 1.3 版;社区仍活跃——Unofficial Patch 于 2026-03 更新至 1.3.20,Guilds 于 2026-04 更新至 Beta v0.88",
+      "modified_flag_zh": "本体不标记;但开启 Script Editor 或安装任何未签名脚本/mod(含 Unofficial Patch)会把存档标为 **Modified**,此后无法再解锁常规 Steam 成就——FL 甚至专门设了一个隐藏成就 ***Modified***,开启 Script Editor 即会解锁它",
+      "for_whom_zh": "适合所有 X3 玩家的\"2026 年默认起点\",对偏好经济/贸易、不爱战斗的玩家尤其友好——外交、探索、建站、贸易内容都比原版丰富,且不强制战斗。",
+      "notes_zh": "获取方式:在 Steam 商店页免费领取,前提是账号已拥有 X3: Albion Prelude。相对 2021 年指南的更新:FL 已成为\"原味增强\"路线的事实标准,取代了\"裸 X3AP + 大量 QoL 脚本\"的老玩法;想保成就就完全不装 mod,想深度 mod 则以 Unofficial Patch 为基础件。",
+      "links": [
+       {
+        "label": "Steam 商店页(免费领取入口)",
+        "url": "https://store.steampowered.com/app/483330/X3_Farnhams_Legacy/",
+        "verified": true
+       },
+       {
+        "label": "Egosoft 官方游戏信息页",
+        "url": "https://www.egosoft.com/games/x3fl/info_en.php",
+        "verified": true
+       },
+       {
+        "label": "官方公布帖 Unveiling X3: Farnham's Legacy(Egosoft 论坛,2021-03-31)",
+        "url": "https://forum.egosoft.com/viewtopic.php?f=199&t=436316",
+        "verified": true
+       },
+       {
+        "label": "TC/AP 脚本与 mod 在 FL 的兼容性讨论帖",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=440275",
+        "verified": true
+       },
+       {
+        "label": "X-Plugin Manager 的 FL 专属 mod 列表",
+        "url": "https://www.xpluginmanager.co.uk/addons/x3-farnhams-legacy-addons/",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "x3fl-unofficial-patch",
+      "name": "Unofficial Patch (X3: Farnham's Legacy)",
+      "name_zh": "FL 非官方补丁",
+      "type_zh": "非官方补丁/修复合集",
+      "base_zh": "X3: Farnham's Legacy 1.3(可用 X-Plugin Manager 或手动安装)",
+      "summary_zh": "由 X-Plugin Manager 作者、Egosoft 论坛脚本/模组区版主 Cycrow 维护的 FL 社区补丁,专注修复和改进游戏内置功能。在官方 1.3 版停更后,它事实上接管了 FL 的 bug 修复工作,开发在 GitHub(Cycrowuk/X3FLPatch)上公开进行。也是 Guilds 等后续大型 mod 的必需前置。",
+      "features_zh": [
+       "修复联队(wing)解散等大量脚本与界面 bug",
+       "修复工厂贸易菜单显示、空间站经理的黑名单星区处理",
+       "修复舰船升级应用、货物处理等问题,并为玩家空间站新增货物转移菜单",
+       "新增己方舰船/空间站遭攻击或被摧毁的通知",
+       "新增 SETA 安全开关、星区音乐控制等小功能"
+      ],
+      "compat_zh": [
+       "要求 FL 官方 1.3 版",
+       "Guilds mod 要求本补丁 1.3.19 及以上版本作为前置",
+       "可通过 X-Plugin Manager 安装,也可手动安装;从 1.3.19 及更早版本升级前需先卸载旧版"
+      ],
+      "latest_version": "1.3.20(论坛帖 2026-03-21,GitHub Release 2026-03-30)",
+      "status_2026_zh": "2026 年仍在维护(2026-03 发布 1.3.20)",
+      "modified_flag_zh": "会——作者在首帖明确说明:因不是官方签名补丁,安装后游戏会被标记 **Modified**(即无法再解锁 Steam 成就)",
+      "for_whom_zh": "所有打算给 FL 打 mod 的玩家的第一块基石,贸易向玩家同样受益于其纯修复/QoL 性质;只有想保 Steam 成就的玩家应跳过。",
+      "notes_zh": "论坛帖标题随版本滚动更新;安装前建议备份存档。",
+      "links": [
+       {
+        "label": "Egosoft 论坛官方发布帖",
+        "url": "https://forum.egosoft.com/viewtopic.php?f=201&t=448962",
+        "verified": true
+       },
+       {
+        "label": "GitHub 仓库 Cycrowuk/X3FLPatch",
+        "url": "https://github.com/Cycrowuk/X3FLPatch/",
+        "verified": true
+       },
+       {
+        "label": "X-Plugin Manager FL mod 列表(含本补丁)",
+        "url": "https://www.xpluginmanager.co.uk/addons/x3-farnhams-legacy-addons/",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "x3fl-guilds",
+      "name": "Guilds",
+      "name_zh": "公会(Guilds)",
+      "type_zh": "大型扩展 mod",
+      "base_zh": "X3: Farnham's Legacy + X-Plugin Manager 1.91+ + Unofficial Patch 1.3.19+",
+      "summary_zh": "Cycrow 开发的 FL 大型扩展 mod,把 12 个原本独立的 mod 整合为一个包,并加入五个可加入的职业公会、多条剧情线和新星区,官方站点称含 120 余艘新船、新阵营与经济调整。目前是 FL 社区最受关注的内容型 mod,2026 年仍在 beta 阶段持续更新。",
+      "features_zh": [
+       "五个可加入的公会:Bounty Hunters、Assassins、Celestial Navigators、Merchants、Mercenaries",
+       "多条新剧情线(公会线及 Beryll Incursion、Lost Colony、Industritech Expansion 等)",
+       "新星区(部分与剧情绑定,需推进剧情后才可进入)",
+       "超过 120 艘新船、新阵营、新空间站与武器、经济调整",
+       "整合 Old Plots(找回 X3TC/X3AP 的旧剧情任务)",
+       "整合 Diplomacy Extension(外交扩展)、Loadout Manager(配装管理器)等共 12 个单体 mod",
+       "安装前需按首帖清单卸载已被整合的单体 mod 以避免功能异常"
+      ],
+      "compat_zh": [
+       "硬性要求 Unofficial Patch 1.3.19 或更高版本",
+       "需要 X-Plugin Manager 1.91 及以上版本安装",
+       "与 Old Plots、Diplomacy Extension、Loadout Manager 等 12 个已被整合的单体 mod 冲突,安装前必须先卸载(首帖列出完整清单)"
+      ],
+      "latest_version": "Beta v0.88(2026-04-03)",
+      "status_2026_zh": "2026 年仍在积极开发中(beta,2026-04-03 更新至 v0.88)",
+      "modified_flag_zh": "会(其必需前置 Unofficial Patch 即会将存档标记为 **Modified**,成就失效)",
+      "for_whom_zh": "想在 FL 里获得更多剧情、身份扮演和长线目标的玩家;含 Merchants 商人公会,贸易向玩家也有专属内容,但 Bounty Hunters/Assassins/Mercenaries 三条线偏战斗。",
+      "notes_zh": "仍处 beta,更新频繁,存档跨版本升级前建议先看发布帖说明。",
+      "links": [
+       {
+        "label": "Egosoft 论坛官方发布帖",
+        "url": "https://forum.egosoft.com/viewtopic.php?t=459488",
+        "verified": true
+       },
+       {
+        "label": "Guilds 官方文档站",
+        "url": "https://guilds.xpluginmanager.co.uk/",
+        "verified": true
+       },
+       {
+        "label": "X-Plugin Manager FL mod 列表(含 Guilds)",
+        "url": "https://www.xpluginmanager.co.uk/addons/x3-farnhams-legacy-addons/",
+        "verified": true
+       }
+      ]
+     },
+     {
+      "id": "flxrm",
+      "name": "FLXRM (X3 Rebalance Mod for Farnham's Legacy)",
+      "name_zh": "FLXRM(FL 版 XRM 重平衡 mod)",
+      "type_zh": "平衡性/内容移植",
+      "base_zh": "X3: Farnham's Legacy(文件解压至 addon2 目录,安装后必须以 modified 模式运行 Plugin Manager;当前版本面向 Unofficial Patch 1.3.6 环境设计,若想停留在更旧的 UP 1.3.3/1.3.4,作者建议改用 Egosoft 提供的 No-Steam 启动程序)",
+      "summary_zh": "由 -XeNoN- 制作,把 X3TC/AP 时代经典的 XRM 重平衡 mod 的武器、船只与平衡改动移植到 Farnham's Legacy。原版 XRM 仅面向 X3TC/AP,本作是作者的\"部分移植\",数值平衡与原版 XRM 有所不同。需要开新档才能完整生效。",
+      "features_zh": [
+       "移植 XRM 与 CPP 等 mod 的新武器",
+       "导弹重平衡:速度翻倍并调整伤害、增强 AOE 效果",
+       "移植 XRM、XTC、Cadius 船包的大量船只模型",
+       "主力舰强化:速度、护盾、船体全面调整",
+       "Xenon 更致命,新增 M7M/M8 等舰型",
+       "改进 Explorer Guild 的探索奖励(含 FLXRM 版 Xenon 与 Terran 武器)"
+      ],
+      "compat_zh": [
+       "需解压到 addon2 文件夹并在安装后运行 Plugin Manager",
+       "需要开新档,老存档不生效",
+       "曾出现查看已停靠舰船菜单时崩溃的问题,作者已发布更新的 Materials 文件修复"
+      ],
+      "latest_version": "1.3.8(2023-04-23)",
+      "status_2026_zh": "已停止更新(最后版本 1.3.8 发布于 2023-04,此后无新版本)",
+      "modified_flag_zh": "会标记 **Modified**(发布帖注明),Steam 成就失效",
+      "for_whom_zh": "明显偏战斗/挑战向——更强的武器体系和更凶残的 Xenon 主要改变战斗体验,纯经济/贸易玩家收益有限,不爱战斗者可跳过。",
+      "notes_zh": "注意与原版 XRM 区分:XRM 本体仅适用于 X3TC/AP,FL 必须用这个移植版;另提供 XRM System Override Software、Bounties System 等可选文件。",
+      "links": [
+       {
+        "label": "Egosoft 论坛官方发布帖",
+        "url": "https://forum.egosoft.com/viewtopic.php?f=201&t=439763",
+        "verified": true
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "install_zh": [
+   "启动器 mod 包:把 mod 的 .cat/.dat 放进游戏目录的 mods 文件夹(X3AP 为 addon\\mods),在启动器点 \"Select Mod Package\" 选中后启动;Steam 讨论区确认此方式一次只能加载一个 mod 包(除非做成伪补丁)。",
+   "伪补丁(false/fake patch):把 mod 的 .cat/.dat 改名为游戏根目录(X3AP 为 addon 目录)下接在现有编号之后的下一个编号(如已有 01–03 就改成 04.cat/04.dat),游戏会像官方补丁一样自动加载;编号越大优先级越高,可多个共存,无需在启动器里选择。",
+   "脚本包(.spk):用 Cycrow 的 X Plugin Manager 安装——在管理器内点 Install Package 选择 .spk 即可;务必先关闭管理器再启动游戏(官方帖明言 \"Remember to close the plugin manager before running the game\",它在关闭时才写入文件)。",
+   "船只包(.xsp):同样由 Plugin Manager 安装管理,Cycrow 官网确认该工具同时支持 SPK(脚本包)与 XSP(船只包)两种格式。",
+   "官方 Bonus Pack(CAG/CLS 等)用 Egosoft 提供的独立安装程序安装,是唯一一批经官方签名的脚本(论坛版主确认签名脚本只随 Bonus Pack 发布,不会零散提供下载)。",
+   "X3FL 同样支持 Plugin Manager 与伪补丁两种方式:Cycrow 官方帖确认 V1.87 兼容包括 Farnham's Legacy 在内的全部 X3 作品;FL 的 Unofficial Patch 官方帖也同时给出 Plugin Manager 安装和手动改编号伪补丁两种装法(FL 的数据目录为 addon2,编号需接在已有 .cat 之后)。"
+  ],
+  "modified_zh": [
+   "激活脚本编辑器(把飞行员改名为 Thereshallbewings)会立刻标记 Modified——Egosoft 论坛帖 \"Do I really need 'Thereshallbewings'?\" 中 UniTrader、Cycrow、Euclid 等资深修改者详解了这一机制;Cycrow 并说明社区普遍这样教只是因为\"容易解释\"。X3FL 甚至专门为此设了成就(见下)。",
+   "运行未签名脚本会标记 Modified。版主 pjknibbs 在 \"[X3TC] How to unmodify a game?\" 帖中明言 \"Installing ANY unsigned script causes the game to become modified\";UniTrader 补充机制:不以 \"!\" 开头的未签名脚本只在已 Modified 的游戏中执行,而脚本包通常自带自动运行的 !setup 类脚本,所以装未签名脚本包基本等于 Modified。只有官方 Bonus Pack 的签名脚本不触发。",
+   "通过启动器 \"Select Mod Package\" 或 Plugin Manager 激活 mod 包会标记 Modified——Steam 社区指南《How to Mod X3 TC/AP safely for Vanilla》明确写道:\"Mods Are Safe as Long as you are not Activating them by X3 or Manager. OR Do Not contain any scripts or MD files\"。",
+   "伪补丁(编号 .cat/.dat)本身通常不触发 Modified——上述 Steam 指南称 \"Adding 'x.CAT' and 'x.DAT' files Are Safe (usually)\";但 UniTrader 也指出\"用被改过的关键类型文件(如 TShips)开新档同样会标记\"(原话:starting a Game with Modified Files (e.g. TShips)),即伪补丁若改动会被校验的文件并开新档,新档仍会 Modified。社区只保证\"通常安全\",没有官方 100% 保证。",
+   "Custom(自定义)开局——无剧情、供测试 mod 的沙盒开局——会自动标记 Modified;部分杀毒软件因其工作方式也可能误触发。两点均出自 Egosoft 论坛 \"Why does the Modified tag matter?\" 帖中玩家 Starlight_Corporation 的发言(社区经验,非官方公告)。",
+   "标记不可逆:一旦存档带上 Modified,即使删光所有 mod 也无法去掉,只能读取被标记之前的旧存档或开新档——版主 Legionnaire 在 \"How to unmodify a game?\" 帖中明言 \"once the modified tag has appeared its there for good\"。"
+  ],
+  "achievements_zh": [
+   "X3: Terran Conflict:Steam 有 33 个成就(商店页与 Steam 全球成就页本次均已实际打开核实)。",
+   "X3: Albion Prelude:Steam 有 33 个成就(Steam 全球成就页已核实)。",
+   "X3: Farnham's Legacy:Steam 有 65 个成就(商店页与全球成就页均已核实),其中包含一个隐藏成就 \"***Modified***\"(全球解锁率 6.8%,官方页面不显示其描述);社区成就站资料称其解锁条件就是启用脚本编辑器——即游戏被标记的那一刻拿到的成就(此后该档不再解锁任何成就)。该条件描述来自 Exophase 等社区站的检索摘要,Exophase 本身无法直接打开核对。",
+   "Modified 后果三作一致:Egosoft 官方版主 X2-Illuminatus 在 \"Why does the Modified tag matter?\" 帖中明确:带 Modified 的存档不再解锁任何 Steam 成就,游戏统计不进入排行榜/论坛档案、也拿不到排名勋章;X3FL 的 Steam 讨论区亦可见玩家在\"要 mod 还是要成就\"之间取舍、为用 mod 而接受 Modified 的实例。",
+   "给坚决不碰 Modified 的读者:只安装官方签名的 Bonus Pack(唯一有据可查不触发的一批脚本);伪补丁按社区经验\"通常\"不触发但无官方担保,若改到 TShips 等会被校验的文件并开新档仍会中招;凡需脚本编辑器、未签名脚本或启动器/Plugin Manager 激活 mod 包的内容,一律失去成就资格,且该存档不可逆。"
+  ],
+  "links": [
+   {
+    "label": "Steam 指南:How to Mod X3 TC/AP safely for Vanilla(伪补丁\"通常安全\"、经启动器/管理器激活 mod 会 Modified)",
+    "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1306917001",
+    "verified": true
+   },
+   {
+    "label": "Egosoft 论坛:Why does the Modified tag matter?(X2-Illuminatus:Modified 关闭成就与排行;Custom 开局、杀毒软件触发)",
+    "url": "https://forum.egosoft.com/viewtopic.php?p=3639237",
+    "verified": true
+   },
+   {
+    "label": "Egosoft 论坛:Do I really need \"Thereshallbewings\"?(脚本编辑器/未签名脚本/改 TShips 开新档触发 Modified 的机制)",
+    "url": "https://forum.egosoft.com/viewtopic.php?t=362828",
+    "verified": true
+   },
+   {
+    "label": "Egosoft 论坛:[X3TC] How to unmodify a game?(标记不可逆;任何未签名脚本触发;签名脚本只随 Bonus Pack 发布)",
+    "url": "https://forum.egosoft.com/viewtopic.php?t=231884",
+    "verified": true
+   },
+   {
+    "label": "Egosoft 论坛:Cycrow [PROGRAM] X Plugin Manager V1.87(.spk 安装、启动游戏前须关闭管理器,兼容含 FL 的全部 X3 作品)",
+    "url": "https://forum.egosoft.com/viewtopic.php?t=265915",
+    "verified": true
+   },
+   {
+    "label": "Cycrow 官网:X Plugin Manager(确认同时支持 .spk 脚本包与 .xsp 船只包)",
+    "url": "https://www.xpluginmanager.co.uk/main.html",
+    "verified": true
+   },
+   {
+    "label": "Egosoft 论坛:[MOD] X3FL Unofficial Patch(FL 同时支持 Plugin Manager 与手动伪补丁安装)",
+    "url": "https://forum.egosoft.com/viewtopic.php?f=201&t=448962",
+    "verified": true
+   },
+   {
+    "label": "Steam 讨论:X3TC \"How do you install a mod?\"(Plugin Manager、mod 选择器一次一个、伪补丁改编号、脚本编辑器致 Modified)",
+    "url": "https://steamcommunity.com/app/2820/discussions/0/135512625246238064/",
+    "verified": true
+   },
+   {
+    "label": "Steam 全球成就页:X3: Terran Conflict(33 个成就)",
+    "url": "https://steamcommunity.com/stats/X3TerranConflict/achievements/",
+    "verified": true
+   },
+   {
+    "label": "Steam 全球成就页:X3: Albion Prelude(33 个成就)",
+    "url": "https://steamcommunity.com/stats/X3AlbionPrelude/achievements/",
+    "verified": true
+   },
+   {
+    "label": "Steam 全球成就页:X3: Farnham's Legacy(65 个成就,含隐藏成就 ***Modified***,6.8%)",
+    "url": "https://steamcommunity.com/stats/483330/achievements/",
+    "verified": true
+   },
+   {
+    "label": "Steam 商店页:X3: Farnham's Legacy(65 Steam Achievements,AP 玩家免费)",
+    "url": "https://store.steampowered.com/app/483330/",
+    "verified": true
+   },
+   {
+    "label": "Steam 商店页:X3: Terran Conflict(33 Steam Achievements)",
+    "url": "https://store.steampowered.com/app/2820/",
+    "verified": true
+   },
+   {
+    "label": "Steam 讨论:X3FL \"Somehow disable dynamic faction without modified?\"(FL 无原版开关,玩家为 mod 接受 Modified 的实例)",
+    "url": "https://steamcommunity.com/app/483330/discussions/0/3783625016037021742/",
+    "verified": true
+   }
+  ],
+  "notes_zh": "本次对抗性复核方法与结果:原稿 12 条链接全部用 WebFetch 实际重新打开,内容与引文逐条比对,全部属实(含 pjknibbs、UniTrader、Cycrow、Legionnaire、X2-Illuminatus、Starlight_Corporation 的原话),另新增 2 条本次实际核实的链接(Cycrow 官网、X3FL Unofficial Patch 帖)。修正/删除的内容:(1) 删除\\\"旧版 .xsp 需用 Package Explorer 转换后才能用于 X3AP\\\"——Cycrow 官网只提到 SPK Explorer 工具,官方帖与官网均无此转换流程的记载;(2) \\\"UniTrader 确认 Thereshallbewings 是最常见触发方式\\\"改为如实转述:该帖由 UniTrader/Cycrow/Euclid 共同解释机制,Cycrow 说这样教只是因为\\\"容易解释\\\";(3) 未签名脚本引文改为 pjknibbs 原话 \\\"Installing ANY unsigned script causes the game to become modified\\\";(4) Custom 开局与杀毒软件触发改为署名 Starlight_Corporation 的社区发言,并去掉原稿\\\"X3AP 专属\\\"的表述(原帖未限定);(5) X3FL 讨论帖标签改为其实际支持的内容(无原版开关、玩家接受 Modified),\\\"Modified 关闭成就\\\"的官方依据仍是 X2-Illuminatus 帖。仍存的不确定性:X3FL 隐藏成就 ***Modified*** 的存在与 6.8% 解锁率已在 Steam 官方全球成就页直接核实,但其\\\"启用脚本编辑器即解锁\\\"的条件来自社区站(Exophase/MagicGameWorld/CheatingDome)的检索摘要——Exophase 直接访问仍返回 403,故正文保留\\\"社区资料称\\\"的措辞;FL 伪补丁放 addon2 目录的细节来自 FL Unofficial Patch 帖及相关检索片段,帖内已核实\\\"手动安装需改伪补丁 cat/dat 编号\\\"的原文。伪补丁\\\"通常安全\\\"始终是社区经验而非官方承诺,面向拒绝 Modified 的读者仍按最保守口径(只装签名 Bonus Pack 或纯原版)撰写。"
+ }
+}
