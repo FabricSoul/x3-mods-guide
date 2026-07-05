@@ -81,6 +81,12 @@ ul.tree.root>li::before,ul.tree.root>li::after{display:none}
 figure.chart{margin:22px 0 0}
 figure.chart img{max-width:100%;border-radius:10px;border:1px solid var(--line)}
 figure.chart figcaption{font-size:13px;color:var(--faint);margin-top:8px}
+/* 截图栏 */
+.shots{display:flex;gap:10px;margin:12px 0 2px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.shots a{flex:0 0 auto}
+.shots img{height:170px;width:auto;border-radius:8px;border:1px solid var(--line2);display:block}
+.shots img:hover{border-color:var(--acc)}
+.shots-credit{font-size:12px;color:var(--faint);margin:2px 0 8px}
 /* 模组卡片 */
 .mod{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:18px 0;
   scroll-margin-top:70px}
@@ -233,11 +239,21 @@ footer a{color:var(--dim)}
 <section id="tc">
 <h2>X3TC 系模组<span class="en">for Terran Conflict</span></h2>
 <p class="sub">这一节最"考古"：TC 时代的大 mod 全部诞生于 2009–2013，如今悉数停更，下载链接大面积腐烂——想玩的话，找档往往比装档更费劲。</p>
+<div class="shots">
+<a href="assets/shots/base-tc-1.jpg" target="_blank"><img src="assets/shots/t/base-tc-1.jpg" alt="原版 X3TC:空间站与行星" title="原版 X3TC:空间站与行星" loading="lazy"></a>
+<a href="assets/shots/base-tc-2.jpg" target="_blank"><img src="assets/shots/t/base-tc-2.jpg" alt="原版 X3TC:太阳能电站" title="原版 X3TC:太阳能电站" loading="lazy"></a>
+</div>
+<p class="shots-credit">对比基准 · 原版 X3TC 长这样:Steam · Egosoft 官方截图</p>
 
 <article class="mod" id="xtc">
 <div class="mod-head"><h3>XTC<span class="zh">X-Tended – Terran Conflict</span></h3>
 <div class="badges"><span class="badge base">X3TC 3.2+</span><span class="badge type">大型总体改造</span><span class="badge ver">2.2 + 2.2a</span><span class="badge dead">2013 停更</span><span class="badge lost">下载状况堪忧</span></div></div>
 <p class="summary">X-Tended 团队（X3R 时代传奇 mod XTM 的原班人马）的正统续作：把原版宇宙<b>整个换成一张 199 个新星区的全新地图</b>，加入 64 艘新船（39 艘承自 XTM）、57 种玩家可用新武器、动态 BBS 新闻系统和游戏内难度选择。要求全新纯净的 X3TC（连官方 Bonus Pack 都不能装）、必须开新档，且原版剧情任务不可用。</p>
+<div class="shots">
+<a href="assets/shots/xtc-1.jpg" target="_blank"><img src="assets/shots/t/xtc-1.jpg" alt="XTC 2.0 实况:驾驶舱视角下的全新宇宙" title="XTC 2.0 实况:驾驶舱视角下的全新宇宙" loading="lazy"></a>
+<a href="assets/shots/xtc-2.jpg" target="_blank"><img src="assets/shots/t/xtc-2.jpg" alt="XTC 战斗场面" title="XTC 战斗场面" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube 实况封面 · Let's play XTC Extended 2.0；YouTube · X-Tended mod (XTC)</p>
 <ul class="features">
 <li>199 个新星区的自制宇宙，星区尺寸比原版更大</li>
 <li>64 艘新船、57 种玩家可用新武器，分种族武器体系，全套重新平衡</li>
@@ -260,6 +276,10 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>New Horizons<span class="zh">NHTC · 新地平线</span></h3>
 <div class="badges"><span class="badge base">X3TC</span><span class="badge type">大型总体改造</span><span class="badge ver">v3.0 法语 / v2.2 英语</span><span class="badge dead">2020 停更</span><span class="badge lost">官方下载已死</span></div></div>
 <p class="summary">法语社区 Xchange Guild 的作品：在原版宇宙基础上扩展新星区、新船、新装备，7 个自定义开局，外加一条官方号称<b>时长约等于原版全部剧情线总和（Hub 剧情除外）</b>的原创长篇主线。英文官方版停在 2014 年的 v2.2；真正的最终版是 2020 年的法语版 v3.0 "Le Renouveau Paranid"——新增 Paranid 复兴剧情、一个有独立经济的新派系、75 艘新船，并大幅强化建造与经济玩法。</p>
+<div class="shots">
+<a href="assets/shots/nhtc-1.jpg" target="_blank"><img src="assets/shots/t/nhtc-1.jpg" alt="New Horizons 实况(EP1)" title="New Horizons 实况(EP1)" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · NH Mini Let's Play</p>
 <ul class="features">
 <li>十余个带全新背景与音乐的新星区（v3.0 再加 6 个，其中 1 个藏在隐藏谜题后）</li>
 <li>大量新舰种：M0 超级航母、维修舰等；v3.0 追加 75 艘</li>
@@ -299,6 +319,12 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Time of the Truth<span class="zh">ToTT · 真相时刻</span></h3>
 <div class="badges"><span class="badge base">X3TC 3.4</span><span class="badge type">大型总体改造</span><span class="badge ver">1.5.3</span><span class="badge dead">2019 停更</span></div></div>
 <p class="summary">俄罗斯团队 <b>DES-Studio</b> 的大型总体改造：以 Julian Brennan 为主角的全新主线 + 大量支线，加入 The Ancient 与 The Fallen 两个新种族、多个各有产业特长的 Yaki 氏族、80+ 新星区、53 艘新船、81 种新空间站，还能<b>以 Xenon 身份开局</b>蹂躏 X 宇宙。2012 年 Egosoft 论坛一线的开发终止后，俄方社区在自家论坛重制出 1.5 系列（2017–2019）。其 1.3 版内容被移植进 X3AP 的 EMC4AP 合集。</p>
+<div class="shots">
+<a href="assets/shots/tott-1.jpg" target="_blank"><img src="assets/shots/t/tott-1.jpg" alt="行星轨道上的舰队交火" title="行星轨道上的舰队交火" loading="lazy"></a>
+<a href="assets/shots/tott-2.jpg" target="_blank"><img src="assets/shots/t/tott-2.jpg" alt="ToTT 新增空间站悬于地球轨道" title="ToTT 新增空间站悬于地球轨道" loading="lazy"></a>
+<a href="assets/shots/tott-3.jpg" target="_blank"><img src="assets/shots/t/tott-3.jpg" alt="红色星云中的新星区" title="红色星云中的新星区" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:ModDB · DES-Studio 官方画廊</p>
 <ul class="features">
 <li>全新主线 "Time of the Truth" + CPU 系列、Pirates' Vengeance 等多条支线；1.5.x 再加新剧情与打造/合成系统</li>
 <li>两个新种族 + Yaki 氏族体系，Xenon/Yaki/Ancient 均有独立经济</li>
@@ -380,6 +406,11 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>XRM<span class="zh">X3 Rebalance Mod</span></h3>
 <div class="badges"><span class="badge base">X3TC 3.2c / X3AP 3.1</span><span class="badge type">大型总体改造</span><span class="badge ver">1.30d</span><span class="badge dead">2013 停更</span><span class="badge lost">官方下载失效</span></div></div>
 <p class="summary">2010 年代 X3 社区最主流的大型 mod：作者 Paul Wheeler 的目标是"<b>没有无脑最强船</b>"——全部原版舰船重新调校、同级跨种族对等，再加 200 余艘新船、10 种新武器和 50 多个有完整描述与语音播报的新星区。种族军事情报网络实时通报入侵与海盗动向，赏金系统和商人议价系统让经济玩法也有实质改动。它打磨原版核心玩法而非彻底改变玩法，TC/AP 双版本。</p>
+<div class="shots">
+<a href="assets/shots/xrm-1.jpg" target="_blank"><img src="assets/shots/t/xrm-1.jpg" alt="XRM 官方宣传片封面" title="XRM 官方宣传片封面" loading="lazy"></a>
+<a href="assets/shots/xrm-2.jpg" target="_blank"><img src="assets/shots/t/xrm-2.jpg" alt="XRM 舰船展示(俄语实况)" title="XRM 舰船展示(俄语实况)" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · XRM Full Conversion Mod Trailer；YouTube · X3AP + XRM</p>
 <ul class="features">
 <li>全舰船重平衡 + 200 余艘新船（Goner Crusader M3、Paladin M2 等）</li>
 <li>10 种新武器带全新特效音效，武器配置种族特化</li>
@@ -444,6 +475,11 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Litcube's Universe<span class="zh">LU</span></h3>
 <div class="badges"><span class="badge base">X3AP（干净安装）</span><span class="badge type">引擎级总体改造</span><span class="badge ver">1.7.2</span><span class="badge dead">2016 停更</span></div></div>
 <p class="summary">X3AP 最著名的总体改造，Litcube 开发约 7 年：主打大规模舰队战、深度自动化、全面性能优化，并给沙盒加入真正的"终局"——与玩家对等经营扩张的 AI 企业 <b>Phanon Corporation</b>，和盘踞星图远东、不断攻占星区的 <b>OCV</b>。配套 MLCC 舰队指挥、Saturn Complex Hub 紧凑建站、Station/Dock Agent 自动化、从零重写的股票交易所。2016 年定格在 1.7.2，至今仍是标杆。</p>
+<div class="shots">
+<a href="assets/shots/lu-1.jpg" target="_blank"><img src="assets/shots/t/lu-1.jpg" alt="LU 社区实况封面" title="LU 社区实况封面" loading="lazy"></a>
+<a href="assets/shots/lu-2.jpg" target="_blank"><img src="assets/shots/t/lu-2.jpg" alt="LU 1.7.2 游戏画面" title="LU 1.7.2 游戏画面" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · Litcube's Universe 实况(俄语)；YouTube · Litcube's Universe 1.7.2 (Part 1)</p>
 <ul class="features">
 <li>Phanon Corporation：会交易、思考、作战、建造的 AI 对手企业</li>
 <li>OCV 终局威胁：从星图远东逐步入侵，压力不可回避</li>
@@ -488,6 +524,12 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>SWLU<span class="zh">Star Wars LU · 星球大战 LU</span></h3>
 <div class="badges"><span class="badge base">X3AP（1.3.0 起内含 LU）</span><span class="badge type">星战总体改造</span><span class="badge ver">1.3.1</span><span class="badge alive">Discord 活跃 · addon 更新到 2025</span></div></div>
 <p class="summary">在 LU 1.7.2 框架上从零打造的星球大战总体改造，开发组里就有本指南信息源的 XenonA7（1.3.0 起主开发为 Purls）。约 <b>300 艘星战舰船</b>（横跨旧共和国、克隆人战争、银河内战、Legends ABY 四个时代）与原版/LU 约 400 艘并存；全部激光特效音效星战化，多数贸易品换成星战主题，X3 阵营映射为星战势力。<b>1.3.0 起自带安装器且已内置 LU</b>——直接装在干净的 X3AP 上即可，入门门槛大降。</p>
+<div class="shots">
+<a href="assets/shots/swlu-1.jpg" target="_blank"><img src="assets/shots/t/swlu-1.jpg" alt="歼星舰舰队(4K 原图)" title="歼星舰舰队(4K 原图)" loading="lazy"></a>
+<a href="assets/shots/swlu-2.jpg" target="_blank"><img src="assets/shots/t/swlu-2.jpg" alt="帝国舰队压境" title="帝国舰队压境" loading="lazy"></a>
+<a href="assets/shots/swlu-3.jpg" target="_blank"><img src="assets/shots/t/swlu-3.jpg" alt="星战化的星区地图" title="星战化的星区地图" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:ModDB · SWLU 官方画廊</p>
 <ul class="features">
 <li>约 300 艘星战舰船、21 个开局，覆盖各阵营与难度</li>
 <li>激光重平衡：射程与弹道时间为普通 LU 两倍，重型激光射速加倍伤害减半</li>
@@ -550,6 +592,11 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Mayhem 2</h3>
 <div class="badges"><span class="badge base">X3AP + LU 1.7.2</span><span class="badge type">4X 总体改造</span><span class="badge ver">2.9.13</span><span class="badge dead">2019 停更 · 官方标注不再支持</span></div></div>
 <p class="summary">Mayhem 系的经典形态：各 NPC 派系（与 OCV 大敌）动态夺取和丢失星区，玩家也只能在自己占领的星区内建造；经济彻底资源化，舰船、空间站、武器都要在 <b>Sanctuary</b> 基地自行打造。全 mod 由 300 多个脚本组成，官方建议装在全新复制的游戏目录上。ModDB 下载页现已明确标注 "MAYHEM 2 IS NO LONGER SUPPORTED"。</p>
+<div class="shots">
+<a href="assets/shots/mayhem2-1.jpg" target="_blank"><img src="assets/shots/t/mayhem2-1.jpg" alt="Mayhem 2 教程系列封面" title="Mayhem 2 教程系列封面" loading="lazy"></a>
+<a href="assets/shots/mayhem2-2.jpg" target="_blank"><img src="assets/shots/t/mayhem2-2.jpg" alt="Mayhem 2" title="Mayhem 2" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · Darth Fiscus 教程系列</p>
 <ul class="features">
 <li>星区征服：领土得而复失，NPC 之间同样互相攻伐</li>
 <li>Sanctuary 生产体系：蓝图/制造玩法的起点</li>
@@ -571,6 +618,12 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Star Wars Mayhem 2<span class="zh">SW-M2</span></h3>
 <div class="badges"><span class="badge base">X3AP（v2.4.0 起自带依赖）</span><span class="badge type">子模组（星战换装）</span><span class="badge ver">v2.5.2（GitHub）</span><span class="badge dead">2024 后无更新</span></div></div>
 <p class="summary">temetvince 的 Mayhem 2 星战全面换装：Xenon 变 Sith、海盗变 Hutts，原版舰船几乎全部换成星战船，玩法仍是 Mayhem 2 式慢节奏 4X 征服。2024 年 v2.4.0 起自带命令行安装器、自动处理依赖（无需再手动装 LU/Mayhem 2）。注意 <b>ModDB 页面停留在 2022 年的旧版</b>，最新版在 GitHub。</p>
+<div class="shots">
+<a href="assets/shots/swm2-1.jpg" target="_blank"><img src="assets/shots/t/swm2-1.jpg" alt="歼星舰与护航编队" title="歼星舰与护航编队" loading="lazy"></a>
+<a href="assets/shots/swm2-2.jpg" target="_blank"><img src="assets/shots/t/swm2-2.jpg" alt="主力舰交火" title="主力舰交火" loading="lazy"></a>
+<a href="assets/shots/swm2-3.jpg" target="_blank"><img src="assets/shots/t/swm2-3.jpg" alt="红色星云中的舰队" title="红色星云中的舰队" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:ModDB · SW-M2 官方画廊</p>
 <ul class="features">
 <li>星战派系/舰船/货物全面替换，保留 Mayhem 2 核心循环</li>
 <li>官方 "Top 20 Changes"：可调难度、默认装备增强、随机 Corporations 等</li>
@@ -591,6 +644,11 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Mayhem 3</h3>
 <div class="badges"><span class="badge base">X3AP + LU</span><span class="badge type">4X 总体改造</span><span class="badge ver">3.21b</span><span class="badge dead">2022 定稿</span></div></div>
 <p class="summary">Mayhem 2 的续作，把 X3 变成真正的开图—扩张—经营—征服游戏：<b>程序化生成星系</b>（6×6 到 18×18 可调），以 Outpost 取代 Sanctuary，舰船不能随意购买——要拿蓝图、耗资源与人口（People）在 Outpost 里生产；OCV 从传送门逐艘孵化舰队，壮大后全面入侵。2021 图上的 3.14d 早已过时，最终版 3.21b 定格于 2022 年 5 月。</p>
+<div class="shots">
+<a href="assets/shots/mayhem3-1.jpg" target="_blank"><img src="assets/shots/t/mayhem3-1.jpg" alt="《What is Mayhem 3?》概览视频封面" title="《What is Mayhem 3?》概览视频封面" loading="lazy"></a>
+<a href="assets/shots/mayhem3-2.jpg" target="_blank"><img src="assets/shots/t/mayhem3-2.jpg" alt="Mayhem 3 in a Nutshell:星系地图与征服玩法" title="Mayhem 3 in a Nutshell:星系地图与征服玩法" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · Mod Overview；YouTube</p>
 <ul class="features">
 <li>程序化星系生成，每局地图不同；移除跳跃引擎（跳跃信标夺取机制替代）</li>
 <li>蓝图 + 资源 + 人口的舰队生产线</li>
@@ -626,6 +684,10 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>MSS Ship Pack<span class="zh">Machine Shipset 机械舰船包</span></h3>
 <div class="badges"><span class="badge base">Mayhem 3</span><span class="badge type">子模组（船包）</span><span class="badge lost">从未公开发布</span></div></div>
 <p class="summary">XenonA7 本人把 Stellaris mod「Machine Shipset」（AryxErin 作，已获原作者首肯）的机械帝国舰船移植进 Mayhem 3——已实装 37 艘，巡洋舰以 M1/M2 级登场，含轨道武器平台变体。但它<b>从未公开发布</b>：作者在教程帖里明言"请勿索要下载链接"。</p>
+<div class="shots">
+<a href="assets/shots/mss-1.jpg" target="_blank"><img src="assets/shots/t/mss-1.jpg" alt="Machine Shipset Showcase 3:机械舰队" title="Machine Shipset Showcase 3:机械舰队" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube · XenonA7</p>
 <ul class="features">
 <li>37 艘机械风格舰船（Showcase 视频口径）</li>
 <li>作者同期发布了完整的自制主力舰导入视频教程，演示用的正是这套船</li>
@@ -657,6 +719,11 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Mayhem 3: Zero Hour<span class="zh">2021 图之后的新血</span></h3>
 <div class="badges"><span class="badge base">Mayhem 3.21b</span><span class="badge type">大型扩展</span><span class="badge ver">2.2</span><span class="badge dead">2024 后由 Renegades 接棒</span></div></div>
 <p class="summary">Hector0x 把 M3R 全面重制后的 Mayhem 3.21b 大型扩展（2022 年发布，2021 图上还没有它）：<b>动态战争与外交</b>——NPC 会结盟、高难度下会主动宣战；从单舰到势力政府战略的全层级 AI 改进；更顺手的 UI 与帝国自动化；经济翻新、跳帮与黑客重做、双结局剧情。Steam 讨论区玩家评它为"慢热太空经济沙盒的最佳形态"。</p>
+<div class="shots">
+<a href="assets/shots/zh-1.jpg" target="_blank"><img src="assets/shots/t/zh-1.jpg" alt="Zero Hour 战役:Battle of Light of Heart" title="Zero Hour 战役:Battle of Light of Heart" loading="lazy"></a>
+<a href="assets/shots/zh-2.jpg" target="_blank"><img src="assets/shots/t/zh-2.jpg" alt="Zero Hour 战役:Defense of Freedom's Reach" title="Zero Hour 战役:Defense of Freedom's Reach" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:YouTube 实况封面</p>
 <ul class="features">
 <li>动态战争/外交、联盟体系</li>
 <li>引入 Phanon 势力、Terraforming、quickhacking</li>
@@ -698,6 +765,12 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>X3: Farnham's Legacy<span class="zh">法纳姆的遗产</span></h3>
 <div class="badges"><span class="badge base">拥有 X3AP 即免费</span><span class="badge type">官方独立扩展</span><span class="badge ver">1.3</span><span class="badge alive">社区 mod 生态活跃</span></div></div>
 <p class="summary">Egosoft DevNet 社区团队开发、官方 2021 年发行，把过去要靠一堆 mod 才有的功能<b>做进了本体</b>：外交系统、强化版玩家总部、探索机制、建站服务、真实的星区所有权。剧情承接 AP 的星门关闭事件。自带 <b>65 项 Steam 成就</b>，独立启动、与 TC/AP 旧档不兼容。官方更新停在 1.3，社区通过 Unofficial Patch 和 Guilds 持续维护。</p>
+<div class="shots">
+<a href="assets/shots/fl-1.jpg" target="_blank"><img src="assets/shots/t/fl-1.jpg" alt="X3FL 官方截图" title="X3FL 官方截图" loading="lazy"></a>
+<a href="assets/shots/fl-2.jpg" target="_blank"><img src="assets/shots/t/fl-2.jpg" alt="X3FL 官方截图" title="X3FL 官方截图" loading="lazy"></a>
+<a href="assets/shots/fl-3.jpg" target="_blank"><img src="assets/shots/t/fl-3.jpg" alt="X3FL 官方截图" title="X3FL 官方截图" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:Steam · Egosoft</p>
 <ul class="features">
 <li>外交与动态阵营关系系统，可主动经营种族关系</li>
 <li>全新探索机制 + Explorers Guild 探索者公会</li>
@@ -736,6 +809,10 @@ footer a{color:var(--dim)}
 <div class="mod-head"><h3>Guilds<span class="zh">公会</span></h3>
 <div class="badges"><span class="badge base">X3FL + UP 1.3.19+</span><span class="badge type">大型扩展</span><span class="badge ver">Beta v0.88</span><span class="badge alive">2026-04 更新 · 积极开发中</span></div></div>
 <p class="summary">同样出自 Cycrow：把 12 个独立 mod 整合成一个包，新增<b>五个可加入的职业公会</b>（赏金猎人/刺客/领航员/商人/雇佣兵）、多条剧情线、新星区、120 余艘新船。FL 社区当前最受关注的内容型 mod，2026 年仍在 beta 持续更新。</p>
+<div class="shots">
+<a href="assets/shots/guilds-1.jpg" target="_blank"><img src="assets/shots/t/guilds-1.jpg" alt="Guilds 官方文档站题图" title="Guilds 官方文档站题图" loading="lazy"></a>
+</div>
+<p class="shots-credit">截图:guilds.xpluginmanager.co.uk</p>
 <ul class="features">
 <li>五公会体系，各有剧情与身份玩法</li>
 <li>Beryll Incursion、Lost Colony 等多条新剧情线；部分新星区随剧情解锁</li>
